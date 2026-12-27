@@ -1,4 +1,4 @@
-## Interface: 110207, 30403, 20506, 11509
+## Interface: 16001, 30403, 20506, 11509
 ## Version: @project-version@
 ## X-Revision: @project-revision@
 ## X-Date: @project-date-iso@
@@ -11,6 +11,20 @@
 ## SavedVariables: FHH_UIFilterKnownSkills, FHH_UIViewByZone
 ## LoadManagers: AddonLoader
 ## LoadOnDemand: 1
+## IconTexture: Interface\Icons\ability_hunter_beastcall02
+
+## Category: Combat
+## Category-deDE: Kampf
+## Category-esES: Combate
+## Category-esMX: Combate
+## Category-frFR: Combat
+## Category-itIT: Combattimento
+## Category-koKR: 전투
+## Category-ptBR: Combate
+## Category-ruRU: Бой
+## Category-zhCN: 战斗
+## Category-zhTW: 戰鬥
+
 
 FHH_UITemplates.xml
 # addon\common.lua
