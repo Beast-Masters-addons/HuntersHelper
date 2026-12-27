@@ -24,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        game_version: ['classic', 'bcc', 'wrath']
+        game_version: ['classic', 'bcc', 'wrath', 'forever']
 
     env:
       WOWI_API_TOKEN: ${{ secrets.WOWI_API_TOKEN }}
