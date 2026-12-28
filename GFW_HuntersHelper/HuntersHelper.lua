@@ -618,13 +618,12 @@ function FHH_GenerateFindReport(spellId, maxZones)
 	end
 
 	if (maxZones > 1) then
-
-		local zoneConnections = GFWZones.ConnectionsForZone(HHZoneLocale.unlocalize(_G.GetRealZoneText()))
+		local zoneName = HHZoneLocale.unlocalize(_G.GetRealZoneText())
+		local zoneConnections = GFWZones.ConnectionsForZone(zoneName)
 		--DevTools_Dump(zoneConnections)
 		--/dump _G.LibStub('LibTouristClassic-1.0'):IterateBorderZones(_G.C_Map.GetBestMapForUnit("player"))
 		--local borders = Tourist:IterateBorderZones(_G.C_Map.GetBestMapForUnit("player"))
-		assert(zoneConnections, 'No zone connections found')
---[[		if (zoneConnections == nil) then
+		if (zoneConnections == nil) then
 			-- player is in an unknown zone; instead of doing nothing, let's pick a known zone to start searching from.
 			local _, race = UnitRace("player");
 			if (race == "Night Elf") then
@@ -660,7 +659,7 @@ function FHH_GenerateFindReport(spellId, maxZones)
 				end
 			end
 			zoneConnections = GFWZones.ConnectionsForZone(zoneName);
-		end]]
+		end
 	
 		local shouldBreak;
 		for _, zones in pairs(zoneConnections) do
