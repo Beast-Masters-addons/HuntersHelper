@@ -40,6 +40,7 @@ FHH_NonSpellKeys = {
 	min=1,
 	max=1,
 };
+local InCombatLockdown = _G.InCombatLockdown
 
 function CraftIsPetTraining()
 	if GetCraftButtonToken() == 'TRAIN' then
@@ -82,7 +83,9 @@ function FHH_OnEvent(self, event, ...)
 		self:UnregisterEvent("ADDON_LOADED");
 
 	elseif ( event == "UPDATE_MOUSEOVER_UNIT" ) then
-
+		if InCombatLockdown() then
+			return
+		end
 		if ( UnitExists("mouseover") and not UnitPlayerControlled("mouseover") and config:get("beastTooltip") ) then
 
 			local _, myClass = UnitClass("player");
@@ -282,7 +285,7 @@ function FHH_ShowUI()
 
 	-- if we can't do that, just show the UI and it'll be in "dumb" (not hooked up to Craft API) mode
 	if (loadable and not C_AddOns.IsAddOnLoaded("GFW_HuntersHelperUI")) then
-		UIParentLoadAddOn("GFW_HuntersHelperUI");
+		LoadAddOnWithErrorHandling("GFW_HuntersHelperUI");
 	end
 	if (C_AddOns.IsAddOnLoaded("GFW_HuntersHelperUI")) then
 		-- without the CraftFrame around, we should set things up so our layout gets handled right
