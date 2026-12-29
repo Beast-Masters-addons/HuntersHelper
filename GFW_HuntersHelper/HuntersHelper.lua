@@ -75,9 +75,11 @@ function FHH_OnEvent(self, event, ...)
 		if (realClass == "HUNTER") then
 			-- only do stuff related to taming and checking hunter spells if you're a hunter.
 			self:RegisterEvent("UNIT_NAME_UPDATE");
-			self:RegisterEvent("CRAFT_SHOW");
-			self:RegisterEvent("CRAFT_UPDATE");
-			self:RegisterEvent("CRAFT_CLOSE");
+			if _G.WOW_PROJECT_ID ~= _G.WOW_PROJECT_CAMELOT then
+				self:RegisterEvent("CRAFT_SHOW");
+				self:RegisterEvent("CRAFT_UPDATE");
+				self:RegisterEvent("CRAFT_CLOSE");
+			end
 			self:RegisterEvent("CHAT_MSG_SYSTEM");
 		end
 		self:UnregisterEvent("ADDON_LOADED");
