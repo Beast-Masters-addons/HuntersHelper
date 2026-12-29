@@ -3,13 +3,14 @@ local addonName = ...
 local addon = _G.LibStub("AceAddon-3.0"):GetAddon(addonName)
 ---@class HHEvents
 local events = addon:NewModule("HHEvents", "AceEvent-3.0", "AceConsole-3.0")
+local canaccessvalue = _G.canaccessvalue
 
 function events:OnEnable()
     self:RegisterEvent("UNIT_SPELLCAST_CHANNEL_START")
 end
 
 function events:UNIT_SPELLCAST_CHANNEL_START(event, unitTarget, castGUID, spellID, castBarID)
-    if spellID ~= 1515 then
+    if not canaccessvalue(spellID) or spellID ~= 1515 then
         return
     end
     self:RegisterEvent("UNIT_SPELLCAST_CHANNEL_STOP")
@@ -19,7 +20,7 @@ function events:UNIT_SPELLCAST_CHANNEL_START(event, unitTarget, castGUID, spellI
 end
 
 function events:UNIT_SPELLCAST_CHANNEL_STOP(event, unitTarget, castGUID, spellID, interruptedBy, castBarID)
-    if spellID ~= 1515 then
+    if not canaccessvalue(spellID) or spellID ~= 1515 then
         return
     end
     --@debug@
