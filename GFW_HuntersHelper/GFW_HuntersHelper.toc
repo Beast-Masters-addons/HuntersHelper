@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 30403, 20506, 16001, 11509
 ## Version: @project-version@
 ## X-Revision: @project-revision@
 ## X-Date: @project-date-iso@
@@ -33,7 +33,13 @@
 
 #@no-lib-strip@
 Libs.xml
-libs\LibHunterPetInfo\data\classic.xml
+
+libs\LibHunterPetInfo\data\classic.xml [AllowLoadGameType vanilla]
+libs\LibHunterPetInfo\data\forever.xml [AllowLoadGameType forever]
+libs\LibHunterPetInfo\data\bcc.xml [AllowLoadGameType tbc]
+libs\LibHunterPetInfo\data\wrath.xml [AllowLoadGameType wrath]
+libs\LibHunterPetInfo\data\mists.xml [AllowLoadGameType mists]
+libs\LibHunterPetInfo\data\retail.xml [AllowLoadGameType standard]
 libs\LibHunterPetInfo\lib.xml
 #@end-no-lib-strip@
 
