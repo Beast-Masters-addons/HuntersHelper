@@ -9,9 +9,10 @@ local addon = _G.LibStub("AceAddon-3.0"):GetAddon(addonName)
 local config = addon:GetModule("HuntersHelperConfig")
 ---@type HuntersHelperLDB
 local ldb = addon:GetModule("HuntersHelperLDB")
-
-local utils = _G['BMUtils']
-utils = _G.LibStub("BM-utils-1")
+---@type BMUtils
+local utils = _G.LibStub("BMUtils")
+---@type BMUtilsText
+local text_utils = _G.LibStub("BMUtilsText")
 local LibPet = _G['LibPet']
 local PetSpells = _G['PetSpells']
 local HHSpells = _G['HHSpells']
@@ -286,7 +287,7 @@ function FHH_ShowUI()
 		if (loadable and realClass == "HUNTER" and UnitLevel("player") >= 10) then
 			-- find Beast Training and cast it if we can
 			-- this shows our UI and lets it get info from Craft APIs / substitute for the Training window
-			utils:CastSpellById(5149)
+			utils.CastSpellById(5149)
 			return true
 		end
 	end
@@ -327,7 +328,7 @@ function FHH_MinimapButtonTooltip()
 			for spellIcon, rank in GFWTable.PairsByKeys(LibPet.petSkills(petId)) do
 				local spellId, spellName = PetSpells.getSpellFromIcon(spellIcon, rank)
 				if spellName == nil then
-					utils:error(('Unable to get spell name for icon %s rank %d id %s'):format(spellIcon, rank, spellId or 'nil'))
+					text_utils.error(('Unable to get spell name for icon %s rank %d id %s'):format(spellIcon, rank, spellId or 'nil'))
 					spellName = spellIcon
 				end
 
@@ -583,7 +584,7 @@ function FHH_CurrentZoneLearnableBeasts()
 	local pets = LibPet.zonePets(zoneId)
 	if not pets then
 		--@debug@
-		print('No pets in current zone')
+		print('No pets in current zone', zoneId)
 		--@end-debug@
 		return {}
 	end
@@ -684,7 +685,7 @@ function FHH_GenerateFindReport(spellId, maxZones)
 
 	if _G.GFWTable.Count(petList) == 0 then
 		--@debug@
-		utils:sprintf('No pets found for spell %s', spellId)
+		print('No pets found for spell', spellId)
 		--@end-debug@
 	end
 	return reportLines;
