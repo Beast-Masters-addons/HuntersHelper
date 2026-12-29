@@ -73,7 +73,6 @@ function FHH_OnEvent(self, event, ...)
 		_, realClass = UnitClass("player");
 		if (realClass == "HUNTER") then
 			-- only do stuff related to taming and checking hunter spells if you're a hunter.
-			self:RegisterEvent("UNIT_AURA");
 			self:RegisterEvent("UNIT_NAME_UPDATE");
 			self:RegisterEvent("CRAFT_SHOW");
 			self:RegisterEvent("CRAFT_UPDATE");
@@ -90,17 +89,6 @@ function FHH_OnEvent(self, event, ...)
 			if (config:get("onlyHunter") and myClass ~= "HUNTER") then return end
 
 			FHH_ModifyTooltip("mouseover");
-		end
-
-	elseif ( event == "UNIT_AURA" ) then
-
-		if ( arg1 == "player" and FHH_HasTameEffect("player") ) then
-			FHH_State.TamingCritter = UnitName("target");
-			local unlocalizedCreepName = GFWTable.KeyOf(FHH_Localized, FHH_State.TamingCritter);
-			if (unlocalizedCreepName) then
-				FHH_State.TamingCritter = unlocalizedCreepName;
-			end
-			FHH_State.TamingType = UnitClassification("target");
 		end
 
 	elseif ( event == "UNIT_NAME_UPDATE" ) then
@@ -700,22 +688,6 @@ function FHH_CreatureListString(critterList) --TODO: Rewrite this together with 
 	end
 	listString = string.gsub(listString, ", $", "");
 	return listString;
-end
-
-function FHH_HasTameEffect(unit)
-
-	local i = 1;
-	local buff;
-	buff = UnitBuff(unit, i);
-	while buff do
-		if ( string.find(buff, "Ability_Hunter_BeastTaming") ) then
-			return true;
-		end
-		i = i + 1;
-		buff = UnitBuff(unit, i);
-	end
-	return false;
-
 end
 
 function FHH_SpellDescription(niceSpellName, rankNum, pretty)
