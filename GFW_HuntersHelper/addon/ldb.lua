@@ -102,6 +102,6 @@ function ldb:OnClick(button)
     if button == "LeftButton" then
         FHH_ShowUI()
     elseif button == "RightButton" then
-        options.show()
+        options:show()
     end
 end

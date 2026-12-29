@@ -127,8 +127,8 @@ local options = {
 }
 
 ---Open config window
-function config.show()
-    _G.Settings.OpenToCategory(addon.name)
+function config:show()
+    _G.Settings.OpenToCategory(self.options_id)
 end
 
 function config.reset()
@@ -146,7 +146,7 @@ end
 function config:OnEnable()
     -- Register the config
     AceConfig:RegisterOptionsTable(addon.name, options, { "/hhconf" })
-    self.optionsFrames.general = AceConfigDialog:AddToBlizOptions(addon.name)--, nil, nil, "general")
+    self.optionsFrames.general, self.options_id = AceConfigDialog:AddToBlizOptions(addon.name)
     ldb = addon:GetModule("HuntersHelperLDB")
 end
 
