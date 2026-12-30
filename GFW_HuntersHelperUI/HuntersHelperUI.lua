@@ -136,7 +136,7 @@ function FHH_UIUpdateList()
 				zoneId = ZoneInfo.getCurrentZoneId()
 				zoneName = zone --Current zone is already localized
 			else
-				zoneId = ZoneInfo.getZoneIdByName(zone)
+				zoneId = HHZoneLocale.zoneIdFromName(zone)
 				zoneName = HHZoneLocale.localize(zone)
 			end
 
