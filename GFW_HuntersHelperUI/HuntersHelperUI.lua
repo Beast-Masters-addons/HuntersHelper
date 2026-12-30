@@ -756,7 +756,7 @@ end
 
 function FHH_UIShowPetDetail(listItem)
 	local petInfo = listItem.petInfo
-	local familyInfo = LibPet.familyInfo(petInfo['family'])
+	local familyInfo = C_CreatureInfo.GetCreatureFamilyInfo(petInfo['family'])
 	--@debug@
 	print('Show pet details', petInfo['name'])
 	--@end-debug@
@@ -764,8 +764,8 @@ function FHH_UIShowPetDetail(listItem)
 
 	--local info = FHH_BeastInfo[petInfo['name']];
 
-	if (familyInfo and familyInfo['icon_texture']) then
-		FHH_UIDetailIcon:SetNormalTexture(familyInfo['icon_texture']);
+	if (familyInfo and familyInfo['iconFile']) then
+		FHH_UIDetailIcon:SetNormalTexture(familyInfo['iconFile']);
 	end
 
 	if petInfo['minlevel'] ~= nil then
@@ -887,10 +887,13 @@ function FHH_UISetBeastDetail(button, petInfo)
 			button.levelString = nil
 		end
 
-		local icon = LibPet.familyInfo(petInfo['family'])['icon_texture']
-		if (not icon) then
+		local creatureFamilyInfo = C_CreatureInfo.GetCreatureFamilyInfo(petInfo['family'])
+		local icon
+		if (not creatureFamilyInfo) then
 			--DevTools_Dump({"missing family?",[name]=info})
 			icon = "QuestionMark";
+		else
+			icon = creatureFamilyInfo['iconFile']
 		end
 		SetItemButtonTexture(button, icon);
 
@@ -1189,8 +1192,9 @@ function FHH_UIFamilyDropDown_Initialize()
 	info.checked = (FHH_UIFilterFamily == nil);
 	UIDropDownMenu_AddButton(info);
 
-	for id, _ in pairs(LibPet.getTable('Families')) do
-		info.text = LibPet.getLocalizedFamilyName(id)
+	for _, id in ipairs(C_CreatureInfo.GetCreatureFamilyIDs()) do --TODO: Use custom method to get only hunter pet families
+		local creatureFamilyInfo = C_CreatureInfo.GetCreatureFamilyInfo(id)
+		info.text = creatureFamilyInfo['name']
 		info.value = id
 		info.func = FHH_UIFamilyDropDown_OnClick;
 		info.checked = (FHH_UIFilterFamily == id);
