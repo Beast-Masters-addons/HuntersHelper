@@ -1,0 +1,857 @@
+# admin <weblate@quadduo.net>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Aku'mai Fisher"
+msgstr ""
+
+msgid "Aku'mai Snapjaw"
+msgstr ""
+
+msgid "Angerclaw Mauler"
+msgstr ""
+
+msgid "Ashenvale Bear"
+msgstr ""
+
+msgid "Ashmane Boar"
+msgstr ""
+
+msgid "Barbed Crustacean"
+msgstr ""
+
+msgid "Battleboar"
+msgstr ""
+
+msgid "Bellygrub"
+msgstr ""
+
+msgid "Black Bear Patriarch"
+msgstr ""
+
+msgid "Black Ravager"
+msgstr ""
+
+msgid "Black Ravager Mastiff"
+msgstr ""
+
+msgid "Blackrock Worg"
+msgstr ""
+
+msgid "Blackwind Warp Chaser"
+msgstr ""
+
+msgid "Blind Hunter"
+msgstr ""
+
+msgid "Blisterpaw Hyena"
+msgstr ""
+
+msgid "Bloodaxe Worg"
+msgstr ""
+
+msgid "Bloodfalcon"
+msgstr ""
+
+msgid "Bloodsnout Worg"
+msgstr ""
+
+msgid "Bonepaw Hyena"
+msgstr ""
+
+msgid "Bristleback Battleboar"
+msgstr ""
+
+msgid "Broken Tooth"
+msgstr ""
+
+msgid "Carrion Vulture"
+msgstr ""
+
+msgid "Cave Creeper"
+msgstr ""
+
+msgid "Clack the Reaver"
+msgstr ""
+
+msgid "Clattering Crawler"
+msgstr ""
+
+msgid "Cleft Scorpid"
+msgstr ""
+
+msgid "Cloud Serpent"
+msgstr ""
+
+msgid "Cobalt Serpent"
+msgstr ""
+
+msgid "Corrupted Mottled Boar"
+msgstr ""
+
+msgid "Corrupted Scorpid"
+msgstr ""
+
+msgid "Coyote"
+msgstr ""
+
+msgid "Coyote Packleader"
+msgstr ""
+
+msgid "Crag Boar"
+msgstr ""
+
+msgid "Crag Coyote"
+msgstr ""
+
+msgid "Crag Stalker"
+msgstr ""
+
+msgid "Creepthess"
+msgstr ""
+
+msgid "Dark Screecher"
+msgstr ""
+
+msgid "Darkfang Creeper"
+msgstr ""
+
+msgid "Darkfang Lurker"
+msgstr ""
+
+msgid "Darkfang Spider"
+msgstr ""
+
+msgid "Deadly Cleft Scorpid"
+msgstr ""
+
+msgid "Deadmire"
+msgstr ""
+
+msgid "Death Flayer"
+msgstr ""
+
+msgid "Death Howl"
+msgstr ""
+
+msgid "Deathlash Scorpid"
+msgstr ""
+
+msgid "Deathstrike Tarantula"
+msgstr ""
+
+msgid "Deep Stinger"
+msgstr ""
+
+msgid "Deepmoss Creeper"
+msgstr ""
+
+msgid "Deepmoss Webspinner"
+msgstr ""
+
+msgid "Den Mother"
+msgstr ""
+
+msgid "Deviate Adder"
+msgstr ""
+
+msgid "Deviate Coiler"
+msgstr ""
+
+msgid "Deviate Coiler Hatchling"
+msgstr ""
+
+msgid "Deviate Crocolisk"
+msgstr ""
+
+msgid "Deviate Dreadfang"
+msgstr ""
+
+msgid "Deviate Stinglash"
+msgstr ""
+
+msgid "Deviate Venomwing"
+msgstr ""
+
+msgid "Deviate Viper"
+msgstr ""
+
+msgid "Dire Mottled Boar"
+msgstr ""
+
+msgid "Diseased Grizzly"
+msgstr ""
+
+msgid "Diseased Wolf"
+msgstr ""
+
+msgid "Dread Flyer"
+msgstr ""
+
+msgid "Dread Ripper"
+msgstr ""
+
+msgid "Dreadmaw Crocolisk"
+msgstr ""
+
+msgid "Drywallow Crocolisk"
+msgstr ""
+
+msgid "Drywallow Daggermaw"
+msgstr ""
+
+msgid "Drywallow Snapper"
+msgstr ""
+
+msgid "Durotar Tiger"
+msgstr ""
+
+msgid "Eclipsion Dragonhawk"
+msgstr ""
+
+msgid "Elder Ashenvale Bear"
+msgstr ""
+
+msgid "Elder Cloud Serpent"
+msgstr ""
+
+msgid "Elder Crag Boar"
+msgstr ""
+
+msgid "Elder Crag Coyote"
+msgstr ""
+
+msgid "Elder Mistvale Gorilla"
+msgstr ""
+
+msgid "Elder Moss Creeper"
+msgstr ""
+
+msgid "Elder Mottled Boar"
+msgstr ""
+
+msgid "Elder Mountain Boar"
+msgstr ""
+
+msgid "Elder Plainstrider"
+msgstr ""
+
+msgid "Elder Shadowmaw Panther"
+msgstr ""
+
+msgid "Elder Shardtooth"
+msgstr ""
+
+msgid "Encrusted Surf Crawler"
+msgstr ""
+
+msgid "Felpaw Ravager"
+msgstr ""
+
+msgid "Felpaw Wolf"
+msgstr ""
+
+msgid "Feral Crag Coyote"
+msgstr ""
+
+msgid "Feral Mountain Lion"
+msgstr ""
+
+msgid "Ferocious Grizzled Bear"
+msgstr ""
+
+msgid "Fire Roc"
+msgstr ""
+
+msgid "Firetail Scorpid"
+msgstr ""
+
+msgid "Flatland Cougar"
+msgstr ""
+
+msgid "Fleeting Plainstrider"
+msgstr ""
+
+msgid "Forest Lurker"
+msgstr ""
+
+msgid "Forest Moss Creeper"
+msgstr ""
+
+msgid "Forest Spider"
+msgstr ""
+
+msgid "Foreststrider Fledgling"
+msgstr ""
+
+msgid "Frostsaber Cub"
+msgstr ""
+
+msgid "Frostsaber Huntress"
+msgstr ""
+
+msgid "Frostsaber Stalker"
+msgstr ""
+
+msgid "Ghost Saber"
+msgstr ""
+
+msgid "Ghostpaw Alpha"
+msgstr ""
+
+msgid "Ghostpaw Runner"
+msgstr ""
+
+msgid "Giant Foreststrider"
+msgstr ""
+
+msgid "Giant Moss Creeper"
+msgstr ""
+
+msgid "Giant Plains Creeper"
+msgstr ""
+
+msgid "Giant Surf Glider"
+msgstr ""
+
+msgid "Giant Webwood Spider"
+msgstr ""
+
+msgid "Giant Wetlands Crocolisk"
+msgstr ""
+
+msgid "Githyiss the Vile"
+msgstr ""
+
+msgid "Goretusk"
+msgstr ""
+
+msgid "Gray Bear"
+msgstr ""
+
+msgid "Gray Forest Wolf"
+msgstr ""
+
+msgid "Great Goretusk"
+msgstr ""
+
+msgid "Greater Duskbat"
+msgstr ""
+
+msgid "Greater Firebird"
+msgstr ""
+
+msgid "Greater Fleshripper"
+msgstr ""
+
+msgid "Greater Kraul Bat"
+msgstr ""
+
+msgid "Greater Tarantula"
+msgstr ""
+
+msgid "Greater Thunderhawk"
+msgstr ""
+
+msgid "Green Recluse"
+msgstr ""
+
+msgid "Groddoc Thunderer"
+msgstr ""
+
+msgid "Grunter"
+msgstr ""
+
+msgid "Hakkari Frostwing"
+msgstr ""
+
+msgid "Hakkari Sapper"
+msgstr ""
+
+msgid "Hulking Mountain Lion"
+msgstr ""
+
+msgid "Ice Claw Bear"
+msgstr ""
+
+msgid "Ironback"
+msgstr ""
+
+msgid "Ironbeak Hunter"
+msgstr ""
+
+msgid "Ironbeak Owl"
+msgstr ""
+
+msgid "Ironbeak Screecher"
+msgstr ""
+
+msgid "Ironfur Bear"
+msgstr ""
+
+msgid "Ironfur Patriarch"
+msgstr ""
+
+msgid "Jaguero Stalker"
+msgstr ""
+
+msgid "Jungle Thunderer"
+msgstr ""
+
+msgid "Juvenile Snow Leopard"
+msgstr ""
+
+msgid "King Bangalash"
+msgstr ""
+
+msgid "Kraul Bat"
+msgstr ""
+
+msgid "Kurzen War Tiger"
+msgstr ""
+
+msgid "Large Crag Boar"
+msgstr ""
+
+msgid "Large Loch Crocolisk"
+msgstr ""
+
+msgid "Leech Widow"
+msgstr ""
+
+msgid "Loch Crocolisk"
+msgstr ""
+
+msgid "Longsnout"
+msgstr ""
+
+msgid "Longtooth Howler"
+msgstr ""
+
+msgid "Longtooth Runner"
+msgstr ""
+
+msgid "Magram Bonepaw"
+msgstr ""
+
+msgid "Mangeclaw"
+msgstr ""
+
+msgid "Mangy Mountain Boar"
+msgstr ""
+
+msgid "Mangy Nightsaber"
+msgstr ""
+
+msgid "Mesa Buzzard"
+msgstr ""
+
+msgid "Mist Howler"
+msgstr ""
+
+msgid "Mistvale Gorilla"
+msgstr ""
+
+msgid "Monstrous Crawler"
+msgstr ""
+
+msgid "Monstrous Plaguebat"
+msgstr ""
+
+msgid "Moonstalker Runt"
+msgstr ""
+
+msgid "Moonstalker Sire"
+msgstr ""
+
+msgid "Mother Fang"
+msgstr ""
+
+msgid "Mottled Boar"
+msgstr ""
+
+msgid "Mottled Drywallow Crocolisk"
+msgstr ""
+
+msgid "Mountain Boar"
+msgstr ""
+
+msgid "Mountain Lion"
+msgstr ""
+
+msgid "Mudrock Snapjaw"
+msgstr ""
+
+msgid "Mudrock Tortoise"
+msgstr ""
+
+msgid "Night Web Matriarch"
+msgstr ""
+
+msgid "Night Web Spider"
+msgstr ""
+
+msgid "Nightsaber"
+msgstr ""
+
+msgid "Noxious Plaguebat"
+msgstr ""
+
+msgid "Oasis Snapjaw"
+msgstr ""
+
+msgid "Ol' Sooty"
+msgstr ""
+
+msgid "Olm the Wise"
+msgstr ""
+
+msgid "Ornery Plainstrider"
+msgstr ""
+
+msgid "Phoenix-Hawk Hatchling"
+msgstr ""
+
+msgid "Plague Lurker"
+msgstr ""
+
+msgid "Plaguebat"
+msgstr ""
+
+msgid "Plains Creeper"
+msgstr ""
+
+msgid "Porcine Entourage"
+msgstr ""
+
+msgid "Prairie Stalker"
+msgstr ""
+
+msgid "Prairie Wolf"
+msgstr ""
+
+msgid "Prairie Wolf Alpha"
+msgstr ""
+
+msgid "Princess"
+msgstr ""
+
+msgid "Prowler"
+msgstr ""
+
+msgid "Pygmy Surf Crawler"
+msgstr ""
+
+msgid "Rabid Blisterpaw"
+msgstr ""
+
+msgid "Ragged Scavenger"
+msgstr ""
+
+msgid "Raging Agam'ar"
+msgstr ""
+
+msgid "Ravage"
+msgstr ""
+
+msgid "Razzashi Cobra"
+msgstr ""
+
+msgid "Ridge Huntress"
+msgstr ""
+
+msgid "Ridge Stalker"
+msgstr ""
+
+msgid "Ridge Stalker Patriarch"
+msgstr ""
+
+msgid "Rip-Blade Ravager"
+msgstr ""
+
+msgid "Rockhide Boar"
+msgstr ""
+
+msgid "Rogue Vale Screecher"
+msgstr ""
+
+msgid "Rotting Agam'ar"
+msgstr ""
+
+msgid "Salt Flats Vulture"
+msgstr ""
+
+msgid "Saltwater Snapjaw"
+msgstr ""
+
+msgid "Savannah Patriarch"
+msgstr ""
+
+msgid "Sawtooth Snapper"
+msgstr ""
+
+msgid "Scarlet Tracking Hound"
+msgstr ""
+
+msgid "Scarred Crag Boar"
+msgstr ""
+
+msgid "Scorpashi Lasher"
+msgstr ""
+
+msgid "Scorpashi Snapper"
+msgstr ""
+
+msgid "Scorpashi Venomlash"
+msgstr ""
+
+msgid "Scorpid Dunestalker"
+msgstr ""
+
+msgid "Scorpid Hunter"
+msgstr ""
+
+msgid "Scorpid Reaver"
+msgstr ""
+
+msgid "Scorpid Tail Lasher"
+msgstr ""
+
+msgid "Scorpid Terror"
+msgstr ""
+
+msgid "Scorpid Worker"
+msgstr ""
+
+msgid "Scorpok Stinger"
+msgstr ""
+
+msgid "Sewer Beast"
+msgstr ""
+
+msgid "Shadow Panther"
+msgstr ""
+
+msgid "Shadowmaw Panther"
+msgstr ""
+
+msgid "Shanda the Spinner"
+msgstr ""
+
+msgid "Shardtooth Bear"
+msgstr ""
+
+msgid "Shore Crawler"
+msgstr ""
+
+msgid "Shrike Bat"
+msgstr ""
+
+msgid "Silithid Creeper"
+msgstr ""
+
+msgid "Silithid Swarmer"
+msgstr ""
+
+msgid "Silt Crawler"
+msgstr ""
+
+msgid "Silvermane Howler"
+msgstr ""
+
+msgid "Silvermane Stalker"
+msgstr ""
+
+msgid "Silvermane Wolf"
+msgstr ""
+
+msgid "Skettis Kaliri"
+msgstr ""
+
+msgid "Skittering Crustacean"
+msgstr ""
+
+msgid "Small Crag Boar"
+msgstr ""
+
+msgid "Snapjaw"
+msgstr ""
+
+msgid "Snapping Crustacean"
+msgstr ""
+
+msgid "Snarler"
+msgstr ""
+
+msgid "Snow Tracker Wolf"
+msgstr ""
+
+msgid "Son of Hakkar"
+msgstr ""
+
+msgid "Sparkleshell Snapper"
+msgstr ""
+
+msgid "Spawn of Hakkar"
+msgstr ""
+
+msgid "Spiteflayer"
+msgstr ""
+
+msgid "Starving Blisterpaw"
+msgstr ""
+
+msgid "Starving Mountain Lion"
+msgstr ""
+
+msgid "Starving Winter Wolf"
+msgstr ""
+
+msgid "Stonelash Flayer"
+msgstr ""
+
+msgid "Stonelash Pincer"
+msgstr ""
+
+msgid "Stonelash Scorpid"
+msgstr ""
+
+msgid "Stonetusk Boar"
+msgstr ""
+
+msgid "Stranglethorn Tiger"
+msgstr ""
+
+msgid "Strigid Hunter"
+msgstr ""
+
+msgid "Strigid Owl"
+msgstr ""
+
+msgid "Swamp Jaguar"
+msgstr ""
+
+msgid "Tarantula"
+msgstr ""
+
+msgid "The Rake"
+msgstr ""
+
+msgid "Thistle Bear"
+msgstr ""
+
+msgid "Thistle Boar"
+msgstr ""
+
+msgid "Thunderhawk Cloudscraper"
+msgstr ""
+
+msgid "Thunderhawk Hatchling"
+msgstr ""
+
+msgid "Tide Crawler"
+msgstr ""
+
+msgid "Timber"
+msgstr ""
+
+msgid "Timberweb Recluse"
+msgstr ""
+
+msgid "Twilight Runner"
+msgstr ""
+
+msgid "Un'Goro Thunderer"
+msgstr ""
+
+msgid "Vale Screecher"
+msgstr ""
+
+msgid "Venomous Cloud Serpent"
+msgstr ""
+
+msgid "Venomtail Scorpid"
+msgstr ""
+
+msgid "Vicious Night Web Spider"
+msgstr ""
+
+msgid "Vilebranch Raiding Wolf"
+msgstr ""
+
+msgid "Warp Chaser"
+msgstr ""
+
+msgid "Warp Hunter"
+msgstr ""
+
+msgid "Webwood Silkspinner"
+msgstr ""
+
+msgid "Webwood Venomfang"
+msgstr ""
+
+msgid "Wildthorn Lurker"
+msgstr ""
+
+msgid "Windroc Matriarch"
+msgstr ""
+
+msgid "Winter Wolf"
+msgstr ""
+
+msgid "Winterspring Owl"
+msgstr ""
+
+msgid "Winterspring Screecher"
+msgstr ""
+
+msgid "Witherbark Broodguard"
+msgstr ""
+
+msgid "Wood Lurker"
+msgstr ""
+
+msgid "Young Forest Bear"
+msgstr ""
+
+msgid "Young Goretusk"
+msgstr ""
+
+msgid "Young Mesa Buzzard"
+msgstr ""
+
+msgid "Young Panther"
+msgstr ""
+
+msgid "Young Stranglethorn Tiger"
+msgstr ""
+
+msgid "Young Thistle Boar"
+msgstr ""
+
+msgid "Zulian Panther"
+msgstr ""
+
+msgid "Zulian Prowler"
+msgstr ""
+
+msgid "Zulian Stalker"
+msgstr ""
+
+msgid "Lady Sathrah"
+msgstr ""
+
+msgid "Old Cliff Jumper"
+msgstr ""
+
+msgid "Panther"
+msgstr ""
