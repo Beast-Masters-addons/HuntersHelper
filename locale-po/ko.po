@@ -6,114 +6,117 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: admin <weblate@quadduo.net>\n"
+"Language-Team: Korean <https://weblate.quadduo.net/projects/fizzwidget-"
+"hunters-helper/beastnames/ko/>\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"PO-Revision-Date: 2026-12-30 22:01+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgid "Aku'mai Fisher"
-msgstr ""
+msgstr "아쿠마이거북"
 
 msgid "Aku'mai Snapjaw"
-msgstr ""
+msgstr "무쇠턱 아쿠마이거북"
 
 msgid "Angerclaw Mauler"
-msgstr ""
+msgstr "덩치큰 성난발톱곰"
 
 msgid "Ashenvale Bear"
-msgstr ""
+msgstr "잿빛골짜기곰"
 
 msgid "Ashmane Boar"
-msgstr ""
+msgstr "잿빛갈기멧돼지"
 
 msgid "Barbed Crustacean"
-msgstr ""
+msgstr "가시껍질게"
 
 msgid "Battleboar"
-msgstr ""
+msgstr "전투멧돼지"
 
 msgid "Bellygrub"
-msgstr ""
+msgstr "서리먹보"
 
 msgid "Black Bear Patriarch"
-msgstr ""
+msgstr "우두머리 흑곰"
 
 msgid "Black Ravager"
-msgstr ""
+msgstr "검은약탈자늑대"
 
 msgid "Black Ravager Mastiff"
-msgstr ""
+msgstr "우두머리 검은약탈자늑대"
 
 msgid "Blackrock Worg"
-msgstr ""
+msgstr "검은바위부족 검은늑대"
 
 msgid "Blackwind Warp Chaser"
 msgstr ""
 
 msgid "Blind Hunter"
-msgstr ""
+msgstr "눈먼사냥꾼"
 
 msgid "Blisterpaw Hyena"
-msgstr ""
+msgstr "문둥발하이에나"
 
 msgid "Bloodaxe Worg"
-msgstr ""
+msgstr "도끼부대 검은늑대"
 
 msgid "Bloodfalcon"
 msgstr ""
 
 msgid "Bloodsnout Worg"
-msgstr ""
+msgstr "붉은주둥이 검은늑대"
 
 msgid "Bonepaw Hyena"
-msgstr ""
+msgstr "뼈발톱하이에나"
 
 msgid "Bristleback Battleboar"
-msgstr ""
+msgstr "뾰족털일족 전투멧돼지"
 
 msgid "Broken Tooth"
-msgstr ""
+msgstr "부러진 송곳니"
 
 msgid "Carrion Vulture"
-msgstr ""
+msgstr "청소부 독수리"
 
 msgid "Cave Creeper"
 msgstr ""
 
 msgid "Clack the Reaver"
-msgstr ""
+msgstr "칼날집게발 딸깍이"
 
 msgid "Clattering Crawler"
-msgstr ""
+msgstr "딸각게"
 
 msgid "Cleft Scorpid"
 msgstr ""
 
 msgid "Cloud Serpent"
-msgstr ""
+msgstr "구름천둥매"
 
 msgid "Cobalt Serpent"
 msgstr ""
 
 msgid "Corrupted Mottled Boar"
-msgstr ""
+msgstr "오염된 점박이멧돼지"
 
 msgid "Corrupted Scorpid"
-msgstr ""
+msgstr "오염된 전갈"
 
 msgid "Coyote"
-msgstr ""
+msgstr "코요테"
 
 msgid "Coyote Packleader"
-msgstr ""
+msgstr "우두머리 코요테"
 
 msgid "Crag Boar"
-msgstr ""
+msgstr "멧돼지"
 
 msgid "Crag Coyote"
-msgstr ""
+msgstr "바위산코요테"
 
 msgid "Crag Stalker"
-msgstr ""
+msgstr "바위표범"
 
 msgid "Creepthess"
 msgstr ""
@@ -122,304 +125,304 @@ msgid "Dark Screecher"
 msgstr ""
 
 msgid "Darkfang Creeper"
-msgstr ""
+msgstr "검은송곳니 땅거미"
 
 msgid "Darkfang Lurker"
-msgstr ""
+msgstr "검은송곳니 늑대거미"
 
 msgid "Darkfang Spider"
-msgstr ""
+msgstr "검은송곳니 거미"
 
 msgid "Deadly Cleft Scorpid"
 msgstr ""
 
 msgid "Deadmire"
-msgstr ""
+msgstr "붉은눈늪지악어"
 
 msgid "Death Flayer"
-msgstr ""
+msgstr "맹독무당전갈"
 
 msgid "Death Howl"
 msgstr ""
 
 msgid "Deathlash Scorpid"
-msgstr ""
+msgstr "화염집게전갈"
 
 msgid "Deathstrike Tarantula"
-msgstr ""
+msgstr "맹독타란툴라"
 
 msgid "Deep Stinger"
 msgstr ""
 
 msgid "Deepmoss Creeper"
-msgstr ""
+msgstr "동굴이끼 땅거미"
 
 msgid "Deepmoss Webspinner"
-msgstr ""
+msgstr "동굴이끼 그물거미"
 
 msgid "Den Mother"
-msgstr ""
+msgstr "우두머리 엉겅퀴곰"
 
 msgid "Deviate Adder"
 msgstr ""
 
 msgid "Deviate Coiler"
-msgstr ""
+msgstr "돌연변이 뱀꼬리천둥매"
 
 msgid "Deviate Coiler Hatchling"
 msgstr ""
 
 msgid "Deviate Crocolisk"
-msgstr ""
+msgstr "돌연변이 악어"
 
 msgid "Deviate Dreadfang"
-msgstr ""
+msgstr "돌연변이 송곳니천둥매"
 
 msgid "Deviate Stinglash"
-msgstr ""
+msgstr "돌연변이 독침천둥매"
 
 msgid "Deviate Venomwing"
-msgstr ""
+msgstr "돌연변이 독날개천둥매"
 
 msgid "Deviate Viper"
 msgstr ""
 
 msgid "Dire Mottled Boar"
-msgstr ""
+msgstr "사나운 점박이멧돼지"
 
 msgid "Diseased Grizzly"
-msgstr ""
+msgstr "오염된 불곰"
 
 msgid "Diseased Wolf"
-msgstr ""
+msgstr "역병에 걸린 늑대"
 
 msgid "Dread Flyer"
-msgstr ""
+msgstr "공포의 검독수리"
 
 msgid "Dread Ripper"
-msgstr ""
+msgstr "공포의 식인독수리"
 
 msgid "Dreadmaw Crocolisk"
-msgstr ""
+msgstr "철갑악어"
 
 msgid "Drywallow Crocolisk"
-msgstr ""
+msgstr "늪지악어"
 
 msgid "Drywallow Daggermaw"
-msgstr ""
+msgstr "비수송곳니 늪지악어"
 
 msgid "Drywallow Snapper"
-msgstr ""
+msgstr "무쇠턱 늪지악어"
 
 msgid "Durotar Tiger"
-msgstr ""
+msgstr "듀로타 호랑이"
 
 msgid "Eclipsion Dragonhawk"
 msgstr ""
 
 msgid "Elder Ashenvale Bear"
-msgstr ""
+msgstr "덩치큰 잿빛골짜기곰"
 
 msgid "Elder Cloud Serpent"
-msgstr ""
+msgstr "덩치큰 구름천둥매"
 
 msgid "Elder Crag Boar"
-msgstr ""
+msgstr "덩치큰 멧돼지"
 
 msgid "Elder Crag Coyote"
-msgstr ""
+msgstr "덩치큰 바위산코요테"
 
 msgid "Elder Mistvale Gorilla"
-msgstr ""
+msgstr "덩치큰 안개계곡고릴라"
 
 msgid "Elder Moss Creeper"
-msgstr ""
+msgstr "덩치큰 이끼거미"
 
 msgid "Elder Mottled Boar"
-msgstr ""
+msgstr "덩치큰 점박이멧돼지"
 
 msgid "Elder Mountain Boar"
-msgstr ""
+msgstr "덩치큰 산돼지"
 
 msgid "Elder Plainstrider"
-msgstr ""
+msgstr "덩치큰 초원타조"
 
 msgid "Elder Shadowmaw Panther"
-msgstr ""
+msgstr "덩치큰 그림자퓨마"
 
 msgid "Elder Shardtooth"
-msgstr ""
+msgstr "덩치큰 톱니이빨곰"
 
 msgid "Encrusted Surf Crawler"
-msgstr ""
+msgstr "딱딱한 붉은톱니게"
 
 msgid "Felpaw Ravager"
-msgstr ""
+msgstr "갈퀴발톱 악령발늑대"
 
 msgid "Felpaw Wolf"
-msgstr ""
+msgstr "악령발늑대"
 
 msgid "Feral Crag Coyote"
-msgstr ""
+msgstr "흉포한 바위산코요테"
 
 msgid "Feral Mountain Lion"
-msgstr ""
+msgstr "흉포한 산사자"
 
 msgid "Ferocious Grizzled Bear"
-msgstr ""
+msgstr "사나운 불곰"
 
 msgid "Fire Roc"
-msgstr ""
+msgstr "화염 로크"
 
 msgid "Firetail Scorpid"
-msgstr ""
+msgstr "화염꼬리전갈"
 
 msgid "Flatland Cougar"
-msgstr ""
+msgstr "평원퓨마"
 
 msgid "Fleeting Plainstrider"
-msgstr ""
+msgstr "검은부리초원타조"
 
 msgid "Forest Lurker"
-msgstr ""
+msgstr "숲늑대거미"
 
 msgid "Forest Moss Creeper"
-msgstr ""
+msgstr "숲이끼거미"
 
 msgid "Forest Spider"
-msgstr ""
+msgstr "숲거미"
 
 msgid "Foreststrider Fledgling"
-msgstr ""
+msgstr "새끼 숲타조"
 
 msgid "Frostsaber Cub"
-msgstr ""
+msgstr "새끼 눈호랑이"
 
 msgid "Frostsaber Huntress"
-msgstr ""
+msgstr "어미 눈호랑이"
 
 msgid "Frostsaber Stalker"
-msgstr ""
+msgstr "굶주린 눈호랑이"
 
 msgid "Ghost Saber"
 msgstr ""
 
 msgid "Ghostpaw Alpha"
-msgstr ""
+msgstr "우두머리 유령발늑대"
 
 msgid "Ghostpaw Runner"
-msgstr ""
+msgstr "유령발늑대"
 
 msgid "Giant Foreststrider"
-msgstr ""
+msgstr "거대한 숲타조"
 
 msgid "Giant Moss Creeper"
-msgstr ""
+msgstr "거대한 이끼거미"
 
 msgid "Giant Plains Creeper"
-msgstr ""
+msgstr "거대한 평원타란툴라"
 
 msgid "Giant Surf Glider"
-msgstr ""
+msgstr "거대한 파도거북"
 
 msgid "Giant Webwood Spider"
-msgstr ""
+msgstr "거대한 나무그물 거미"
 
 msgid "Giant Wetlands Crocolisk"
-msgstr ""
+msgstr "거대한 습지악어"
 
 msgid "Githyiss the Vile"
-msgstr ""
+msgstr "흉측한 기시이스"
 
 msgid "Goretusk"
-msgstr ""
+msgstr "뿔엄니멧돼지"
 
 msgid "Gray Bear"
-msgstr ""
+msgstr "회색곰"
 
 msgid "Gray Forest Wolf"
-msgstr ""
+msgstr "회색 숲늑대"
 
 msgid "Great Goretusk"
-msgstr ""
+msgstr "큰 뿔엄니멧돼지"
 
 msgid "Greater Duskbat"
-msgstr ""
+msgstr "거대한 그늘박쥐"
 
 msgid "Greater Firebird"
 msgstr ""
 
 msgid "Greater Fleshripper"
-msgstr ""
+msgstr "거대한 식인독수리"
 
 msgid "Greater Kraul Bat"
 msgstr ""
 
 msgid "Greater Tarantula"
-msgstr ""
+msgstr "거대한 타란툴라"
 
 msgid "Greater Thunderhawk"
-msgstr ""
+msgstr "거대한 천둥매"
 
 msgid "Green Recluse"
-msgstr ""
+msgstr "녹색그늘거미"
 
 msgid "Groddoc Thunderer"
-msgstr ""
+msgstr "그로독 천둥고릴라"
 
 msgid "Grunter"
-msgstr ""
+msgstr "꿀꿀이"
 
 msgid "Hakkari Frostwing"
-msgstr ""
+msgstr "학카르 서리날개천둥매"
 
 msgid "Hakkari Sapper"
-msgstr ""
+msgstr "학카르 채찍천둥매"
 
 msgid "Hulking Mountain Lion"
-msgstr ""
+msgstr "덩치큰 산사자"
 
 msgid "Ice Claw Bear"
-msgstr ""
+msgstr "얼음발톱흰곰"
 
 msgid "Ironback"
 msgstr ""
 
 msgid "Ironbeak Hunter"
-msgstr ""
+msgstr "사나운 무쇠부리 올빼미"
 
 msgid "Ironbeak Owl"
-msgstr ""
+msgstr "무쇠부리 올빼미"
 
 msgid "Ironbeak Screecher"
-msgstr ""
+msgstr "비명소리 무쇠부리 올빼미"
 
 msgid "Ironfur Bear"
-msgstr ""
+msgstr "무쇠가죽곰"
 
 msgid "Ironfur Patriarch"
-msgstr ""
+msgstr "우두머리 무쇠가죽곰"
 
 msgid "Jaguero Stalker"
-msgstr ""
+msgstr "긴발톱 흑표범"
 
 msgid "Jungle Thunderer"
-msgstr ""
+msgstr "천둥고릴라"
 
 msgid "Juvenile Snow Leopard"
-msgstr ""
+msgstr "어린 눈표범"
 
 msgid "King Bangalash"
-msgstr ""
+msgstr "야수왕 뱅갈라시"
 
 msgid "Kraul Bat"
-msgstr ""
+msgstr "동굴박쥐"
 
 msgid "Kurzen War Tiger"
-msgstr ""
+msgstr "쿠르젠 전투호랑이"
 
 msgid "Large Crag Boar"
-msgstr ""
+msgstr "큰 멧돼지"
 
 msgid "Large Loch Crocolisk"
 msgstr ""
@@ -428,136 +431,136 @@ msgid "Leech Widow"
 msgstr ""
 
 msgid "Loch Crocolisk"
-msgstr ""
+msgstr "호수악어"
 
 msgid "Longsnout"
-msgstr ""
+msgstr "긴주둥이멧돼지"
 
 msgid "Longtooth Howler"
-msgstr ""
+msgstr "긴울음 송곳니늑대"
 
 msgid "Longtooth Runner"
-msgstr ""
+msgstr "긴다리 송곳니늑대"
 
 msgid "Magram Bonepaw"
-msgstr ""
+msgstr "마그람일족 하이에나"
 
 msgid "Mangeclaw"
-msgstr ""
+msgstr "썩은발톱"
 
 msgid "Mangy Mountain Boar"
-msgstr ""
+msgstr "병든 산돼지"
 
 msgid "Mangy Nightsaber"
-msgstr ""
+msgstr "병든 흑호"
 
 msgid "Mesa Buzzard"
-msgstr ""
+msgstr "절벽대머리수리"
 
 msgid "Mist Howler"
-msgstr ""
+msgstr "긴울음 안개늑대"
 
 msgid "Mistvale Gorilla"
-msgstr ""
+msgstr "안개계곡고릴라"
 
 msgid "Monstrous Crawler"
-msgstr ""
+msgstr "괴물게"
 
 msgid "Monstrous Plaguebat"
-msgstr ""
+msgstr "기괴한 역병박쥐"
 
 msgid "Moonstalker Runt"
-msgstr ""
+msgstr "새끼 달표범"
 
 msgid "Moonstalker Sire"
-msgstr ""
+msgstr "덩치큰 달표범"
 
 msgid "Mother Fang"
-msgstr ""
+msgstr "여왕 굴거미"
 
 msgid "Mottled Boar"
-msgstr ""
+msgstr "점박이멧돼지"
 
 msgid "Mottled Drywallow Crocolisk"
-msgstr ""
+msgstr "얼룩무늬 늪지악어"
 
 msgid "Mountain Boar"
-msgstr ""
+msgstr "산돼지"
 
 msgid "Mountain Lion"
-msgstr ""
+msgstr "산사자"
 
 msgid "Mudrock Snapjaw"
-msgstr ""
+msgstr "무쇠턱 진흙바위거북"
 
 msgid "Mudrock Tortoise"
-msgstr ""
+msgstr "진흙바위거북"
 
 msgid "Night Web Matriarch"
-msgstr ""
+msgstr "여왕 검은그물거미"
 
 msgid "Night Web Spider"
-msgstr ""
+msgstr "검은그물거미"
 
 msgid "Nightsaber"
-msgstr ""
+msgstr "흑호"
 
 msgid "Noxious Plaguebat"
-msgstr ""
+msgstr "맹독 역병박쥐"
 
 msgid "Oasis Snapjaw"
-msgstr ""
+msgstr "오아시스 무쇠턱거북"
 
 msgid "Ol' Sooty"
-msgstr ""
+msgstr "늙은곰 수티"
 
 msgid "Olm the Wise"
-msgstr ""
+msgstr "지혜의 오름"
 
 msgid "Ornery Plainstrider"
-msgstr ""
+msgstr "뾰족부리초원타조"
 
 msgid "Phoenix-Hawk Hatchling"
 msgstr ""
 
 msgid "Plague Lurker"
-msgstr ""
+msgstr "돌연변이 늑대거미"
 
 msgid "Plaguebat"
-msgstr ""
+msgstr "역병박쥐"
 
 msgid "Plains Creeper"
-msgstr ""
+msgstr "평원타란툴라"
 
 msgid "Porcine Entourage"
-msgstr ""
+msgstr "사랑에 빠진 멧돼지"
 
 msgid "Prairie Stalker"
-msgstr ""
+msgstr "긴발톱 초원늑대"
 
 msgid "Prairie Wolf"
-msgstr ""
+msgstr "초원늑대"
 
 msgid "Prairie Wolf Alpha"
-msgstr ""
+msgstr "우두머리 초원늑대"
 
 msgid "Princess"
-msgstr ""
+msgstr "공주"
 
 msgid "Prowler"
-msgstr ""
+msgstr "굶주린 늑대"
 
 msgid "Pygmy Surf Crawler"
-msgstr ""
+msgstr "새끼 붉은톱니게"
 
 msgid "Rabid Blisterpaw"
-msgstr ""
+msgstr "광포한 문둥발하이에나"
 
 msgid "Ragged Scavenger"
-msgstr ""
+msgstr "승냥이"
 
 msgid "Raging Agam'ar"
-msgstr ""
+msgstr "흉포한 아가마르"
 
 msgid "Ravage"
 msgstr ""
@@ -566,226 +569,226 @@ msgid "Razzashi Cobra"
 msgstr ""
 
 msgid "Ridge Huntress"
-msgstr ""
+msgstr "덩치큰 바위산표범"
 
 msgid "Ridge Stalker"
-msgstr ""
+msgstr "바위산표범"
 
 msgid "Ridge Stalker Patriarch"
-msgstr ""
+msgstr "우두머리 바위산표범"
 
 msgid "Rip-Blade Ravager"
 msgstr ""
 
 msgid "Rockhide Boar"
-msgstr ""
+msgstr "돌가죽멧돼지"
 
 msgid "Rogue Vale Screecher"
-msgstr ""
+msgstr "사나운 계곡천둥매"
 
 msgid "Rotting Agam'ar"
-msgstr ""
+msgstr "썩어가는 아가마르"
 
 msgid "Salt Flats Vulture"
-msgstr ""
+msgstr "소금 평원 독수리"
 
 msgid "Saltwater Snapjaw"
-msgstr ""
+msgstr "무쇠턱바다거북"
 
 msgid "Savannah Patriarch"
-msgstr ""
+msgstr "우두머리 사바나 사자"
 
 msgid "Sawtooth Snapper"
-msgstr ""
+msgstr "무쇠턱 톱니악어"
 
 msgid "Scarlet Tracking Hound"
-msgstr ""
+msgstr "붉은십자군 추적용 하이에나"
 
 msgid "Scarred Crag Boar"
-msgstr ""
+msgstr "사나운 멧돼지"
 
 msgid "Scorpashi Lasher"
-msgstr ""
+msgstr "스콜파시 꼬리전갈"
 
 msgid "Scorpashi Snapper"
-msgstr ""
+msgstr "스콜파시 집게전갈"
 
 msgid "Scorpashi Venomlash"
-msgstr ""
+msgstr "스콜파시 맹독전갈"
 
 msgid "Scorpid Dunestalker"
-msgstr ""
+msgstr "모래언덕전갈"
 
 msgid "Scorpid Hunter"
-msgstr ""
+msgstr "사막전갈"
 
 msgid "Scorpid Reaver"
-msgstr ""
+msgstr "붉은독전갈"
 
 msgid "Scorpid Tail Lasher"
-msgstr ""
+msgstr "채찍꼬리전갈"
 
 msgid "Scorpid Terror"
-msgstr ""
+msgstr "점박이독전갈"
 
 msgid "Scorpid Worker"
-msgstr ""
+msgstr "일꾼전갈"
 
 msgid "Scorpok Stinger"
-msgstr ""
+msgstr "스콜포크 독침전갈"
 
 msgid "Sewer Beast"
-msgstr ""
+msgstr "시궁창 악어"
 
 msgid "Shadow Panther"
-msgstr ""
+msgstr "흑표범"
 
 msgid "Shadowmaw Panther"
-msgstr ""
+msgstr "그림자퓨마"
 
 msgid "Shanda the Spinner"
-msgstr ""
+msgstr "검은올가미 샨다"
 
 msgid "Shardtooth Bear"
-msgstr ""
+msgstr "톱니이빨곰"
 
 msgid "Shore Crawler"
-msgstr ""
+msgstr "큰집게발 바닷게"
 
 msgid "Shrike Bat"
-msgstr ""
+msgstr "무덤박쥐"
 
 msgid "Silithid Creeper"
-msgstr ""
+msgstr "독침 실리시드"
 
 msgid "Silithid Swarmer"
-msgstr ""
+msgstr "우두머리 실리시드"
 
 msgid "Silt Crawler"
-msgstr ""
+msgstr "늪지게"
 
 msgid "Silvermane Howler"
-msgstr ""
+msgstr "긴울음 은빛갈기늑대"
 
 msgid "Silvermane Stalker"
-msgstr ""
+msgstr "긴발톱 은빛갈기늑대"
 
 msgid "Silvermane Wolf"
-msgstr ""
+msgstr "은빛갈기늑대"
 
 msgid "Skettis Kaliri"
 msgstr ""
 
 msgid "Skittering Crustacean"
-msgstr ""
+msgstr "뾰족껍질게"
 
 msgid "Small Crag Boar"
-msgstr ""
+msgstr "작은 멧돼지"
 
 msgid "Snapjaw"
-msgstr ""
+msgstr "무쇠턱거북"
 
 msgid "Snapping Crustacean"
-msgstr ""
+msgstr "집게껍질게"
 
 msgid "Snarler"
-msgstr ""
+msgstr "스날러"
 
 msgid "Snow Tracker Wolf"
-msgstr ""
+msgstr "새끼 겨울늑대"
 
 msgid "Son of Hakkar"
-msgstr ""
+msgstr "학카르의 자손"
 
 msgid "Sparkleshell Snapper"
-msgstr ""
+msgstr "무쇠턱 소금껍질거북"
 
 msgid "Spawn of Hakkar"
-msgstr ""
+msgstr "학카르의 피조물"
 
 msgid "Spiteflayer"
-msgstr ""
+msgstr "재앙의 검은발톱"
 
 msgid "Starving Blisterpaw"
-msgstr ""
+msgstr "굶주린 문둥발하이에나"
 
 msgid "Starving Mountain Lion"
-msgstr ""
+msgstr "굶주린 산사자"
 
 msgid "Starving Winter Wolf"
-msgstr ""
+msgstr "굶주린 겨울늑대"
 
 msgid "Stonelash Flayer"
-msgstr ""
+msgstr "돌꼬리채찍전갈"
 
 msgid "Stonelash Pincer"
-msgstr ""
+msgstr "돌꼬리집게전갈"
 
 msgid "Stonelash Scorpid"
-msgstr ""
+msgstr "돌꼬리전갈"
 
 msgid "Stonetusk Boar"
-msgstr ""
+msgstr "돌엄니멧돼지"
 
 msgid "Stranglethorn Tiger"
-msgstr ""
+msgstr "가시덤불 호랑이"
 
 msgid "Strigid Hunter"
-msgstr ""
+msgstr "푸른부리 스트리기드 올빼미"
 
 msgid "Strigid Owl"
-msgstr ""
+msgstr "스트리기드 올빼미"
 
 msgid "Swamp Jaguar"
-msgstr ""
+msgstr "늪지재규어"
 
 msgid "Tarantula"
-msgstr ""
+msgstr "타란툴라"
 
 msgid "The Rake"
-msgstr ""
+msgstr "갈퀴"
 
 msgid "Thistle Bear"
-msgstr ""
+msgstr "엉겅퀴곰"
 
 msgid "Thistle Boar"
-msgstr ""
+msgstr "엉겅퀴멧돼지"
 
 msgid "Thunderhawk Cloudscraper"
-msgstr ""
+msgstr "비단천둥매"
 
 msgid "Thunderhawk Hatchling"
-msgstr ""
+msgstr "새끼 천둥매"
 
 msgid "Tide Crawler"
-msgstr ""
+msgstr "왕바닷게"
 
 msgid "Timber"
-msgstr ""
+msgstr "팀버"
 
 msgid "Timberweb Recluse"
-msgstr ""
+msgstr "그물나무그늘거미"
 
 msgid "Twilight Runner"
-msgstr ""
+msgstr "황혼의 흑표범"
 
 msgid "Un'Goro Thunderer"
-msgstr ""
+msgstr "운고로 천둥고릴라"
 
 msgid "Vale Screecher"
-msgstr ""
+msgstr "계곡천둥매"
 
 msgid "Venomous Cloud Serpent"
-msgstr ""
+msgstr "맹독 구름천둥매"
 
 msgid "Venomtail Scorpid"
-msgstr ""
+msgstr "맹독전갈"
 
 msgid "Vicious Night Web Spider"
-msgstr ""
+msgstr "흉포한 검은그물거미"
 
 msgid "Vilebranch Raiding Wolf"
-msgstr ""
+msgstr "썩은가지일족의 길들인 늑대"
 
 msgid "Warp Chaser"
 msgstr ""
@@ -794,49 +797,49 @@ msgid "Warp Hunter"
 msgstr ""
 
 msgid "Webwood Silkspinner"
-msgstr ""
+msgstr "나무그물 비단거미"
 
 msgid "Webwood Venomfang"
-msgstr ""
+msgstr "나무그물 독거미"
 
 msgid "Wildthorn Lurker"
-msgstr ""
+msgstr "찔레가시 늑대거미"
 
 msgid "Windroc Matriarch"
 msgstr ""
 
 msgid "Winter Wolf"
-msgstr ""
+msgstr "겨울늑대"
 
 msgid "Winterspring Owl"
-msgstr ""
+msgstr "여명의설원 올빼미"
 
 msgid "Winterspring Screecher"
-msgstr ""
+msgstr "비명소리 여명의설원 올빼미"
 
 msgid "Witherbark Broodguard"
-msgstr ""
+msgstr "마른나무껍질부족 혈거미"
 
 msgid "Wood Lurker"
-msgstr ""
+msgstr "나무늑대거미"
 
 msgid "Young Forest Bear"
-msgstr ""
+msgstr "새끼곰"
 
 msgid "Young Goretusk"
-msgstr ""
+msgstr "새끼 뿔엄니멧돼지"
 
 msgid "Young Mesa Buzzard"
-msgstr ""
+msgstr "새끼 절벽대머리수리"
 
 msgid "Young Panther"
-msgstr ""
+msgstr "새끼 퓨마"
 
 msgid "Young Stranglethorn Tiger"
-msgstr ""
+msgstr "새끼 가시덤불 호랑이"
 
 msgid "Young Thistle Boar"
-msgstr ""
+msgstr "새끼 엉겅퀴멧돼지"
 
 msgid "Zulian Panther"
 msgstr ""
