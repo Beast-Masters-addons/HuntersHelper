@@ -843,3 +843,12 @@ msgstr "Zulian Prowler"
 
 msgid "Zulian Stalker"
 msgstr "Zulian Stalker"
+
+msgid "Lady Sathrah"
+msgstr "Lady Sathrah"
+
+msgid "Old Cliff Jumper"
+msgstr "Old Cliff Jumper"
+
+msgid "Panther"
+msgstr "Panther"
