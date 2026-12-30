@@ -852,3 +852,234 @@ msgstr "Old Cliff Jumper"
 
 msgid "Panther"
 msgstr "Panther"
+
+msgid "Bhag'Thera"
+msgstr "Bhag'Thera"
+
+msgid "Verheeren"
+msgstr "Verheeren"
+
+msgid "Agam'ar"
+msgstr "Agam'ar"
+
+msgid "Arash-ethis"
+msgstr "Arash-ethis"
+
+msgid "Barnabus"
+msgstr "Barnabus"
+
+msgid "Besseleth"
+msgstr "Besseleth"
+
+msgid "Bjarn"
+msgstr "Bjarn"
+
+msgid "Bloodhawk"
+msgstr "Bloodhawk"
+
+msgid "Bloodmaul Battle Worg"
+msgstr "Bloodmaul Battle Worg"
+
+msgid "Bloodmaul Dire Wolf"
+msgstr "Bloodmaul Dire Wolf"
+
+msgid "Chatter"
+msgstr "Chatter"
+
+msgid "Coilskar Cobra"
+msgstr "Coilskar Cobra"
+
+msgid "Crazed Dragonhawk"
+msgstr "Crazed Dragonhawk"
+
+msgid "Dark Worg"
+msgstr "Dark Worg"
+
+msgid "Dreadfang Lurker"
+msgstr "Dreadfang Lurker"
+
+msgid "Dreadfang Widow"
+msgstr "Dreadfang Widow"
+
+msgid "Elder Springpaw"
+msgstr "Elder Springpaw"
+
+msgid "Enraged Ravager"
+msgstr "Enraged Ravager"
+
+msgid "Felsworn Scalewing"
+msgstr "Felsworn Scalewing"
+
+msgid "Female Kaliri Hatchling"
+msgstr "Female Kaliri Hatchling"
+
+msgid "Feral Dragonhawk Hatchling"
+msgstr "Feral Dragonhawk Hatchling"
+
+msgid "Ghamoo-Ra"
+msgstr "Ghamoo-Ra"
+
+msgid "Ghostclaw Lynx"
+msgstr "Ghostclaw Lynx"
+
+msgid "Ghostclaw Ravager"
+msgstr "Ghostclaw Ravager"
+
+msgid "Greater Windroc"
+msgstr "Greater Windroc"
+
+msgid "Gutripper"
+msgstr "Gutripper"
+
+msgid "Kaliri Matriarch"
+msgstr "Kaliri Matriarch"
+
+msgid "Kaliri Swooper"
+msgstr "Kaliri Swooper"
+
+msgid "Krellack"
+msgstr "Krellack"
+
+msgid "Kresh"
+msgstr "Kresh"
+
+msgid "Lupos"
+msgstr "Lupos"
+
+msgid "Male Kaliri Hatchling"
+msgstr "Male Kaliri Hatchling"
+
+msgid "Mazzranache"
+msgstr "Mazzranache"
+
+msgid "Mongress"
+msgstr "Mongress"
+
+msgid "Murk Slitherer"
+msgstr "Murk Slitherer"
+
+msgid "Murk Spitter"
+msgstr "Murk Spitter"
+
+msgid "Naraxis"
+msgstr "Naraxis"
+
+msgid "Old Grizzlegut"
+msgstr "Old Grizzlegut"
+
+msgid "Plagued Swine"
+msgstr "Plagued Swine"
+
+msgid "Quillfang Ravager"
+msgstr "Quillfang Ravager"
+
+msgid "Quillfang Skitterer"
+msgstr "Quillfang Skitterer"
+
+msgid "Rabid Crag Coyote"
+msgstr "Rabid Crag Coyote"
+
+msgid "Ravager Specimen"
+msgstr "Ravager Specimen"
+
+msgid "Ravenous Windroc"
+msgstr "Ravenous Windroc"
+
+msgid "Razorfang Hatchling"
+msgstr "Razorfang Hatchling"
+
+msgid "Razzashi Adder"
+msgstr "Razzashi Adder"
+
+msgid "Razzashi Serpent"
+msgstr "Razzashi Serpent"
+
+msgid "Rekk'tilac"
+msgstr "Rekk'tilac"
+
+msgid "Ripfang Lynx"
+msgstr "Ripfang Lynx"
+
+msgid "Ripscale"
+msgstr "Ripscale"
+
+msgid "Roc"
+msgstr "Roc"
+
+msgid "Sarkoth"
+msgstr "Sarkoth"
+
+msgid "Scalewing Serpent"
+msgstr "Scalewing Serpent"
+
+msgid "Scorchshell Pincer"
+msgstr "Scorchshell Pincer"
+
+msgid "Scorpid Bonecrawler"
+msgstr "Scorpid Bonecrawler"
+
+msgid "Scorpid Duneburrower"
+msgstr "Scorpid Duneburrower"
+
+msgid "Searing Roc"
+msgstr "Searing Roc"
+
+msgid "Shadowwing Owl"
+msgstr "Shadowwing Owl"
+
+msgid "Sin'Dall"
+msgstr "Sin'Dall"
+
+msgid "Sri'skulk"
+msgstr "Sri'skulk"
+
+msgid "Swiftwing Shredder"
+msgstr "Swiftwing Shredder"
+
+msgid "Thornfang Ravager"
+msgstr "Thornfang Ravager"
+
+msgid "Thornfang Venomspitter"
+msgstr "Thornfang Venomspitter"
+
+msgid "Timber Worg"
+msgstr "Timber Worg"
+
+msgid "U'cha"
+msgstr "U'cha"
+
+msgid "Uhk'loc"
+msgstr "Uhk'loc"
+
+msgid "Venomlash Scorpid"
+msgstr "Venomlash Scorpid"
+
+msgid "Venomtip Scorpid"
+msgstr "Venomtip Scorpid"
+
+msgid "Vile Sting"
+msgstr "Vile Sting"
+
+msgid "Warp Stalker"
+msgstr "Warp Stalker"
+
+msgid "Washte Pawne"
+msgstr "Washte Pawne"
+
+msgid "Wayward Buzzard"
+msgstr "Wayward Buzzard"
+
+msgid "Windroc"
+msgstr "Windroc"
+
+msgid "Windroc Hunter"
+msgstr "Windroc Hunter"
+
+msgid "Windroc Huntress"
+msgstr "Windroc Huntress"
+
+msgid "Worg"
+msgstr "Worg"
+
+msgid "Zaricotl"
+msgstr "Zaricotl"
