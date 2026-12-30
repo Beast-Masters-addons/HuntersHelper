@@ -1,9 +1,9 @@
 _G['HHZoneLocale'] = {}
 local HHZoneLocale = _G['HHZoneLocale']
 
-HHZoneLocale.babble = _G.LibStub("LibBabble-SubZone-3.0") -- where Module is what you want.
-HHZoneLocale.babble_table = HHZoneLocale.babble:GetLookupTable()
-HHZoneLocale.babble_table_reverse = HHZoneLocale.babble:GetReverseLookupTable()
+local SubZone = _G.LibStub("LibBabble-SubZone-3.0")
+HHZoneLocale.babble_table = SubZone:GetLookupTable()
+HHZoneLocale.babble_table_reverse = SubZone:GetReverseLookupTable()
 
 function HHZoneLocale.unlocalize(zoneName)
     local key = HHZoneLocale.babble_table_reverse[zoneName]
@@ -24,7 +24,6 @@ function HHZoneLocale.localize(zoneName)
 end
 
 function HHZoneLocale.zoneIdFromName(zoneName)
-    zoneName = HHZoneLocale.unlocalize(zoneName)
-    assert(_G['ZonesNameToId'][zoneName], ("Zone ID for %s not found"):format(zoneName))
-    return _G['ZonesNameToId'][zoneName]
+    assert(SubZone.MapData.AreaToID[zoneName], ("Zone ID for %s not found"):format(zoneName))
+    return SubZone.MapData.AreaToID[zoneName]
 end
