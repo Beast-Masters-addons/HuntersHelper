@@ -4,6 +4,7 @@ ignore:
   - scripts
   - FrameXML
   - tests
+  - locale-po
 
 externals:
   libs/BM-utils:
