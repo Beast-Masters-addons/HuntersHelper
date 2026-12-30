@@ -861,10 +861,10 @@ msgid "Panther"
 msgstr ""
 
 msgid "Bhag'Thera"
-msgstr ""
+msgstr "바그테라"
 
 msgid "Verheeren"
-msgstr ""
+msgstr "Ravage"
 
 #, fuzzy
 #| msgid "Raging Agam'ar"
