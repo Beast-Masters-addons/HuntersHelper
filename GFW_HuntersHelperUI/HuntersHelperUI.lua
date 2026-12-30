@@ -805,7 +805,10 @@ function FHH_UIShowPetSpells(listItem)
 	end
 
 	for spellIcon, rank in pairs(listItem.petSpells) do
-		local spellInfo = PetSpells.getSpellPropertiesByIcon(spellIcon, rank)
+		local spellId = PetSpells.getSpellFromIcon(spellIcon, rank)
+		local spellInfo = PetSpells.getSpellInfo(spellId)
+		local spellName = C_Spell.GetSpellName(spellId)
+
 		if spellInfo ~= nil then
 
 			detailNum = detailNum + 1;
@@ -822,7 +825,7 @@ function FHH_UIShowPetSpells(listItem)
 
 			local buttonName = detailItem:GetName();
 			local nameText = getglobal(buttonName.."Name");
-			nameText:SetText(FHH_SpellDescription(spellInfo['name'], rank, true));
+			nameText:SetText(FHH_SpellDescription(spellName, rank, true));
 			if (HHSpells:isSpellKnown(spellIcon, rank)) then
 				nameText:SetTextColor(GRAY_FONT_COLOR.r, GRAY_FONT_COLOR.g, GRAY_FONT_COLOR.b);
 			else
@@ -836,9 +839,7 @@ function FHH_UIShowPetSpells(listItem)
 				end
 			end
 
-			--local spellID = GFWTable.KeyOf(FHH_SpellIDsToTokens, spellToken);
-			--local _, _, icon = GetSpellInfo(spellInfo['id']);
-			SetItemButtonTexture(detailItem, spellInfo['icon_texture']);
+			SetItemButtonTexture(detailItem, spellInfo['texture']);
 
 			local levelText = getglobal(buttonName.."Count");
 			levelText:SetText("");
@@ -1267,11 +1268,12 @@ function FHH_UIDetailItem_OnEnter(self)
 		local levelString = self.levelString or ''
 
 		local typeString = LibPet.getClassificationString(self.petInfo['classification'])
+		local creatureFamilyInfo = C_CreatureInfo.GetCreatureFamilyInfo(info['family'])
 		if (typeString) then
-			GameTooltip:AddLine(string.format(TOOLTIP_UNIT_LEVEL_CLASS_TYPE, levelString, LibPet.getLocalizedFamilyName(info['family']), typeString),
+			GameTooltip:AddLine(string.format(TOOLTIP_UNIT_LEVEL_CLASS_TYPE, levelString, creatureFamilyInfo['name'], typeString),
 				HIGHLIGHT_FONT_COLOR.r, HIGHLIGHT_FONT_COLOR.g, HIGHLIGHT_FONT_COLOR.b);
 		else
-			GameTooltip:AddLine(string.format(TOOLTIP_UNIT_LEVEL_CLASS, levelString, LibPet.getLocalizedFamilyName(info['family'])),
+			GameTooltip:AddLine(string.format(TOOLTIP_UNIT_LEVEL_CLASS, levelString, creatureFamilyInfo['name']),
 				HIGHLIGHT_FONT_COLOR.r, HIGHLIGHT_FONT_COLOR.g, HIGHLIGHT_FONT_COLOR.b);
 		end
 		local diet = LibPet.getDietStrings(self.petInfo['family'])
