@@ -6,843 +6,846 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: admin <weblate@quadduo.net>\n"
+"Language-Team: German <https://weblate.quadduo.net/projects/fizzwidget-"
+"hunters-helper/beastnames/de/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-30 21:34+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgid "Aku'mai Fisher"
-msgstr ""
+msgstr "Fischschnapper von Aku'mai"
 
 msgid "Aku'mai Snapjaw"
-msgstr ""
+msgstr "Schnappkiefer von Aku'mai"
 
 msgid "Angerclaw Mauler"
-msgstr ""
+msgstr "Wutklauenraufer"
 
 msgid "Ashenvale Bear"
-msgstr ""
+msgstr "Ashenvale-Bär"
 
 msgid "Ashmane Boar"
-msgstr ""
+msgstr "Aschmähneneber"
 
 msgid "Barbed Crustacean"
-msgstr ""
+msgstr "Stacheliges Krustentier"
 
 msgid "Battleboar"
-msgstr ""
+msgstr "Kampfeber"
 
 msgid "Bellygrub"
-msgstr ""
+msgstr "Stopfwanst"
 
 msgid "Black Bear Patriarch"
-msgstr ""
+msgstr "Schwarzbärenpatriarch"
 
 msgid "Black Ravager"
-msgstr ""
+msgstr "Schwarzer Verheerer"
 
 msgid "Black Ravager Mastiff"
-msgstr ""
+msgstr "Schwarzer Verheerermastiff"
 
 msgid "Blackrock Worg"
-msgstr ""
+msgstr "Worg des Schwarzfels"
 
 msgid "Blackwind Warp Chaser"
-msgstr ""
+msgstr "Schattenwindhetzer"
 
 msgid "Blind Hunter"
-msgstr ""
+msgstr "Blinder Jäger"
 
 msgid "Blisterpaw Hyena"
-msgstr ""
+msgstr "Eiterpfotenhyäne"
 
 msgid "Bloodaxe Worg"
-msgstr ""
+msgstr "Worg der Blutäxte"
 
 msgid "Bloodfalcon"
-msgstr ""
+msgstr "Bluthabicht"
 
 msgid "Bloodsnout Worg"
-msgstr ""
+msgstr "Blutschnauzenworg"
 
 msgid "Bonepaw Hyena"
-msgstr ""
+msgstr "Skelettpfotenhyäne"
 
 msgid "Bristleback Battleboar"
-msgstr ""
+msgstr "Kampfeber der Borstennacken"
 
 msgid "Broken Tooth"
-msgstr ""
+msgstr "Zerbrochener Zahn"
 
 msgid "Carrion Vulture"
-msgstr ""
+msgstr "Aasgeier"
 
 msgid "Cave Creeper"
-msgstr ""
+msgstr "Höhlenkrabbler"
 
 msgid "Clack the Reaver"
-msgstr ""
+msgstr "Clack der Häscher"
 
 msgid "Clattering Crawler"
-msgstr ""
+msgstr "Rasselnder Kriecher"
 
 msgid "Cleft Scorpid"
-msgstr ""
+msgstr "Kluftskorpid"
 
 msgid "Cloud Serpent"
-msgstr ""
+msgstr "Wolkenschlange"
 
 msgid "Cobalt Serpent"
-msgstr ""
+msgstr "Kobaltblaue Schlange"
 
 msgid "Corrupted Mottled Boar"
-msgstr ""
+msgstr "Verderbter scheckiger Eber"
 
 msgid "Corrupted Scorpid"
-msgstr ""
+msgstr "Verderbter Skorpid"
 
 msgid "Coyote"
-msgstr ""
+msgstr "Kojote"
 
 msgid "Coyote Packleader"
-msgstr ""
+msgstr "Kojotenrudelanführer"
 
 msgid "Crag Boar"
-msgstr ""
+msgstr "Klippeneber"
 
 msgid "Crag Coyote"
-msgstr ""
+msgstr "Klippenkojote"
 
 msgid "Crag Stalker"
-msgstr ""
+msgstr "Klippenpirscher"
 
 msgid "Creepthess"
-msgstr ""
+msgstr "Kriechfänger"
 
 msgid "Dark Screecher"
-msgstr ""
+msgstr "Dunkelkreischer"
 
 msgid "Darkfang Creeper"
-msgstr ""
+msgstr "Dunkelzahnkrabbler"
 
 msgid "Darkfang Lurker"
-msgstr ""
+msgstr "Dunkelzahnlauerer"
 
 msgid "Darkfang Spider"
-msgstr ""
+msgstr "Dunkelzahnspinne"
 
 msgid "Deadly Cleft Scorpid"
-msgstr ""
+msgstr "Tödlicher Kluftskorpid"
 
 msgid "Deadmire"
-msgstr ""
+msgstr "Schlammwühler"
 
 msgid "Death Flayer"
-msgstr ""
+msgstr "Todesschinder"
 
 msgid "Death Howl"
-msgstr ""
+msgstr "Todesheuler"
 
 msgid "Deathlash Scorpid"
-msgstr ""
+msgstr "Todespeitschenskorpid"
 
 msgid "Deathstrike Tarantula"
-msgstr ""
+msgstr "Todesstoßtarantel"
 
 msgid "Deep Stinger"
-msgstr ""
+msgstr "Tiefstecher"
 
 msgid "Deepmoss Creeper"
-msgstr ""
+msgstr "Kluftmooskrabbler"
 
 msgid "Deepmoss Webspinner"
-msgstr ""
+msgstr "Kluftmoosnetzweber"
 
 msgid "Den Mother"
-msgstr ""
+msgstr "Höhlenmutter"
 
 msgid "Deviate Adder"
-msgstr ""
+msgstr "Deviatotter"
 
 msgid "Deviate Coiler"
-msgstr ""
+msgstr "Deviatwinder"
 
 msgid "Deviate Coiler Hatchling"
-msgstr ""
+msgstr "Deviatwinderjungtier"
 
 msgid "Deviate Crocolisk"
-msgstr ""
+msgstr "Deviatkrokilisk"
 
 msgid "Deviate Dreadfang"
-msgstr ""
+msgstr "Deviatschreckensfang"
 
 msgid "Deviate Stinglash"
-msgstr ""
+msgstr "Deviatdornenpeitscher"
 
 msgid "Deviate Venomwing"
-msgstr ""
+msgstr "Deviatvenomwing"
 
 msgid "Deviate Viper"
-msgstr ""
+msgstr "Deviatviper"
 
 msgid "Dire Mottled Boar"
-msgstr ""
+msgstr "Scheckiger Terroreber"
 
 msgid "Diseased Grizzly"
-msgstr ""
+msgstr "Kranker Grizzly"
 
 msgid "Diseased Wolf"
-msgstr ""
+msgstr "Kranker Wolf"
 
 msgid "Dread Flyer"
-msgstr ""
+msgstr "Schreckensflieger"
 
 msgid "Dread Ripper"
-msgstr ""
+msgstr "Schreckensschlitzer"
 
 msgid "Dreadmaw Crocolisk"
-msgstr ""
+msgstr "Schaudermagenkrokilisk"
 
 msgid "Drywallow Crocolisk"
-msgstr ""
+msgstr "Staubsuhlerkrokilisk"
 
 msgid "Drywallow Daggermaw"
-msgstr ""
+msgstr "Staubsuhlerdolchrachen"
 
 msgid "Drywallow Snapper"
-msgstr ""
+msgstr "Staubsuhlerschnapper"
 
 msgid "Durotar Tiger"
-msgstr ""
+msgstr "Durotar-Tiger"
 
 msgid "Eclipsion Dragonhawk"
-msgstr ""
+msgstr "Drachenfalke der Mondfinsternis"
 
 msgid "Elder Ashenvale Bear"
-msgstr ""
+msgstr "Alter Ashenvalebär"
 
 msgid "Elder Cloud Serpent"
-msgstr ""
+msgstr "Alte Wolkenschlange"
 
 msgid "Elder Crag Boar"
-msgstr ""
+msgstr "Alter Klippeneber"
 
 msgid "Elder Crag Coyote"
-msgstr ""
+msgstr "Alter Klippenkojote"
 
 msgid "Elder Mistvale Gorilla"
-msgstr ""
+msgstr "Alter Nebeltalgorilla"
 
 msgid "Elder Moss Creeper"
-msgstr ""
+msgstr "Alter Mooskrabbler"
 
 msgid "Elder Mottled Boar"
-msgstr ""
+msgstr "Alter scheckiger Eber"
 
 msgid "Elder Mountain Boar"
-msgstr ""
+msgstr "Alter Bergeber"
 
 msgid "Elder Plainstrider"
-msgstr ""
+msgstr "Alter Ebenenschreiter"
 
 msgid "Elder Shadowmaw Panther"
-msgstr ""
+msgstr "Alter Schattentatzenpanther"
 
 msgid "Elder Shardtooth"
-msgstr ""
+msgstr "Alter Splitterzahn"
 
 msgid "Encrusted Surf Crawler"
-msgstr ""
+msgstr "Verkrusteter Brandungskriecher"
 
 msgid "Felpaw Ravager"
-msgstr ""
+msgstr "Teufelspfotenverheerer"
 
 msgid "Felpaw Wolf"
-msgstr ""
+msgstr "Teufelspfotenwolf"
 
 msgid "Feral Crag Coyote"
-msgstr ""
+msgstr "Wilder Klippenkojote"
 
 msgid "Feral Mountain Lion"
-msgstr ""
+msgstr "Wilder Berglöwe"
 
 msgid "Ferocious Grizzled Bear"
-msgstr ""
+msgstr "Wilder ergrauter Bär"
 
 msgid "Fire Roc"
-msgstr ""
+msgstr "Feuerroc"
 
 msgid "Firetail Scorpid"
-msgstr ""
+msgstr "Feuerschwanzskorpid"
 
 msgid "Flatland Cougar"
-msgstr ""
+msgstr "Flachlandpuma"
 
 msgid "Fleeting Plainstrider"
-msgstr ""
+msgstr "Flüchtiger Ebenenschreiter"
 
 msgid "Forest Lurker"
-msgstr ""
+msgstr "Waldlauerer"
 
 msgid "Forest Moss Creeper"
-msgstr ""
+msgstr "Waldmooskrabbler"
 
 msgid "Forest Spider"
-msgstr ""
+msgstr "Waldspinne"
 
 msgid "Foreststrider Fledgling"
-msgstr ""
+msgstr "Waldschreiterjunges"
 
 msgid "Frostsaber Cub"
-msgstr ""
+msgstr "Frostsäblerjunges"
 
 msgid "Frostsaber Huntress"
-msgstr ""
+msgstr "Frostsäblerjägerin"
 
 msgid "Frostsaber Stalker"
-msgstr ""
+msgstr "Frostsäblerpirscherin"
 
 msgid "Ghost Saber"
-msgstr ""
+msgstr "Geistersäbler"
 
 msgid "Ghostpaw Alpha"
-msgstr ""
+msgstr "Geisterpfotenalpha"
 
 msgid "Ghostpaw Runner"
-msgstr ""
+msgstr "Geisterpfotenläufer"
 
 msgid "Giant Foreststrider"
-msgstr ""
+msgstr "Riesiger Waldschreiter"
 
 msgid "Giant Moss Creeper"
-msgstr ""
+msgstr "Riesiger Mooskrabbler"
 
 msgid "Giant Plains Creeper"
-msgstr ""
+msgstr "Riesiger Ebenenkrabbler"
 
 msgid "Giant Surf Glider"
-msgstr ""
+msgstr "Riesiger Brandungsgleiter"
 
 msgid "Giant Webwood Spider"
-msgstr ""
+msgstr "Riesige Waldweberspinne"
 
 msgid "Giant Wetlands Crocolisk"
-msgstr ""
+msgstr "Riesiger Sumpflandkrokilisk"
 
 msgid "Githyiss the Vile"
-msgstr ""
+msgstr "Githyiss die Üble"
 
 msgid "Goretusk"
-msgstr ""
+msgstr "Geiferzahn"
 
 msgid "Gray Bear"
-msgstr ""
+msgstr "Graubär"
 
 msgid "Gray Forest Wolf"
-msgstr ""
+msgstr "Grauer Forstwolf"
 
 msgid "Great Goretusk"
-msgstr ""
+msgstr "Großer Geiferzahn"
 
 msgid "Greater Duskbat"
-msgstr ""
+msgstr "Großer Nachtsauger"
 
 msgid "Greater Firebird"
-msgstr ""
+msgstr "Großer Feuervogel"
 
 msgid "Greater Fleshripper"
-msgstr ""
+msgstr "Großer Fleischreißer"
 
 msgid "Greater Kraul Bat"
-msgstr ""
+msgstr "Große Kralfledermaus"
 
 msgid "Greater Tarantula"
-msgstr ""
+msgstr "Große Tarantel"
 
 msgid "Greater Thunderhawk"
-msgstr ""
+msgstr "Großer Donnerfalke"
 
 msgid "Green Recluse"
-msgstr ""
+msgstr "Grüner Eremit"
 
 msgid "Groddoc Thunderer"
-msgstr ""
+msgstr "Groddoc-Donnerer"
 
 msgid "Grunter"
-msgstr ""
+msgstr "Suhlaman"
 
 msgid "Hakkari Frostwing"
-msgstr ""
+msgstr "Frostflügler der Hakkari"
 
 msgid "Hakkari Sapper"
-msgstr ""
+msgstr "Randalierer der Hakkari"
 
 msgid "Hulking Mountain Lion"
-msgstr ""
+msgstr "Titanischer Berglöwe"
 
 msgid "Ice Claw Bear"
-msgstr ""
+msgstr "Eisklauenbär"
 
 msgid "Ironback"
-msgstr ""
+msgstr "Eisenpanzer"
 
 msgid "Ironbeak Hunter"
-msgstr ""
+msgstr "Eisenschnabeljäger"
 
 msgid "Ironbeak Owl"
-msgstr ""
+msgstr "Eisenschnabeleule"
 
 msgid "Ironbeak Screecher"
-msgstr ""
+msgstr "Eisenschnabelkreischer"
 
 msgid "Ironfur Bear"
-msgstr ""
+msgstr "Eisenfellbär"
 
 msgid "Ironfur Patriarch"
-msgstr ""
+msgstr "Eisenfellpatriarch"
 
 msgid "Jaguero Stalker"
-msgstr ""
+msgstr "Jaguero-Pirscher"
 
 msgid "Jungle Thunderer"
-msgstr ""
+msgstr "Dschungeldonnerer"
 
 msgid "Juvenile Snow Leopard"
-msgstr ""
+msgstr "Halbwüchsiger Schneeleopard"
 
 msgid "King Bangalash"
-msgstr ""
+msgstr "König Bangalash"
 
 msgid "Kraul Bat"
-msgstr ""
+msgstr "Kral-Fledermaus"
 
 msgid "Kurzen War Tiger"
-msgstr ""
+msgstr "Kurzens Kriegstiger"
 
 msgid "Large Crag Boar"
-msgstr ""
+msgstr "Großer Klippeneber"
 
 msgid "Large Loch Crocolisk"
-msgstr ""
+msgstr "Großer Lochkrokilisk"
 
 msgid "Leech Widow"
-msgstr ""
+msgstr "Egelwitwe"
 
 msgid "Loch Crocolisk"
-msgstr ""
+msgstr "Lochkrokilisk"
 
 msgid "Longsnout"
-msgstr ""
+msgstr "Langschnauze"
 
 msgid "Longtooth Howler"
-msgstr ""
+msgstr "Langzahnheuler"
 
 msgid "Longtooth Runner"
-msgstr ""
+msgstr "Langzahnläufer"
 
 msgid "Magram Bonepaw"
-msgstr ""
+msgstr "Skelettpfote der Magram"
 
 msgid "Mangeclaw"
-msgstr ""
+msgstr "Marterklaue"
 
 msgid "Mangy Mountain Boar"
-msgstr ""
+msgstr "Räudiger Bergeber"
 
 msgid "Mangy Nightsaber"
-msgstr ""
+msgstr "Räudiger Nachtsäbler"
 
 msgid "Mesa Buzzard"
-msgstr ""
+msgstr "Mesabussard"
 
 msgid "Mist Howler"
-msgstr ""
+msgstr "Nebelheuler"
 
 msgid "Mistvale Gorilla"
-msgstr ""
+msgstr "Nebeltalgorilla"
 
 msgid "Monstrous Crawler"
-msgstr ""
+msgstr "Monströser Kriecher"
 
 msgid "Monstrous Plaguebat"
-msgstr ""
+msgstr "Monströse Seuchenfledermaus"
 
 msgid "Moonstalker Runt"
-msgstr ""
+msgstr "Mondpirscherwicht"
 
 msgid "Moonstalker Sire"
-msgstr ""
+msgstr "Mondpirschervater"
 
 msgid "Mother Fang"
-msgstr ""
+msgstr "Giftzahnbrutmutter"
 
 msgid "Mottled Boar"
-msgstr ""
+msgstr "Scheckiger Eber"
 
 msgid "Mottled Drywallow Crocolisk"
-msgstr ""
+msgstr "Scheckiger Staubsuhlerkrokilisk"
 
 msgid "Mountain Boar"
-msgstr ""
+msgstr "Bergeber"
 
 msgid "Mountain Lion"
-msgstr ""
+msgstr "Berglöwe"
 
 msgid "Mudrock Snapjaw"
-msgstr ""
+msgstr "Schlammpanzerschnappkiefer"
 
 msgid "Mudrock Tortoise"
-msgstr ""
+msgstr "Schlammpanzerschildkröte"
 
 msgid "Night Web Matriarch"
-msgstr ""
+msgstr "Nachtwebermatriarchin"
 
 msgid "Night Web Spider"
-msgstr ""
+msgstr "Nachtweber"
 
 msgid "Nightsaber"
-msgstr ""
+msgstr "Nachtsäbler"
 
 msgid "Noxious Plaguebat"
-msgstr ""
+msgstr "Giftige Seuchenfledermaus"
 
 msgid "Oasis Snapjaw"
-msgstr ""
+msgstr "Oasenschnappkiefer"
 
 msgid "Ol' Sooty"
-msgstr ""
+msgstr "Old Sooty"
 
 msgid "Olm the Wise"
-msgstr ""
+msgstr "Olm der Weise"
 
 msgid "Ornery Plainstrider"
-msgstr ""
+msgstr "Störrischer Ebenenschreiter"
 
 msgid "Phoenix-Hawk Hatchling"
-msgstr ""
+msgstr "Phönixfalkenjunges"
 
 msgid "Plague Lurker"
-msgstr ""
+msgstr "Seuchenlauerer"
 
 msgid "Plaguebat"
-msgstr ""
+msgstr "Seuchenfledermaus"
 
 msgid "Plains Creeper"
-msgstr ""
+msgstr "Ebenenkrabbler"
 
 msgid "Porcine Entourage"
-msgstr ""
+msgstr "Gefolgsschwein"
 
 msgid "Prairie Stalker"
-msgstr ""
+msgstr "Präriepirscher"
 
 msgid "Prairie Wolf"
-msgstr ""
+msgstr "Präriewolf"
 
 msgid "Prairie Wolf Alpha"
-msgstr ""
+msgstr "Alpha-Präriewolf"
 
 msgid "Princess"
-msgstr ""
+msgstr "Prinzessin"
 
 msgid "Prowler"
-msgstr ""
+msgstr "Streuner"
 
 msgid "Pygmy Surf Crawler"
-msgstr ""
+msgstr "Zwergbrandungskriecher"
 
 msgid "Rabid Blisterpaw"
-msgstr ""
+msgstr "Tollwütige Eiterpfote"
 
 msgid "Ragged Scavenger"
-msgstr ""
+msgstr "Struppiger Aasfresser"
 
 msgid "Raging Agam'ar"
-msgstr ""
+msgstr "Tobender Agam'ar"
 
 msgid "Ravage"
-msgstr ""
+msgstr "Verheeren"
 
 msgid "Razzashi Cobra"
-msgstr ""
+msgstr "Razzashikobra"
 
 msgid "Ridge Huntress"
-msgstr ""
+msgstr "Kammjägerin"
 
 msgid "Ridge Stalker"
-msgstr ""
+msgstr "Kammpirscher"
 
 msgid "Ridge Stalker Patriarch"
-msgstr ""
+msgstr "Kammpirscherpatriarch"
 
 msgid "Rip-Blade Ravager"
-msgstr ""
+msgstr "Reißklingenhetzer"
 
 msgid "Rockhide Boar"
-msgstr ""
+msgstr "Felsnischeneber"
 
 msgid "Rogue Vale Screecher"
-msgstr ""
+msgstr "Wilder Talkreischer"
 
 msgid "Rotting Agam'ar"
-msgstr ""
+msgstr "Faulender Agam'ar"
 
 msgid "Salt Flats Vulture"
-msgstr ""
+msgstr "Salzwüstengeier"
 
 msgid "Saltwater Snapjaw"
-msgstr ""
+msgstr "Salzwasserschnappkiefer"
 
 msgid "Savannah Patriarch"
-msgstr ""
+msgstr "Savannenpatriarch"
 
 msgid "Sawtooth Snapper"
-msgstr ""
+msgstr "Sägezahnschnapper"
 
 msgid "Scarlet Tracking Hound"
-msgstr ""
+msgstr "Scharlachroter Fährtenleserhund"
 
 msgid "Scarred Crag Boar"
-msgstr ""
+msgstr "Vernarbter Klippeneber"
 
 msgid "Scorpashi Lasher"
-msgstr ""
+msgstr "Skorpashipeitscher"
 
 msgid "Scorpashi Snapper"
-msgstr ""
+msgstr "Skorpashischnapper"
 
 msgid "Scorpashi Venomlash"
-msgstr ""
+msgstr "Skorpashigiftpeitscher"
 
 msgid "Scorpid Dunestalker"
-msgstr ""
+msgstr "Skorpiddünenpirscher"
 
 msgid "Scorpid Hunter"
-msgstr ""
+msgstr "Skorpidjäger"
 
 msgid "Scorpid Reaver"
-msgstr ""
+msgstr "Skorpidhäscher"
 
 msgid "Scorpid Tail Lasher"
-msgstr ""
+msgstr "Skorpidschwanzpeitscher"
 
 msgid "Scorpid Terror"
-msgstr ""
+msgstr "Skorpidschrecker"
 
 msgid "Scorpid Worker"
-msgstr ""
+msgstr "Skorpidarbeiter"
 
 msgid "Scorpok Stinger"
-msgstr ""
+msgstr "Skorpokstecher"
 
 msgid "Sewer Beast"
-msgstr ""
+msgstr "Kanalbestie"
 
 msgid "Shadow Panther"
-msgstr ""
+msgstr "Schattenpanther"
 
 msgid "Shadowmaw Panther"
-msgstr ""
+msgstr "Alter Schattentatzenpanther"
 
 msgid "Shanda the Spinner"
-msgstr ""
+msgstr "Shanda die Weberin"
 
 msgid "Shardtooth Bear"
-msgstr ""
+msgstr "Splitterzahnbär"
 
 msgid "Shore Crawler"
-msgstr ""
+msgstr "Küstenkriecher"
 
 msgid "Shrike Bat"
-msgstr ""
+msgstr "Würgerfledermaus"
 
 msgid "Silithid Creeper"
-msgstr ""
+msgstr "Silithidkrabbler"
 
 msgid "Silithid Swarmer"
-msgstr ""
+msgstr "Silithidschwärmer"
 
 msgid "Silt Crawler"
-msgstr ""
+msgstr "Schlickkriecher"
 
 msgid "Silvermane Howler"
-msgstr ""
+msgstr "Silbermähnenheuler"
 
 msgid "Silvermane Stalker"
-msgstr ""
+msgstr "Silbermähnenpirscher"
 
 msgid "Silvermane Wolf"
-msgstr ""
+msgstr "Silbermähnenwolf"
 
 msgid "Skettis Kaliri"
-msgstr ""
+msgstr "Kaliri von Skettis"
 
 msgid "Skittering Crustacean"
-msgstr ""
+msgstr "Huschendes Krustentier"
 
 msgid "Small Crag Boar"
-msgstr ""
+msgstr "Kleiner Klippeneber"
 
 msgid "Snapjaw"
-msgstr ""
+msgstr "Schnappkiefer"
 
 msgid "Snapping Crustacean"
-msgstr ""
+msgstr "Schnappendes Krustentier"
 
 msgid "Snarler"
-msgstr ""
+msgstr "Knurrer"
 
 msgid "Snow Tracker Wolf"
-msgstr ""
+msgstr "Schneefährtenleserwolf"
 
 msgid "Son of Hakkar"
-msgstr ""
+msgstr "Sohn von Hakkar"
 
 msgid "Sparkleshell Snapper"
-msgstr ""
+msgstr "Spiegelpanzerschnapper"
 
 msgid "Spawn of Hakkar"
-msgstr ""
+msgstr "Brut von Hakkar"
 
 msgid "Spiteflayer"
-msgstr ""
+msgstr "Fledderschnabel"
 
 msgid "Starving Blisterpaw"
-msgstr ""
+msgstr "Verhungernde Eiterpfote"
 
 msgid "Starving Mountain Lion"
-msgstr ""
+msgstr "Verhungernder Berglöwe"
 
 msgid "Starving Winter Wolf"
-msgstr ""
+msgstr "Verhungernder Winterwolf"
 
 msgid "Stonelash Flayer"
-msgstr ""
+msgstr "Steinpanzerschinder"
 
 msgid "Stonelash Pincer"
-msgstr ""
+msgstr "Steinpanzerzange"
 
 msgid "Stonelash Scorpid"
-msgstr ""
+msgstr "Steinpanzerskorpid"
 
 msgid "Stonetusk Boar"
-msgstr ""
+msgstr "Steinhauereber"
 
 msgid "Stranglethorn Tiger"
-msgstr ""
+msgstr "Stranglethorn-Tiger"
 
 msgid "Strigid Hunter"
-msgstr ""
+msgstr "Strigidjäger"
 
 msgid "Strigid Owl"
-msgstr ""
+msgstr "Strigideule"
 
 msgid "Swamp Jaguar"
-msgstr ""
+msgstr "Sumpfjaguar"
 
 msgid "Tarantula"
-msgstr ""
+msgstr "Tarantel"
 
 msgid "The Rake"
-msgstr ""
+msgstr "Der Kratzer"
 
 msgid "Thistle Bear"
-msgstr ""
+msgstr "Distelbär"
 
 msgid "Thistle Boar"
-msgstr ""
+msgstr "Disteleber"
 
 msgid "Thunderhawk Cloudscraper"
-msgstr ""
+msgstr "Donnerfalkenwolkenkitzler"
 
 msgid "Thunderhawk Hatchling"
-msgstr ""
+msgstr "Donnerfalkenjungtier"
 
 msgid "Tide Crawler"
-msgstr ""
+msgstr "Gezeitenkriecher"
 
 msgid "Timber"
-msgstr ""
+msgstr "Holzplanke"
 
 msgid "Timberweb Recluse"
-msgstr ""
+msgstr "Baumspinnereremit"
 
 msgid "Twilight Runner"
-msgstr ""
+msgstr "Mondlichtläufer"
 
 msgid "Un'Goro Thunderer"
-msgstr ""
+msgstr "Donnerer von Un'Goro"
 
 msgid "Vale Screecher"
-msgstr ""
+msgstr "Talkreischer"
 
 msgid "Venomous Cloud Serpent"
-msgstr ""
+msgstr "Giftige Wolkenschlange"
 
 msgid "Venomtail Scorpid"
-msgstr ""
+msgstr "Siechstachelskorpid"
 
 msgid "Vicious Night Web Spider"
-msgstr ""
+msgstr "Heimtückischer Nachtweber"
 
 msgid "Vilebranch Raiding Wolf"
-msgstr ""
+msgstr "Raubwolf der Vilebranch"
 
 msgid "Warp Chaser"
-msgstr ""
+msgstr "Sphärenhetzer"
 
 msgid "Warp Hunter"
-msgstr ""
+msgstr "Sphärenpirscher"
 
 msgid "Webwood Silkspinner"
-msgstr ""
+msgstr "Waldweberseidenspinner"
 
 msgid "Webwood Venomfang"
-msgstr ""
+msgstr "Waldwebergiftzahn"
 
 msgid "Wildthorn Lurker"
-msgstr ""
+msgstr "Wilddornlauerer"
 
 msgid "Windroc Matriarch"
-msgstr ""
+msgstr "Windrocmatriarchin"
 
 msgid "Winter Wolf"
-msgstr ""
+msgstr "Winterwolf"
 
 msgid "Winterspring Owl"
-msgstr ""
+msgstr "Winterquelleule"
 
 msgid "Winterspring Screecher"
-msgstr ""
+msgstr "Wintersquellkreischer"
 
 msgid "Witherbark Broodguard"
-msgstr ""
+msgstr "Brutwache der Witherbark"
 
 msgid "Wood Lurker"
-msgstr ""
+msgstr "Holzlauerer"
 
 msgid "Young Forest Bear"
-msgstr ""
+msgstr "Junger Waldbär"
 
 msgid "Young Goretusk"
-msgstr ""
+msgstr "Junger Geiferzahn"
 
 msgid "Young Mesa Buzzard"
-msgstr ""
+msgstr "Junger Mesabussard"
 
 msgid "Young Panther"
-msgstr ""
+msgstr "Junger Panther"
 
 msgid "Young Stranglethorn Tiger"
-msgstr ""
+msgstr "Junger Stranglethorntiger"
 
 msgid "Young Thistle Boar"
-msgstr ""
+msgstr "Junger Disteleber"
 
 msgid "Zulian Panther"
-msgstr ""
+msgstr "Zulianischer Panther"
 
 msgid "Zulian Prowler"
-msgstr ""
+msgstr "Zulianischer Streuner"
 
 msgid "Zulian Stalker"
-msgstr ""
+msgstr "Zulianischer Pirscher"
