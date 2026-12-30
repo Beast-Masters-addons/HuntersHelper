@@ -2,16 +2,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-30 22:57+0100\n"
+"Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
+"Language-Team: German <https://weblate.quadduo.net/projects/fizzwidget-"
+"hunters-helper/beastnames/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Last-Translator: admin <weblate@quadduo.net>\n"
-"Language-Team: German <https://weblate.quadduo.net/projects/fizzwidget-"
-"hunters-helper/beastnames/de/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-30 21:34+0000\n"
-"X-Generator: Weblate 2026.12.2\n"
+"X-Generator: Poedit 3.5\n"
 
 msgid "Aku'mai Fisher"
 msgstr "Fischschnapper von Aku'mai"
@@ -849,3 +850,315 @@ msgstr "Zulianischer Streuner"
 
 msgid "Zulian Stalker"
 msgstr "Zulianischer Pirscher"
+
+msgid "Lady Sathrah"
+msgstr ""
+
+msgid "Old Cliff Jumper"
+msgstr ""
+
+#, fuzzy
+#| msgid "Young Panther"
+msgid "Panther"
+msgstr "Junger Panther"
+
+msgid "Bhag'Thera"
+msgstr ""
+
+msgid "Verheeren"
+msgstr ""
+
+#, fuzzy
+#| msgid "Raging Agam'ar"
+msgid "Agam'ar"
+msgstr "Tobender Agam'ar"
+
+msgid "Arash-ethis"
+msgstr ""
+
+msgid "Barnabus"
+msgstr ""
+
+msgid "Besseleth"
+msgstr ""
+
+msgid "Bjarn"
+msgstr ""
+
+#, fuzzy
+#| msgid "Bloodfalcon"
+msgid "Bloodhawk"
+msgstr "Bluthabicht"
+
+#, fuzzy
+#| msgid "Bloodaxe Worg"
+msgid "Bloodmaul Battle Worg"
+msgstr "Worg der Blutäxte"
+
+#, fuzzy
+#| msgid "Bloodaxe Worg"
+msgid "Bloodmaul Dire Wolf"
+msgstr "Worg der Blutäxte"
+
+msgid "Chatter"
+msgstr ""
+
+msgid "Coilskar Cobra"
+msgstr ""
+
+msgid "Crazed Dragonhawk"
+msgstr ""
+
+#, fuzzy
+#| msgid "Blackrock Worg"
+msgid "Dark Worg"
+msgstr "Worg des Schwarzfels"
+
+#, fuzzy
+#| msgid "Darkfang Lurker"
+msgid "Dreadfang Lurker"
+msgstr "Dunkelzahnlauerer"
+
+#, fuzzy
+#| msgid "Darkfang Spider"
+msgid "Dreadfang Widow"
+msgstr "Dunkelzahnspinne"
+
+#, fuzzy
+#| msgid "Elder Crag Boar"
+msgid "Elder Springpaw"
+msgstr "Alter Klippeneber"
+
+#, fuzzy
+#| msgid "Ragged Scavenger"
+msgid "Enraged Ravager"
+msgstr "Struppiger Aasfresser"
+
+msgid "Felsworn Scalewing"
+msgstr ""
+
+#, fuzzy
+#| msgid "Deviate Coiler Hatchling"
+msgid "Female Kaliri Hatchling"
+msgstr "Deviatwinderjungtier"
+
+#, fuzzy
+#| msgid "Thunderhawk Hatchling"
+msgid "Feral Dragonhawk Hatchling"
+msgstr "Donnerfalkenjungtier"
+
+msgid "Ghamoo-Ra"
+msgstr ""
+
+#, fuzzy
+#| msgid "Ghostpaw Runner"
+msgid "Ghostclaw Lynx"
+msgstr "Geisterpfotenläufer"
+
+#, fuzzy
+#| msgid "Felpaw Ravager"
+msgid "Ghostclaw Ravager"
+msgstr "Teufelspfotenverheerer"
+
+#, fuzzy
+#| msgid "Greater Thunderhawk"
+msgid "Greater Windroc"
+msgstr "Großer Donnerfalke"
+
+msgid "Gutripper"
+msgstr ""
+
+#, fuzzy
+#| msgid "Windroc Matriarch"
+msgid "Kaliri Matriarch"
+msgstr "Windrocmatriarchin"
+
+msgid "Kaliri Swooper"
+msgstr ""
+
+msgid "Krellack"
+msgstr ""
+
+msgid "Kresh"
+msgstr ""
+
+msgid "Lupos"
+msgstr ""
+
+#, fuzzy
+#| msgid "Deviate Coiler Hatchling"
+msgid "Male Kaliri Hatchling"
+msgstr "Deviatwinderjungtier"
+
+msgid "Mazzranache"
+msgstr ""
+
+msgid "Mongress"
+msgstr ""
+
+msgid "Murk Slitherer"
+msgstr ""
+
+msgid "Murk Spitter"
+msgstr ""
+
+msgid "Naraxis"
+msgstr ""
+
+msgid "Old Grizzlegut"
+msgstr ""
+
+#, fuzzy
+#| msgid "Plague Lurker"
+msgid "Plagued Swine"
+msgstr "Seuchenlauerer"
+
+#, fuzzy
+#| msgid "Black Ravager"
+msgid "Quillfang Ravager"
+msgstr "Schwarzer Verheerer"
+
+msgid "Quillfang Skitterer"
+msgstr ""
+
+#, fuzzy
+#| msgid "Crag Coyote"
+msgid "Rabid Crag Coyote"
+msgstr "Klippenkojote"
+
+msgid "Ravager Specimen"
+msgstr ""
+
+msgid "Ravenous Windroc"
+msgstr ""
+
+#, fuzzy
+#| msgid "Deviate Coiler Hatchling"
+msgid "Razorfang Hatchling"
+msgstr "Deviatwinderjungtier"
+
+#, fuzzy
+#| msgid "Razzashi Cobra"
+msgid "Razzashi Adder"
+msgstr "Razzashikobra"
+
+#, fuzzy
+#| msgid "Razzashi Cobra"
+msgid "Razzashi Serpent"
+msgstr "Razzashikobra"
+
+msgid "Rekk'tilac"
+msgstr ""
+
+msgid "Ripfang Lynx"
+msgstr ""
+
+msgid "Ripscale"
+msgstr ""
+
+msgid "Roc"
+msgstr ""
+
+msgid "Sarkoth"
+msgstr ""
+
+#, fuzzy
+#| msgid "Cobalt Serpent"
+msgid "Scalewing Serpent"
+msgstr "Kobaltblaue Schlange"
+
+#, fuzzy
+#| msgid "Stonelash Pincer"
+msgid "Scorchshell Pincer"
+msgstr "Steinpanzerzange"
+
+#, fuzzy
+#| msgid "Scorpid Dunestalker"
+msgid "Scorpid Bonecrawler"
+msgstr "Skorpiddünenpirscher"
+
+#, fuzzy
+#| msgid "Scorpid Terror"
+msgid "Scorpid Duneburrower"
+msgstr "Skorpidschrecker"
+
+msgid "Searing Roc"
+msgstr ""
+
+msgid "Shadowwing Owl"
+msgstr ""
+
+msgid "Sin'Dall"
+msgstr ""
+
+msgid "Sri'skulk"
+msgstr ""
+
+msgid "Swiftwing Shredder"
+msgstr ""
+
+#, fuzzy
+#| msgid "Black Ravager"
+msgid "Thornfang Ravager"
+msgstr "Schwarzer Verheerer"
+
+msgid "Thornfang Venomspitter"
+msgstr ""
+
+#, fuzzy
+#| msgid "Timber"
+msgid "Timber Worg"
+msgstr "Holzplanke"
+
+msgid "U'cha"
+msgstr ""
+
+msgid "Uhk'loc"
+msgstr ""
+
+#, fuzzy
+#| msgid "Venomtail Scorpid"
+msgid "Venomlash Scorpid"
+msgstr "Siechstachelskorpid"
+
+#, fuzzy
+#| msgid "Venomtail Scorpid"
+msgid "Venomtip Scorpid"
+msgstr "Siechstachelskorpid"
+
+#, fuzzy
+#| msgid "Deep Stinger"
+msgid "Vile Sting"
+msgstr "Tiefstecher"
+
+#, fuzzy
+#| msgid "Crag Stalker"
+msgid "Warp Stalker"
+msgstr "Klippenpirscher"
+
+msgid "Washte Pawne"
+msgstr ""
+
+#, fuzzy
+#| msgid "Mesa Buzzard"
+msgid "Wayward Buzzard"
+msgstr "Mesabussard"
+
+msgid "Windroc"
+msgstr ""
+
+#, fuzzy
+#| msgid "Blind Hunter"
+msgid "Windroc Hunter"
+msgstr "Blinder Jäger"
+
+#, fuzzy
+#| msgid "Ridge Huntress"
+msgid "Windroc Huntress"
+msgstr "Kammjägerin"
+
+msgid "Worg"
+msgstr ""
+
+msgid "Zaricotl"
+msgstr ""
