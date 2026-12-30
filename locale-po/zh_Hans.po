@@ -6,786 +6,789 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: admin <weblate@quadduo.net>\n"
+"Language-Team: Chinese (Simplified Han script) <https://weblate.quadduo.net/"
+"projects/fizzwidget-hunters-helper/beastnames/zh_Hans/>\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"PO-Revision-Date: 2026-12-30 22:01+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgid "Aku'mai Fisher"
-msgstr ""
+msgstr "阿庫麥爾食魚龜"
 
 msgid "Aku'mai Snapjaw"
-msgstr ""
+msgstr "阿庫麥爾鉗嘴龜"
 
 msgid "Angerclaw Mauler"
-msgstr ""
+msgstr "怒爪巨熊"
 
 msgid "Ashenvale Bear"
-msgstr ""
+msgstr "梣谷熊"
 
 msgid "Ashmane Boar"
-msgstr ""
+msgstr "灰鬃野豬"
 
 msgid "Barbed Crustacean"
-msgstr ""
+msgstr "刺毛甲殼蟹"
 
 msgid "Battleboar"
-msgstr ""
+msgstr "鬥豬"
 
 msgid "Bellygrub"
-msgstr ""
+msgstr "貝利格拉布"
 
 msgid "Black Bear Patriarch"
-msgstr ""
+msgstr "黑熊首領"
 
 msgid "Black Ravager"
-msgstr ""
+msgstr "黑色破壞者"
 
 msgid "Black Ravager Mastiff"
-msgstr ""
+msgstr "巨型黑色破壞者"
 
 msgid "Blackrock Worg"
-msgstr ""
+msgstr "黑石座狼"
 
 msgid "Blackwind Warp Chaser"
 msgstr ""
 
 msgid "Blind Hunter"
-msgstr ""
+msgstr "盲眼獵手"
 
 msgid "Blisterpaw Hyena"
-msgstr ""
+msgstr "皰爪土狼"
 
 msgid "Bloodaxe Worg"
-msgstr ""
+msgstr "血斧座狼"
 
 msgid "Bloodfalcon"
 msgstr ""
 
 msgid "Bloodsnout Worg"
-msgstr ""
+msgstr "血牙座狼"
 
 msgid "Bonepaw Hyena"
-msgstr ""
+msgstr "骨爪土狼"
 
 msgid "Bristleback Battleboar"
-msgstr ""
+msgstr "刺背鬥豬"
 
 msgid "Broken Tooth"
-msgstr ""
+msgstr "斷牙"
 
 msgid "Carrion Vulture"
-msgstr ""
+msgstr "食腐禿鷲"
 
 msgid "Cave Creeper"
-msgstr ""
+msgstr "洞穴爬行者"
 
 msgid "Clack the Reaver"
-msgstr ""
+msgstr "掠奪者科拉克"
 
 msgid "Clattering Crawler"
-msgstr ""
+msgstr "巨鉗蟹"
 
 msgid "Cleft Scorpid"
-msgstr ""
+msgstr "裂隙沙漠蠍"
 
 msgid "Cloud Serpent"
-msgstr ""
+msgstr "風蛇"
 
 msgid "Cobalt Serpent"
 msgstr ""
 
 msgid "Corrupted Mottled Boar"
-msgstr ""
+msgstr "墮落的雜斑野豬"
 
 msgid "Corrupted Scorpid"
-msgstr ""
+msgstr "墮落蠍"
 
 msgid "Coyote"
-msgstr ""
+msgstr "山狗"
 
 msgid "Coyote Packleader"
-msgstr ""
+msgstr "山狗首領"
 
 msgid "Crag Boar"
-msgstr ""
+msgstr "峭壁野豬"
 
 msgid "Crag Coyote"
-msgstr ""
+msgstr "峭壁山狗"
 
 msgid "Crag Stalker"
-msgstr ""
+msgstr "峭壁捕獵者"
 
 msgid "Creepthess"
-msgstr ""
+msgstr "克雷普塞斯"
 
 msgid "Dark Screecher"
-msgstr ""
+msgstr "黑暗尖嘯者"
 
 msgid "Darkfang Creeper"
-msgstr ""
+msgstr "暗牙爬行者"
 
 msgid "Darkfang Lurker"
-msgstr ""
+msgstr "暗牙潛伏者"
 
 msgid "Darkfang Spider"
-msgstr ""
+msgstr "暗牙蜘蛛"
 
 msgid "Deadly Cleft Scorpid"
 msgstr ""
 
 msgid "Deadmire"
-msgstr ""
+msgstr "死沼巨鱷"
 
 msgid "Death Flayer"
-msgstr ""
+msgstr "死亡毒蠍"
 
 msgid "Death Howl"
-msgstr ""
+msgstr "死亡之嚎"
 
 msgid "Deathlash Scorpid"
-msgstr ""
+msgstr "死鞭蠍"
 
 msgid "Deathstrike Tarantula"
-msgstr ""
+msgstr "死亡狼蛛"
 
 msgid "Deep Stinger"
-msgstr ""
+msgstr "深淵釘刺者"
 
 msgid "Deepmoss Creeper"
-msgstr ""
+msgstr "深苔爬行者"
 
 msgid "Deepmoss Webspinner"
-msgstr ""
+msgstr "深苔結網蛛"
 
 msgid "Den Mother"
-msgstr ""
+msgstr "雌薊熊"
 
 msgid "Deviate Adder"
-msgstr ""
+msgstr "無毒飛蛇"
 
 msgid "Deviate Coiler"
-msgstr ""
+msgstr "變異曲蛇"
 
 msgid "Deviate Coiler Hatchling"
-msgstr ""
+msgstr "小變異曲蛇"
 
 msgid "Deviate Crocolisk"
-msgstr ""
+msgstr "變異鱷魚"
 
 msgid "Deviate Dreadfang"
-msgstr ""
+msgstr "變異尖牙風蛇"
 
 msgid "Deviate Stinglash"
-msgstr ""
+msgstr "變異刺鞭蛇"
 
 msgid "Deviate Venomwing"
-msgstr ""
+msgstr "變異劇毒風蛇"
 
 msgid "Deviate Viper"
-msgstr ""
+msgstr "劇毒飛蛇"
 
 msgid "Dire Mottled Boar"
-msgstr ""
+msgstr "可怕的雜斑野豬"
 
 msgid "Diseased Grizzly"
-msgstr ""
+msgstr "生病的灰熊"
 
 msgid "Diseased Wolf"
-msgstr ""
+msgstr "生病的狼"
 
 msgid "Dread Flyer"
-msgstr ""
+msgstr "恐怖飛鳥"
 
 msgid "Dread Ripper"
-msgstr ""
+msgstr "恐怖撕裂者"
 
 msgid "Dreadmaw Crocolisk"
-msgstr ""
+msgstr "巨齒鱷魚"
 
 msgid "Drywallow Crocolisk"
-msgstr ""
+msgstr "塵泥鱷魚"
 
 msgid "Drywallow Daggermaw"
-msgstr ""
+msgstr "塵泥利齒鱷魚"
 
 msgid "Drywallow Snapper"
-msgstr ""
+msgstr "塵泥鉗嘴鱷魚"
 
 msgid "Durotar Tiger"
-msgstr ""
+msgstr "杜洛塔猛虎"
 
 msgid "Eclipsion Dragonhawk"
-msgstr ""
+msgstr "伊克利普森龍鷹"
 
 msgid "Elder Ashenvale Bear"
-msgstr ""
+msgstr "老梣谷熊"
 
 msgid "Elder Cloud Serpent"
-msgstr ""
+msgstr "老風蛇"
 
 msgid "Elder Crag Boar"
-msgstr ""
+msgstr "老峭壁野豬"
 
 msgid "Elder Crag Coyote"
-msgstr ""
+msgstr "老峭壁山狗"
 
 msgid "Elder Mistvale Gorilla"
-msgstr ""
+msgstr "老邁的迷霧谷猩猩"
 
 msgid "Elder Moss Creeper"
-msgstr ""
+msgstr "老食苔蛛"
 
 msgid "Elder Mottled Boar"
-msgstr ""
+msgstr "老雜斑野豬"
 
 msgid "Elder Mountain Boar"
-msgstr ""
+msgstr "老山豬"
 
 msgid "Elder Plainstrider"
-msgstr ""
+msgstr "老平原陸行鳥"
 
 msgid "Elder Shadowmaw Panther"
-msgstr ""
+msgstr "老年深喉獵豹"
 
 msgid "Elder Shardtooth"
-msgstr ""
+msgstr "老碎齒熊"
 
 msgid "Encrusted Surf Crawler"
-msgstr ""
+msgstr "硬殼海浪蟹"
 
 msgid "Felpaw Ravager"
-msgstr ""
+msgstr "魔爪掠奪者"
 
 msgid "Felpaw Wolf"
-msgstr ""
+msgstr "魔爪狼"
 
 msgid "Feral Crag Coyote"
-msgstr ""
+msgstr "野生峭壁山狗"
 
 msgid "Feral Mountain Lion"
-msgstr ""
+msgstr "野生山地獅"
 
 msgid "Ferocious Grizzled Bear"
-msgstr ""
+msgstr "兇猛的灰斑熊"
 
 msgid "Fire Roc"
-msgstr ""
+msgstr "火鵬"
 
 msgid "Firetail Scorpid"
-msgstr ""
+msgstr "火尾蠍"
 
 msgid "Flatland Cougar"
-msgstr ""
+msgstr "平原獅"
 
 msgid "Fleeting Plainstrider"
-msgstr ""
+msgstr "敏捷的平原陸行鳥"
 
 msgid "Forest Lurker"
-msgstr ""
+msgstr "森林潛伏者"
 
 msgid "Forest Moss Creeper"
-msgstr ""
+msgstr "森林食苔蛛"
 
 msgid "Forest Spider"
-msgstr ""
+msgstr "森林蜘蛛"
 
 msgid "Foreststrider Fledgling"
-msgstr ""
+msgstr "森林陸行鳥雛鳥"
 
 msgid "Frostsaber Cub"
-msgstr ""
+msgstr "小霜刃豹"
 
 msgid "Frostsaber Huntress"
-msgstr ""
+msgstr "霜刃雌豹"
 
 msgid "Frostsaber Stalker"
-msgstr ""
+msgstr "霜刃捕食者"
 
 msgid "Ghost Saber"
-msgstr ""
+msgstr "幽靈豹"
 
 msgid "Ghostpaw Alpha"
-msgstr ""
+msgstr "幽爪前鋒"
 
 msgid "Ghostpaw Runner"
-msgstr ""
+msgstr "幽爪奔跑者"
 
 msgid "Giant Foreststrider"
-msgstr ""
+msgstr "兇猛的森林陸行鳥"
 
 msgid "Giant Moss Creeper"
-msgstr ""
+msgstr "巨型食苔蛛"
 
 msgid "Giant Plains Creeper"
-msgstr ""
+msgstr "巨型平原狼蛛"
 
 msgid "Giant Surf Glider"
-msgstr ""
+msgstr "巨型滑浪龜"
 
 msgid "Giant Webwood Spider"
-msgstr ""
+msgstr "巨型樹林蜘蛛"
 
 msgid "Giant Wetlands Crocolisk"
-msgstr ""
+msgstr "巨型濕地鱷魚"
 
 msgid "Githyiss the Vile"
-msgstr ""
+msgstr "邪惡的基塞伊斯"
 
 msgid "Goretusk"
-msgstr ""
+msgstr "血牙野豬"
 
 msgid "Gray Bear"
-msgstr ""
+msgstr "灰熊"
 
 msgid "Gray Forest Wolf"
-msgstr ""
+msgstr "森林灰狼"
 
 msgid "Great Goretusk"
-msgstr ""
+msgstr "巨型血牙野豬"
 
 msgid "Greater Duskbat"
-msgstr ""
+msgstr "巨型夜行蝙蝠"
 
 msgid "Greater Firebird"
-msgstr ""
+msgstr "巨型火鳥"
 
 msgid "Greater Fleshripper"
-msgstr ""
+msgstr "大碎屍鳥"
 
 msgid "Greater Kraul Bat"
-msgstr ""
+msgstr "巨型沼澤蝙蝠"
 
 msgid "Greater Tarantula"
-msgstr ""
+msgstr "巨型狼蛛"
 
 msgid "Greater Thunderhawk"
-msgstr ""
+msgstr "巨型雷鷹"
 
 msgid "Green Recluse"
-msgstr ""
+msgstr "綠色獨行蛛"
 
 msgid "Groddoc Thunderer"
-msgstr ""
+msgstr "格羅多克大猩猩"
 
 msgid "Grunter"
-msgstr ""
+msgstr "格朗特"
 
 msgid "Hakkari Frostwing"
-msgstr ""
+msgstr "哈卡萊霜翼飛蛇"
 
 msgid "Hakkari Sapper"
-msgstr ""
+msgstr "哈卡萊挖掘者"
 
 msgid "Hulking Mountain Lion"
-msgstr ""
+msgstr "巨型山地獅"
 
 msgid "Ice Claw Bear"
-msgstr ""
+msgstr "冰爪熊"
 
 msgid "Ironback"
-msgstr ""
+msgstr "鐵背龜"
 
 msgid "Ironbeak Hunter"
-msgstr ""
+msgstr "鐵喙狩獵者"
 
 msgid "Ironbeak Owl"
-msgstr ""
+msgstr "鐵喙貓頭鷹"
 
 msgid "Ironbeak Screecher"
-msgstr ""
+msgstr "鐵喙尖嘯者"
 
 msgid "Ironfur Bear"
-msgstr ""
+msgstr "鐵鬃熊"
 
 msgid "Ironfur Patriarch"
-msgstr ""
+msgstr "鐵鬃熊王"
 
 msgid "Jaguero Stalker"
-msgstr ""
+msgstr "叢林獵豹"
 
 msgid "Jungle Thunderer"
-msgstr ""
+msgstr "叢林大猩猩"
 
 msgid "Juvenile Snow Leopard"
-msgstr ""
+msgstr "小雪豹"
 
 msgid "King Bangalash"
-msgstr ""
+msgstr "虎王邦加拉西"
 
 msgid "Kraul Bat"
-msgstr ""
+msgstr "沼澤蝙蝠"
 
 msgid "Kurzen War Tiger"
-msgstr ""
+msgstr "庫爾森戰虎"
 
 msgid "Large Crag Boar"
-msgstr ""
+msgstr "大峭壁野豬"
 
 msgid "Large Loch Crocolisk"
-msgstr ""
+msgstr "大型洛克鱷"
 
 msgid "Leech Widow"
-msgstr ""
+msgstr "吸血寡婦"
 
 msgid "Loch Crocolisk"
-msgstr ""
+msgstr "洛克鱷"
 
 msgid "Longsnout"
-msgstr ""
+msgstr "長鼻野豬"
 
 msgid "Longtooth Howler"
-msgstr ""
+msgstr "長牙嚎叫者"
 
 msgid "Longtooth Runner"
-msgstr ""
+msgstr "長牙奔跑者"
 
 msgid "Magram Bonepaw"
-msgstr ""
+msgstr "瑪格拉姆骨爪土狼"
 
 msgid "Mangeclaw"
-msgstr ""
+msgstr "癩爪"
 
 msgid "Mangy Mountain Boar"
-msgstr ""
+msgstr "癩皮山豬"
 
 msgid "Mangy Nightsaber"
-msgstr ""
+msgstr "癩皮夜刃豹"
 
 msgid "Mesa Buzzard"
-msgstr ""
+msgstr "山地禿鷹"
 
 msgid "Mist Howler"
-msgstr ""
+msgstr "迷霧嚎叫者"
 
 msgid "Mistvale Gorilla"
-msgstr ""
+msgstr "迷霧谷猩猩"
 
 msgid "Monstrous Crawler"
-msgstr ""
+msgstr "巨型淤泥蟹"
 
 msgid "Monstrous Plaguebat"
-msgstr ""
+msgstr "巨型瘟疫蝙蝠"
 
 msgid "Moonstalker Runt"
-msgstr ""
+msgstr "小月夜猛虎"
 
 msgid "Moonstalker Sire"
-msgstr ""
+msgstr "月夜雄虎"
 
 msgid "Mother Fang"
-msgstr ""
+msgstr "母蜘蛛"
 
 msgid "Mottled Boar"
-msgstr ""
+msgstr "雜斑野豬"
 
 msgid "Mottled Drywallow Crocolisk"
-msgstr ""
+msgstr "塵泥雜斑鱷魚"
 
 msgid "Mountain Boar"
-msgstr ""
+msgstr "山豬"
 
 msgid "Mountain Lion"
-msgstr ""
+msgstr "山地獅"
 
 msgid "Mudrock Snapjaw"
-msgstr ""
+msgstr "泥石鉗嘴龜"
 
 msgid "Mudrock Tortoise"
-msgstr ""
+msgstr "泥石海龜"
 
 msgid "Night Web Matriarch"
-msgstr ""
+msgstr "夜行雌蜘蛛"
 
 msgid "Night Web Spider"
-msgstr ""
+msgstr "夜行蜘蛛"
 
 msgid "Nightsaber"
-msgstr ""
+msgstr "夜刃豹"
 
 msgid "Noxious Plaguebat"
-msgstr ""
+msgstr "毒性瘟疫蝙蝠"
 
 msgid "Oasis Snapjaw"
-msgstr ""
+msgstr "綠洲鉗嘴龜"
 
 msgid "Ol' Sooty"
-msgstr ""
+msgstr "奧爾蘇迪"
 
 msgid "Olm the Wise"
-msgstr ""
+msgstr "智者奧爾姆"
 
 msgid "Ornery Plainstrider"
-msgstr ""
+msgstr "暴躁的平原陸行鳥"
 
 msgid "Phoenix-Hawk Hatchling"
 msgstr ""
 
 msgid "Plague Lurker"
-msgstr ""
+msgstr "瘟疫潛伏者"
 
 msgid "Plaguebat"
-msgstr ""
+msgstr "瘟疫蝙蝠"
 
 msgid "Plains Creeper"
-msgstr ""
+msgstr "平原狼蛛"
 
 msgid "Porcine Entourage"
-msgstr ""
+msgstr "公主的隨從"
 
 msgid "Prairie Stalker"
-msgstr ""
+msgstr "草原捕食者"
 
 msgid "Prairie Wolf"
-msgstr ""
+msgstr "草原狼"
 
 msgid "Prairie Wolf Alpha"
-msgstr ""
+msgstr "草原狼前鋒"
 
 msgid "Princess"
-msgstr ""
+msgstr "公主"
 
 msgid "Prowler"
-msgstr ""
+msgstr "覓食的灰狼"
 
 msgid "Pygmy Surf Crawler"
-msgstr ""
+msgstr "小海浪蟹"
 
 msgid "Rabid Blisterpaw"
-msgstr ""
+msgstr "瘋狂的皰爪土狼"
 
 msgid "Ragged Scavenger"
-msgstr ""
+msgstr "蓬毛食腐狼"
 
 msgid "Raging Agam'ar"
-msgstr ""
+msgstr "暴怒的阿迦瑪"
 
 msgid "Ravage"
-msgstr ""
+msgstr "毀滅"
 
 msgid "Razzashi Cobra"
 msgstr ""
 
 msgid "Ridge Huntress"
-msgstr ""
+msgstr "山脊雌豹"
 
 msgid "Ridge Stalker"
-msgstr ""
+msgstr "山脊巡行者"
 
 msgid "Ridge Stalker Patriarch"
-msgstr ""
+msgstr "山脊雄豹"
 
 msgid "Rip-Blade Ravager"
-msgstr ""
+msgstr "劫刃蹂躪者"
 
 msgid "Rockhide Boar"
-msgstr ""
+msgstr "石皮野豬"
 
 msgid "Rogue Vale Screecher"
-msgstr ""
+msgstr "遊蕩的山谷尖嘯者"
 
 msgid "Rotting Agam'ar"
-msgstr ""
+msgstr "腐爛的阿迦瑪"
 
 msgid "Salt Flats Vulture"
-msgstr ""
+msgstr "鹽湖禿鷲"
 
 msgid "Saltwater Snapjaw"
-msgstr ""
+msgstr "海水鉗嘴龜"
 
 msgid "Savannah Patriarch"
-msgstr ""
+msgstr "草原獅王"
 
 msgid "Sawtooth Snapper"
-msgstr ""
+msgstr "鹽齒鉗嘴鱷"
 
 msgid "Scarlet Tracking Hound"
-msgstr ""
+msgstr "血色捕獵犬"
 
 msgid "Scarred Crag Boar"
-msgstr ""
+msgstr "有傷疤的峭壁野豬"
 
 msgid "Scorpashi Lasher"
-msgstr ""
+msgstr "荒土鞭尾蠍"
 
 msgid "Scorpashi Snapper"
-msgstr ""
+msgstr "荒土巨鉗蠍"
 
 msgid "Scorpashi Venomlash"
-msgstr ""
+msgstr "荒土毒尾蠍"
 
 msgid "Scorpid Dunestalker"
-msgstr ""
+msgstr "沙漠疾行蠍"
 
 msgid "Scorpid Hunter"
-msgstr ""
+msgstr "沙漠獵食蠍"
 
 msgid "Scorpid Reaver"
-msgstr ""
+msgstr "恐蠍劫掠者"
 
 msgid "Scorpid Tail Lasher"
-msgstr ""
+msgstr "沙漠鞭尾蠍"
 
 msgid "Scorpid Terror"
-msgstr ""
+msgstr "恐蠍"
 
 msgid "Scorpid Worker"
-msgstr ""
+msgstr "蠍子"
 
 msgid "Scorpok Stinger"
-msgstr ""
+msgstr "厚甲毒刺蠍"
 
 msgid "Sewer Beast"
-msgstr ""
+msgstr "下水道鱷魚"
 
 msgid "Shadow Panther"
-msgstr ""
+msgstr "暗影黑豹"
 
 msgid "Shadowmaw Panther"
-msgstr ""
+msgstr "深喉獵豹"
 
 msgid "Shanda the Spinner"
-msgstr ""
+msgstr "紡織者杉達"
 
 msgid "Shardtooth Bear"
-msgstr ""
+msgstr "碎齒熊"
 
 msgid "Shore Crawler"
-msgstr ""
+msgstr "灘行蟹"
 
 msgid "Shrike Bat"
-msgstr ""
+msgstr "利齒蝙蝠"
 
 msgid "Silithid Creeper"
-msgstr ""
+msgstr "異種爬行者"
 
 msgid "Silithid Swarmer"
-msgstr ""
+msgstr "異種群居蠍"
 
 msgid "Silt Crawler"
-msgstr ""
+msgstr "淤泥蟹"
 
 msgid "Silvermane Howler"
-msgstr ""
+msgstr "銀鬃嗥狼"
 
 msgid "Silvermane Stalker"
-msgstr ""
+msgstr "銀鬃捕獵者"
 
 msgid "Silvermane Wolf"
-msgstr ""
+msgstr "銀鬃狼"
 
 msgid "Skettis Kaliri"
 msgstr ""
 
 msgid "Skittering Crustacean"
-msgstr ""
+msgstr "滑膩的甲殼蟹"
 
 msgid "Small Crag Boar"
-msgstr ""
+msgstr "小型峭壁野豬"
 
 msgid "Snapjaw"
-msgstr ""
+msgstr "鉗嘴龜"
 
 msgid "Snapping Crustacean"
-msgstr ""
+msgstr "巨鉗甲殼蟹"
 
 msgid "Snarler"
-msgstr ""
+msgstr "咆哮者"
 
 msgid "Snow Tracker Wolf"
-msgstr ""
+msgstr "雪狼"
 
 msgid "Son of Hakkar"
-msgstr ""
+msgstr "哈卡之子"
 
 msgid "Sparkleshell Snapper"
-msgstr ""
+msgstr "鹽殼鉗嘴龜"
 
 msgid "Spawn of Hakkar"
-msgstr ""
+msgstr "哈卡的後代"
 
 msgid "Spiteflayer"
-msgstr ""
+msgstr "斯比弗雷爾"
 
 msgid "Starving Blisterpaw"
-msgstr ""
+msgstr "饑餓的皰爪土狼"
 
 msgid "Starving Mountain Lion"
-msgstr ""
+msgstr "饑餓的山地獅"
 
 msgid "Starving Winter Wolf"
-msgstr ""
+msgstr "饑餓的冬狼"
 
 msgid "Stonelash Flayer"
-msgstr ""
+msgstr "石鞭掠奪者"
 
 msgid "Stonelash Pincer"
-msgstr ""
+msgstr "石鞭巨鉗蠍"
 
 msgid "Stonelash Scorpid"
-msgstr ""
+msgstr "石鞭蠍"
 
 msgid "Stonetusk Boar"
-msgstr ""
+msgstr "石牙野豬"
 
 msgid "Stranglethorn Tiger"
-msgstr ""
+msgstr "荊棘谷猛虎"
 
 msgid "Strigid Hunter"
-msgstr ""
+msgstr "巨翼獵梟"
 
 msgid "Strigid Owl"
-msgstr ""
+msgstr "巨翼梟"
 
 msgid "Swamp Jaguar"
-msgstr ""
+msgstr "沼澤虎"
 
 msgid "Tarantula"
-msgstr ""
+msgstr "狼蛛"
 
 msgid "The Rake"
-msgstr ""
+msgstr "掃蕩者"
 
 msgid "Thistle Bear"
-msgstr ""
+msgstr "薊熊"
 
 msgid "Thistle Boar"
-msgstr ""
+msgstr "草刺野豬"
 
 msgid "Thunderhawk Cloudscraper"
-msgstr ""
+msgstr "雷鷹破雲者"
 
 msgid "Thunderhawk Hatchling"
-msgstr ""
+msgstr "雷鷹雛鳥"
 
 msgid "Tide Crawler"
-msgstr ""
+msgstr "潮行蟹"
 
 msgid "Timber"
-msgstr ""
+msgstr "狂暴的冬狼"
 
 msgid "Timberweb Recluse"
-msgstr ""
+msgstr "林木隱匿者"
 
 msgid "Twilight Runner"
-msgstr ""
+msgstr "夜行虎"
 
 msgid "Un'Goro Thunderer"
-msgstr ""
+msgstr "安戈洛大猩猩"
 
 msgid "Vale Screecher"
-msgstr ""
+msgstr "山谷尖嘯者"
 
 msgid "Venomous Cloud Serpent"
-msgstr ""
+msgstr "毒性風蛇"
 
 msgid "Venomtail Scorpid"
-msgstr ""
+msgstr "毒尾蠍"
 
 msgid "Vicious Night Web Spider"
-msgstr ""
+msgstr "邪惡的夜行蜘蛛"
 
 msgid "Vilebranch Raiding Wolf"
-msgstr ""
+msgstr "邪枝巨狼"
 
 msgid "Warp Chaser"
 msgstr ""
@@ -794,295 +797,295 @@ msgid "Warp Hunter"
 msgstr ""
 
 msgid "Webwood Silkspinner"
-msgstr ""
+msgstr "樹林結網蛛"
 
 msgid "Webwood Venomfang"
-msgstr ""
+msgstr "樹林毒蜘蛛"
 
 msgid "Wildthorn Lurker"
-msgstr ""
+msgstr "野棘潛伏者"
 
 msgid "Windroc Matriarch"
 msgstr ""
 
 msgid "Winter Wolf"
-msgstr ""
+msgstr "冬狼"
 
 msgid "Winterspring Owl"
-msgstr ""
+msgstr "冬泉巨梟"
 
 msgid "Winterspring Screecher"
-msgstr ""
+msgstr "冬泉鳴梟"
 
 msgid "Witherbark Broodguard"
-msgstr ""
+msgstr "枯木巢穴守衛"
 
 msgid "Wood Lurker"
-msgstr ""
+msgstr "林木潛伏者"
 
 msgid "Young Forest Bear"
-msgstr ""
+msgstr "小森林熊"
 
 msgid "Young Goretusk"
-msgstr ""
+msgstr "幼年血牙野豬"
 
 msgid "Young Mesa Buzzard"
-msgstr ""
+msgstr "小山地禿鷹"
 
 msgid "Young Panther"
-msgstr ""
+msgstr "小獵豹"
 
 msgid "Young Stranglethorn Tiger"
-msgstr ""
+msgstr "小荊棘谷猛虎"
 
 msgid "Young Thistle Boar"
-msgstr ""
+msgstr "小草刺野豬"
 
 msgid "Zulian Panther"
-msgstr ""
+msgstr "祖利安雌獵虎"
 
 msgid "Zulian Prowler"
-msgstr ""
+msgstr "祖利安徘徊者"
 
 msgid "Zulian Stalker"
 msgstr ""
 
 msgid "Lady Sathrah"
-msgstr ""
+msgstr "薩絲拉"
 
 msgid "Old Cliff Jumper"
-msgstr ""
+msgstr "海崖奔跳者"
 
 msgid "Panther"
-msgstr ""
+msgstr "黑豹"
 
 msgid "Bhag'Thera"
-msgstr ""
+msgstr "巴爾瑟拉"
 
 msgid "Verheeren"
 msgstr ""
 
 msgid "Agam'ar"
-msgstr ""
+msgstr "阿迦瑪"
 
 msgid "Arash-ethis"
-msgstr ""
+msgstr "阿拉瑟希斯"
 
 msgid "Barnabus"
-msgstr ""
+msgstr "巴納布斯"
 
 msgid "Besseleth"
-msgstr ""
+msgstr "貝瑟萊斯"
 
 msgid "Bjarn"
-msgstr ""
+msgstr "遊蕩的冰爪熊"
 
 msgid "Bloodhawk"
-msgstr ""
+msgstr "博學者血鷹"
 
 msgid "Bloodmaul Battle Worg"
-msgstr ""
+msgstr "血錘作戰座狼"
 
 msgid "Bloodmaul Dire Wolf"
-msgstr ""
+msgstr "血錘恐狼"
 
 msgid "Chatter"
-msgstr ""
+msgstr "查特"
 
 msgid "Coilskar Cobra"
-msgstr ""
+msgstr "考斯卡眼鏡蛇"
 
 msgid "Crazed Dragonhawk"
-msgstr ""
+msgstr "瘋狂的龍鷹"
 
 msgid "Dark Worg"
-msgstr ""
+msgstr "黑色座狼"
 
 msgid "Dreadfang Lurker"
-msgstr ""
+msgstr "懼牙潛伏者"
 
 msgid "Dreadfang Widow"
-msgstr ""
+msgstr "懼牙寡婦"
 
 msgid "Elder Springpaw"
-msgstr ""
+msgstr "年邁的泉爪山貓"
 
 msgid "Enraged Ravager"
-msgstr ""
+msgstr "暴怒的劫掠者"
 
 msgid "Felsworn Scalewing"
-msgstr ""
+msgstr "魔誓鱗翼"
 
 msgid "Female Kaliri Hatchling"
-msgstr ""
+msgstr "母卡里瑞幼鳥"
 
 msgid "Feral Dragonhawk Hatchling"
-msgstr ""
+msgstr "幼年野生龍鷹"
 
 msgid "Ghamoo-Ra"
-msgstr ""
+msgstr "加摩拉"
 
 msgid "Ghostclaw Lynx"
-msgstr ""
+msgstr "鬼爪暗殺者"
 
 msgid "Ghostclaw Ravager"
-msgstr ""
+msgstr "鬼爪破壞者"
 
 msgid "Greater Windroc"
-msgstr ""
+msgstr "巨型風翼貓頭鷹"
 
 msgid "Gutripper"
-msgstr ""
+msgstr "卡特瑞普"
 
 msgid "Kaliri Matriarch"
-msgstr ""
+msgstr "卡里瑞女王"
 
 msgid "Kaliri Swooper"
-msgstr ""
+msgstr "卡里瑞俯衝者"
 
 msgid "Krellack"
-msgstr ""
+msgstr "克里拉克"
 
 msgid "Kresh"
-msgstr ""
+msgstr "克雷什"
 
 msgid "Lupos"
-msgstr ""
+msgstr "魯伯斯"
 
 msgid "Male Kaliri Hatchling"
-msgstr ""
+msgstr "公卡里瑞幼鳥"
 
 msgid "Mazzranache"
-msgstr ""
+msgstr "馬茲拉納其"
 
 msgid "Mongress"
-msgstr ""
+msgstr "莫戈雷斯"
 
 msgid "Murk Slitherer"
-msgstr ""
+msgstr "黑暗滑行蟲"
 
 msgid "Murk Spitter"
-msgstr ""
+msgstr "黑暗粘液蟲"
 
 msgid "Naraxis"
-msgstr ""
+msgstr "納拉克西斯"
 
 msgid "Old Grizzlegut"
-msgstr ""
+msgstr "灰腹老熊"
 
 msgid "Plagued Swine"
-msgstr ""
+msgstr "瘟疫野豬"
 
 msgid "Quillfang Ravager"
-msgstr ""
+msgstr "惡毒的劫掠者"
 
 msgid "Quillfang Skitterer"
-msgstr ""
+msgstr "羽牙掠過者"
 
 msgid "Rabid Crag Coyote"
-msgstr ""
+msgstr "瘋狂的峭壁山狗"
 
 msgid "Ravager Specimen"
-msgstr ""
+msgstr "劫掠者標本"
 
 msgid "Ravenous Windroc"
-msgstr ""
+msgstr "飢餓的風翼貓頭鷹"
 
 msgid "Razorfang Hatchling"
-msgstr ""
+msgstr "小劫掠者"
 
 msgid "Razzashi Adder"
-msgstr ""
+msgstr "拉札希奎蛇"
 
 msgid "Razzashi Serpent"
-msgstr ""
+msgstr "拉沙希毒蛇"
 
 msgid "Rekk'tilac"
-msgstr ""
+msgstr "雷克提拉克"
 
 msgid "Ripfang Lynx"
-msgstr ""
+msgstr "裂牙山貓"
 
 msgid "Ripscale"
-msgstr ""
+msgstr "雷普斯凱爾"
 
 msgid "Roc"
-msgstr ""
+msgstr "大鵬"
 
 msgid "Sarkoth"
-msgstr ""
+msgstr "薩科斯"
 
 msgid "Scalewing Serpent"
-msgstr ""
+msgstr "鱗翼風蛇"
 
 msgid "Scorchshell Pincer"
-msgstr ""
+msgstr "熱殼螯蝎"
 
 msgid "Scorpid Bonecrawler"
-msgstr ""
+msgstr "爬骨蝎子"
 
 msgid "Scorpid Duneburrower"
-msgstr ""
+msgstr "沙漠掘洞蠍"
 
 msgid "Searing Roc"
-msgstr ""
+msgstr "炎鵬"
 
 msgid "Shadowwing Owl"
-msgstr ""
+msgstr "暗影之翼貓頭鷹"
 
 msgid "Sin'Dall"
-msgstr ""
+msgstr "辛達爾"
 
 msgid "Sri'skulk"
-msgstr ""
+msgstr "瑟斯庫克"
 
 msgid "Swiftwing Shredder"
-msgstr ""
+msgstr "迅翼絞碎者"
 
 msgid "Thornfang Ravager"
-msgstr ""
+msgstr "棘牙劫掠者"
 
 msgid "Thornfang Venomspitter"
-msgstr ""
+msgstr "棘牙吐毒者"
 
 msgid "Timber Worg"
-msgstr ""
+msgstr "灰座狼"
 
 msgid "U'cha"
-msgstr ""
+msgstr "尤爾查"
 
 msgid "Uhk'loc"
-msgstr ""
+msgstr "烏卡洛克"
 
 msgid "Venomlash Scorpid"
-msgstr ""
+msgstr "毒鞭蠍"
 
 msgid "Venomtip Scorpid"
-msgstr ""
+msgstr "毒尖蠍"
 
 msgid "Vile Sting"
-msgstr ""
+msgstr "邪刺恐蠍"
 
 msgid "Warp Stalker"
-msgstr ""
+msgstr "扭曲行者"
 
 msgid "Washte Pawne"
-msgstr ""
+msgstr "瓦希塔帕恩"
 
 msgid "Wayward Buzzard"
-msgstr ""
+msgstr "遊蕩的禿鷲"
 
 msgid "Windroc"
-msgstr ""
+msgstr "風翼貓頭鷹"
 
 msgid "Windroc Hunter"
-msgstr ""
+msgstr "風翼獵鷹"
 
 msgid "Windroc Huntress"
-msgstr ""
+msgstr "雌性風翼獵鷹"
 
 msgid "Worg"
-msgstr ""
+msgstr "座狼"
 
 msgid "Zaricotl"
-msgstr ""
+msgstr "札里科特"
