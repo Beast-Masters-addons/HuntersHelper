@@ -2,16 +2,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-31 17:34+0100\n"
+"Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
+"Language-Team: French <https://weblate.quadduo.net/projects/fizzwidget-"
+"hunters-helper/fizzwidget-hunters-helper-main/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
-"Language-Team: French <https://weblate.quadduo.net/projects/fizzwidget-"
-"hunters-helper/fizzwidget-hunters-helper-main/fr/>\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"PO-Revision-Date: 2026-12-31 15:48+0000\n"
-"X-Generator: Weblate 2026.12.2\n"
+"X-Generator: Poedit 3.5\n"
 
 msgid "all beast families"
 msgstr "Toutes les familles animales"
@@ -107,3 +108,36 @@ msgstr "Afficher la liste des bêtes pour les compétences connues"
 
 msgid "Show tooltips detailing ability/rank availability"
 msgstr "Afficher les infobulles de détails"
+
+#, fuzzy
+#| msgid "Minimap button position"
+msgid "Button position"
+msgstr "Position du bouton"
+
+msgid "Beast tooltip"
+msgstr ""
+
+msgid "Pet training dialog"
+msgstr ""
+
+#, fuzzy
+#| msgid "Show minimap button"
+msgid "Minimap button"
+msgstr "Afficher le bouton sur la minicarte"
+
+msgid "Only show information in beast tooltips when playing a hunter"
+msgstr ""
+
+msgid "Show abilities"
+msgstr ""
+
+#, fuzzy
+#| msgid "Show tamed abilities in beast tooltips"
+msgid "Show learnable and learned abilities in beast tooltips"
+msgstr "Afficher les compétences apprenables dans les infobulles"
+
+msgid ""
+"To show the Hunter's Helper panel, type /huntershelper (or /hh), cast Beast "
+"Training (from your spellbook, an action bar, a macro, etc), or enable the "
+"minimap button below."
+msgstr ""

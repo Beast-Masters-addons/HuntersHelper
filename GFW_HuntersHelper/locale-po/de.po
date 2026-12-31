@@ -2,13 +2,16 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
+"Language-Team: none\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.5\n"
 
 msgid "all beast families"
 msgstr ""
@@ -103,4 +106,31 @@ msgid "Always show beast list for abilities you already know"
 msgstr ""
 
 msgid "Show tooltips detailing ability/rank availability"
+msgstr ""
+
+msgid "Button position"
+msgstr ""
+
+msgid "Beast tooltip"
+msgstr ""
+
+msgid "Pet training dialog"
+msgstr ""
+
+msgid "Minimap button"
+msgstr ""
+
+msgid "Only show information in beast tooltips when playing a hunter"
+msgstr ""
+
+msgid "Show abilities"
+msgstr ""
+
+msgid "Show learnable and learned abilities in beast tooltips"
+msgstr ""
+
+msgid ""
+"To show the Hunter's Helper panel, type /huntershelper (or /hh), cast Beast "
+"Training (from your spellbook, an action bar, a macro, etc), or enable the "
+"minimap button below."
 msgstr ""
