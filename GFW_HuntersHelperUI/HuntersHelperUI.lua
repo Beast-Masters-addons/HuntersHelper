@@ -5,12 +5,18 @@
 
 local PetSpells = _G['PetSpells']
 local HHSpells = _G['HHSpells']
-local CurrentPet = _G['CurrentPet']
-local utils = _G['BMUtils']
-utils = _G.LibStub('BM-utils-1', 5)
-local LibPet = _G['LibPet']
-local HHZoneLocale = _G['HHZoneLocale']
-local ZoneInfo = _G['ZoneInfo']
+---@type LibHunterPetSpells
+local PetSpells = _G.LibStub('LibHunterPetSpells')
+---@type LibHunterPetCurrentPet
+local CurrentPet = _G.LibStub('LibHunterPetCurrentPet')
+---@type BMUtils
+local utils = _G.LibStub('BM-utils-1', 5)
+---@type LibHunterPetInfo
+local LibPet = _G.LibStub('LibHunterPetInfo')
+---@type HHZoneLocale
+local HHZoneLocale = addon:GetModule('HHZoneLocale')
+---@type ZoneInfo
+local ZoneInfo = _G.LibStub('ZoneInfo')
 
 FHH_UI_MAX_LIST_DISPLAYED = 7;
 FHH_UI_LIST_HEIGHT = 16;
@@ -19,7 +25,9 @@ FHH_UI_NUM_RANK_BUTTONS = 13;
 FHH_UIFilterKnownSkills = {};
 FHH_UICollapsedHeaders = {};
 
-local rareColor = {GetItemQualityColor(3)};
+local C_CreatureInfo = _G.C_CreatureInfo
+local C_Spell = _G.C_Spell
+
 FHH_UIColors = {
 	available	= { r = 0.0, g = 1.0, b = 0.0},
 	unavailable	= { r = 0.9, g = 0.0, b = 0.0},
@@ -222,13 +230,14 @@ local function valueInTable(table, value)
 end
 
 ---Generate spell list item
----@param spellName string
----@param spellIcon string
-function FHH_GenerateListItem(spellName, spellIcon)
+---@param baseSpellId string Base spell id
+---@param spellIcon string Spell icon string
+function FHH_GenerateListItem(baseSpellId, spellIcon)
 	--Show only spells learnable by the given family
 	if _G.FHH_UIFilterFamily and not PetSpells.learnableByFamily(spellIcon, _G.FHH_UIFilterFamily) then
 		return
 	end
+	local spellName = C_Spell.GetSpellName(baseSpellId)
 
 	--Filter by spell name
 	if FHH_UIFilterName and string.find(string.lower(spellName), FHH_UIFilterName) == nil then
@@ -238,17 +247,18 @@ function FHH_GenerateListItem(spellName, spellIcon)
 	local listItem = {};
 	listItem.name = spellName
 	listItem.id = spellIcon
-	listItem.status = FHH_UISpellStatus(spellIcon)
+	listItem.baseSpellId = baseSpellId
+	listItem.status = FHH_UISpellStatus(baseSpellId, spellIcon)
 
 	if (not FHH_UIFilterKnownSkills[listItem.status]) then
 		return listItem;
 	end
 end
 
-function FHH_UISpellStatus(spellIcon)
+function FHH_UISpellStatus(spellID, spellIcon)
 	-- check statuses of each rank, use priority sort to determine status for the overall spell line-item
 	local statuses = {};
-	for rank in pairs(_G['PetSpellRanks'][spellIcon]) do
+	for rank in pairs(PetSpells.getSpellRanks(spellID)) do
 		table.insert(statuses, FHH_UISpellAndRankStatus(spellIcon, rank));
 	end
 	--DevTools_Dump({[spellToken]=statuses});
@@ -256,8 +266,10 @@ function FHH_UISpellStatus(spellIcon)
 	return statuses[1];
 end
 
+--Return value other than "used" activates train button
 function FHH_UISpellAndRankStatus(spellIcon, rank)
-	local spell = PetSpells.getSpellPropertiesByIcon(spellIcon, rank)
+	local spellID = PetSpells.getSpellFromIcon(spellIcon, rank)
+	local spell = PetSpells.getSpellInfo(spellID)
 	local petKnownRank;
 	petKnownRank = HHSpells:getHighestKnownRank(spellIcon)
 
@@ -304,7 +316,7 @@ function FHH_UISpellAndRankStatus(spellIcon, rank)
 		if (UnitExists("pet") and petKnownRank == rank) then
 			return "learning";
 		else
-			if (spell['level'] > UnitLevel("player")) then
+			if ((spell['level'] or 1) > UnitLevel("player")) then
 				return "unavailable";
 			else
 				return "available";
@@ -487,7 +499,7 @@ function FHH_UISetSelection(id, rank)
 			FHH_UIDetailHeaderLeft:SetPoint("TOPLEFT", 0, 3);
 			FHH_UIDetailHeaderLeft:SetWidth(256);
 			FHH_UIDetailDescription:SetPoint("TOPLEFT", 5, -50);
-			local ranks = PetSpells.getSpellRanks(listItem.id)
+			local ranks = PetSpells.getSpellRanks(listItem.baseSpellId)
 			if (#ranks > 1) then
 				if (not rank or rank > #ranks) then
 					local _, isHunterPet = HasPetUI();
@@ -529,8 +541,7 @@ function FHH_UISetSelection(id, rank)
 				rank = 1;
 				FHH_UIHideRanksBar();
 			end
-
-			FHH_UIShowSpellDetail(listItem.id, rank);
+			FHH_UIShowSpellDetail(listItem.baseSpellId, rank);
 			FHH_UIShowSpellPets(listItem.id, rank);
 		end
 	else
@@ -590,13 +601,13 @@ function FHH_UIHideRanksBar()
 	end
 end
 
-function FHH_UIShowSpellDetail(spellIcon, rank)
-	local spell = PetSpells.getSpellPropertiesByIcon(spellIcon, rank)
-	local spellCraftInfo = HHSpells:isSpellKnown(spellIcon, rank)
+function FHH_UIShowSpellDetail(baseSpellId, rank)
+	local spell = PetSpells.getSpellRank(baseSpellId, rank)
+	local spellCraftInfo = HHSpells:isSpellKnown(spell['icon'], rank)
 	FHH_UIDetailScrollFrame:SetVerticalScroll(0);
 
-	FHH_UIDetailIcon.spell = spell['id']
-	FHH_UIDetailIcon:SetNormalTexture(spell['icon_texture']);
+	FHH_UIDetailIcon.spell = spell['SpellID']
+	FHH_UIDetailIcon:SetNormalTexture(spell['texture']);
 	FHH_UIDetailIconDecoration:Hide();
 
 	local requiredLevel = spell['level']
@@ -673,7 +684,7 @@ end
 
 function FHH_UIShowSpellPets(spellIcon, rank)
 	--@debug@
-	utils:printf('Show pets for %s rank %s', spellIcon, rank)
+	print(('Show pets for %s rank %s'):format(spellIcon, rank))
 	--@end-debug@
 	local detailNum = 0;
 	local lastLeftDetail;
