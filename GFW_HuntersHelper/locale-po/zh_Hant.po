@@ -1,0 +1,106 @@
+# Anders Birkenes <datagutten@datagutten.net>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "all beast families"
+msgstr ""
+
+msgid "Show the Hunter"
+msgstr ""
+
+msgid "Print this helplist."
+msgstr ""
+
+msgid ""
+"Turn display of beast abilities in tooltips on or off, or make them only "
+"appear if you"
+msgstr ""
+
+msgid "Toggle display of the minimap button."
+msgstr ""
+
+msgid "Reset to default options and clear all saved data."
+msgstr ""
+
+msgid "Check current settings."
+msgstr ""
+
+msgid "List where beasts with a given ability (e.g. Bite 6) can be found."
+msgstr ""
+
+msgid "Hunter"
+msgstr ""
+
+msgid "%s is not a known beast ability."
+msgstr ""
+
+msgid "No info available for %s."
+msgstr ""
+
+msgid "%s is not known to have a rank %s."
+msgstr ""
+
+msgid "%s requires pet level %s."
+msgstr ""
+
+msgid ""
+"%s requires at least pet level %s. (Assumed because it was found on a beast "
+"of this level that you tamed. Open your Beast Training window and Hunter"
+msgstr ""
+
+msgid "Type "
+msgstr ""
+
+msgid "%s is learnable by %s."
+msgstr ""
+
+msgid "You should already know %s if you"
+msgstr ""
+
+msgid ""
+"%s is learned from Pet Trainers (found in most major cities and some towns)"
+msgstr ""
+
+msgid "%s can be learned from:"
+msgstr ""
+
+msgid "%d beasts with learnable abilities in this zone"
+msgstr ""
+
+msgid "Rare"
+msgstr ""
+
+msgid "Rare Elite"
+msgstr ""
+
+msgid "To show the Hunter"
+msgstr ""
+
+msgid "Show tamed abilities in beast tooltips"
+msgstr ""
+
+msgid "Only when playing a hunter"
+msgstr ""
+
+msgid "Show minimap button"
+msgstr ""
+
+msgid "Minimap button position"
+msgstr ""
+
+msgid "In Hunter"
+msgstr ""
+
+msgid "Always show beast list for abilities you already know"
+msgstr ""
+
+msgid "Show tooltips detailing ability/rank availability"
+msgstr ""
