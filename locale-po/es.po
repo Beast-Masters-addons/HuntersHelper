@@ -6,3222 +6,3225 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
+"Language-Team: Spanish <https://weblate.quadduo.net/projects/fizzwidget-"
+"hunters-helper/beastnames/es/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-31 15:33+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: npc:18285
 msgid "\"Count\" Ungula"
-msgstr ""
+msgstr "\"Conde\" Ungula"
 
 #: npc:2956
 msgid "Adult Plainstrider"
-msgstr ""
+msgstr "Zancudo de llanura adulto"
 
 #: npc:4511
 msgid "Agam'ar"
-msgstr ""
+msgstr "Agam'ar"
 
 #: npc:23206
 msgid "Akkarai Hatchling"
-msgstr ""
+msgstr "Prole akkarai"
 
 #: npc:4824
 msgid "Aku'mai Fisher"
-msgstr ""
+msgstr "Pescador Aku'mai"
 
 #: npc:4825
 msgid "Aku'mai Snapjaw"
-msgstr ""
+msgstr "Quijaforte Aku'mai"
 
 #: npc:24047
 msgid "Amani Crocolisk"
-msgstr ""
+msgstr "Crocolisco Amani"
 
 #: npc:24530
 msgid "Amani Elder Lynx"
-msgstr ""
+msgstr "Lince mayor Amani"
 
 #: npc:24043
 msgid "Amani Lynx"
-msgstr ""
+msgstr "Lince Amani"
 
 #: npc:24064
 msgid "Amani Lynx Cub"
-msgstr ""
+msgstr "Cachorro de lince Amani"
 
 #: npc:24133
 msgid "Ancient Grimtotem Spirit Guide"
-msgstr ""
+msgstr "Guía espiritual Tótem Siniestro ancestral"
 
 #: npc:8956
 msgid "Angerclaw Bear"
-msgstr ""
+msgstr "Oso Zarpira"
 
 #: npc:8957
 msgid "Angerclaw Grizzly"
-msgstr ""
+msgstr "Pardo Zarpira"
 
 #: npc:8958
 msgid "Angerclaw Mauler"
-msgstr ""
+msgstr "Aplastador Zarpira"
 
 #: npc:14222
 msgid "Araga"
-msgstr ""
+msgstr "Araga"
 
 #: npc:5349
 msgid "Arash-ethis"
-msgstr ""
+msgstr "Arash-ethis"
 
 #: npc:10882
 msgid "Arikara"
-msgstr ""
+msgstr "Arikara"
 
 #: npc:22193
 msgid "Armored Blade Stinger"
-msgstr ""
+msgstr "Aguijonero de hoja blindada"
 
 #: npc:3126
 msgid "Armored Scorpid"
-msgstr ""
+msgstr "Escórpido acorazado"
 
 #: npc:3809
 msgid "Ashenvale Bear"
-msgstr ""
+msgstr "Oso de Vallefresno"
 
 #: npc:5992
 msgid "Ashmane Boar"
-msgstr ""
+msgstr "Jabalí Cenicrín"
 
 #: npc:19429
 msgid "Avian Darkhawk"
-msgstr ""
+msgstr "Halcón oscuro Avian"
 
 #: npc:21891
 msgid "Avian Ripper"
-msgstr ""
+msgstr "Desgarrador Avian"
 
 #: npc:21904
 msgid "Avian Warhawk"
-msgstr ""
+msgstr "Halcón de guerra Avian"
 
 #: npc:5834
 msgid "Azzere the Skyblade"
-msgstr ""
+msgstr "Azzere Filoestelar"
 
 #: npc:17217
 msgid "Barbed Crawler"
-msgstr ""
+msgstr "Reptador con púas"
 
 #: npc:4823
 msgid "Barbed Crustacean"
-msgstr ""
+msgstr "Crustáceo espinoso"
 
 #: npc:20773
 msgid "Barbscale Crocolisk"
-msgstr ""
+msgstr "Crocolisco escamapúas"
 
 #: npc:2753
 msgid "Barnabus"
-msgstr ""
+msgstr "Barnabus"
 
 #: npc:2966
 msgid "Battleboar"
-msgstr ""
+msgstr "Jabaguerrero"
 
 #: npc:345
 msgid "Bellygrub"
-msgstr ""
+msgstr "Panzallena"
 
 #: npc:11921
 msgid "Besseleth"
-msgstr ""
+msgstr "Besseleth"
 
 #: npc:728
 msgid "Bhag'thera"
-msgstr ""
+msgstr "Bhag'thera"
 
 #: npc:14280
 msgid "Big Samras"
-msgstr ""
+msgstr "Gran Samras"
 
 #: npc:1130
 msgid "Bjarn"
-msgstr ""
+msgstr "Bjarn"
 
 #: npc:1129
 msgid "Black Bear"
-msgstr ""
+msgstr "Oso negro"
 
 #: npc:1189
 msgid "Black Bear Patriarch"
-msgstr ""
+msgstr "Patriarca oso negro"
 
 #: npc:628
 msgid "Black Ravager"
-msgstr ""
+msgstr "Devastador negro"
 
 #: npc:1258
 msgid "Black Ravager Mastiff"
-msgstr ""
+msgstr "Devastador negro Masadura"
 
 #: npc:5982
 msgid "Black Slayer"
-msgstr ""
+msgstr "Destripador negro"
 
 #: npc:930
 msgid "Black Widow Hatchling"
-msgstr ""
+msgstr "Prole de viuda negra"
 
 #: npc:18983
 msgid "Blackfang Tarantula"
-msgstr ""
+msgstr "Tarántula Colmillo Negro"
 
 #: npc:20027
 msgid "Blackfang Tarantula Specimen"
-msgstr ""
+msgstr "Espécimen de tarántula Colmillo Negro"
 
 #: npc:7055
 msgid "Blackrock Worg"
-msgstr ""
+msgstr "Huargo Roca Negra"
 
 #: npc:21723
 msgid "Blackwind Sabercat"
-msgstr ""
+msgstr "Dientes de sable viento negro"
 
 #: npc:23219
 msgid "Blackwind Warp Chaser"
-msgstr ""
+msgstr "Persecutor de distorsión Alanegra"
 
 #: npc:20728
 msgid "Bladespire Raptor"
-msgstr ""
+msgstr "Raptor Aguja del Filo"
 
 #: npc:20729
 msgid "Bladespire Ravager"
-msgstr ""
+msgstr "Devastador Aguja del Filo"
 
 #: npc:22191
 msgid "Bladestalker"
-msgstr ""
+msgstr "Acechador del Filo"
 
 #: npc:3861
 msgid "Bleak Worg"
-msgstr ""
+msgstr "Huargo lóbrego"
 
 #: npc:19423
 msgid "Bleeding Hollow Worg"
-msgstr ""
+msgstr "Huargo Foso Sangrante"
 
 #: npc:4425
 msgid "Blind Hunter"
-msgstr ""
+msgstr "Cazador ciego"
 
 #: npc:5426
 msgid "Blisterpaw Hyena"
-msgstr ""
+msgstr "Hiena Llagapata"
 
 #: npc:3868
 msgid "Blood Seeker"
-msgstr ""
+msgstr "Rastreasangre"
 
 #: npc:9696
 msgid "Bloodaxe Worg"
-msgstr ""
+msgstr "Huargo Hacha de Sangre"
 
 #: npc:10221
 msgid "Bloodaxe Worg Pup"
-msgstr ""
+msgstr "Cachorro de huargo Hacha de Sangre"
 
 #: npc:18155
 msgid "Bloodfalcon"
-msgstr ""
+msgstr "Falcón de sangre"
 
 #: npc:4357
 msgid "Bloodfen Lashtail"
-msgstr ""
+msgstr "Colazote Cienorrojo"
 
 #: npc:4351
 msgid "Bloodfen Raptor"
-msgstr ""
+msgstr "Raptor Cienorrojo"
 
 #: npc:4356
 msgid "Bloodfen Razormaw"
-msgstr ""
+msgstr "Tajobuche Cienorrojo"
 
 #: npc:4352
 msgid "Bloodfen Screecher"
-msgstr ""
+msgstr "Estridador Cienorrojo"
 
 #: npc:4355
 msgid "Bloodfen Scytheclaw"
-msgstr ""
+msgstr "Segador Cienorrojo"
 
 #: npc:20330
 msgid "Bloodmaul Battle Worg"
-msgstr ""
+msgstr "Huargo de batalla Machacasangre"
 
 #: npc:20058
 msgid "Bloodmaul Dire Wolf"
-msgstr ""
+msgstr "Lobo temible Machacasangre"
 
 #: npc:17526
 msgid "Bloodmyst Ravager"
-msgstr ""
+msgstr "Devastador Bruma de Sangre"
 
 #: npc:700
 msgid "Bloodscalp Panther"
-msgstr ""
+msgstr "Pantera Sangrapellejo"
 
 #: npc:698
 msgid "Bloodscalp Tiger"
-msgstr ""
+msgstr "Tigre Sangrapellejo"
 
 #: npc:11368
 msgid "Bloodseeker Bat"
-msgstr ""
+msgstr "Murciélago buscasangre"
 
 #: npc:1923
 msgid "Bloodsnout Worg"
-msgstr ""
+msgstr "Huargo Sangrocico"
 
 #: npc:3123
 msgid "Bloodtalon Scythemaw"
-msgstr ""
+msgstr "Garrasangre Rojomorro"
 
 #: npc:3122
 msgid "Bloodtalon Taillasher"
-msgstr ""
+msgstr "Colazote Garrasangre"
 
 #: npc:20196
 msgid "Bloodthirsty Marshfang"
-msgstr ""
+msgstr "Chupasangres Colmillo de la marisma"
 
 #: npc:16926
 msgid "Bonechewer War Wolf"
-msgstr ""
+msgstr "Lobo de guerra Mascahuesos"
 
 #: npc:18470
 msgid "Bonelasher"
-msgstr ""
+msgstr "Atizahuesos"
 
 #: npc:4688
 msgid "Bonepaw Hyena"
-msgstr ""
+msgstr "Hiena Zarpósea"
 
 #: npc:5983
 msgid "Bonepicker"
-msgstr ""
+msgstr "Escarbueso"
 
 #: npc:16972
 msgid "Bonestripper Buzzard"
-msgstr ""
+msgstr "Águila ratonera limpiahuesos"
 
 #: npc:16973
 msgid "Bonestripper Vulture"
-msgstr ""
+msgstr "Buitre limpiahuesos"
 
 #: npc:2954
 msgid "Bristleback Battleboar"
-msgstr ""
+msgstr "Jabaguerrero Erizapúas"
 
 #: npc:2850
 msgid "Broken Tooth"
-msgstr ""
+msgstr "Diente partido"
 
 #: npc:17345
 msgid "Brown Bear"
-msgstr ""
+msgstr "Oso marrón"
 
 #: npc:2830
 msgid "Buzzard"
-msgstr ""
+msgstr "Águila ratonera"
 
 #: npc:16900
 msgid "Captive Ravager Hatchling"
-msgstr ""
+msgstr "Prole de devastador cautivo"
 
 #: npc:4695
 msgid "Carrion Horror"
-msgstr ""
+msgstr "Horror carroñero"
 
 #: npc:1821
 msgid "Carrion Lurker"
-msgstr ""
+msgstr "Rondador carroñero"
 
 #: npc:949
 msgid "Carrion Recluse"
-msgstr ""
+msgstr "Araña parda carroñera"
 
 #: npc:1809
 msgid "Carrion Vulture"
-msgstr ""
+msgstr "Buitre carroñero"
 
 #: npc:8933
 msgid "Cave Creeper"
-msgstr ""
+msgstr "Trepador de cuevas"
 
 #: npc:4040
 msgid "Cave Stalker"
-msgstr ""
+msgstr "Acechador de cuevas"
 
 #: npc:22044
 msgid "Cavern Crawler"
-msgstr ""
+msgstr "Reptador de cavernas"
 
 #: npc:616
 msgid "Chatter"
-msgstr ""
+msgstr "Parloteador"
 
 #: npc:8301
 msgid "Clack the Reaver"
-msgstr ""
+msgstr "Clack el Atracador"
 
 #: npc:3812
 msgid "Clattering Crawler"
-msgstr ""
+msgstr "Reptador castañeante"
 
 #: npc:3125
 msgid "Clattering Scorpid"
-msgstr ""
+msgstr "Escórpido castañeante"
 
 #: npc:7078
 msgid "Cleft Scorpid"
-msgstr ""
+msgstr "Escórpido de La Grieta"
 
 #: npc:1184
 msgid "Cliff Lurker"
-msgstr ""
+msgstr "Rondador del risco"
 
 #: npc:4117
 msgid "Cloud Serpent"
-msgstr ""
+msgstr "Serpiente nubosa"
 
 #: npc:19428
 msgid "Cobalt Serpent"
-msgstr ""
+msgstr "Serpiente cobalto"
 
 #: npc:21128
 msgid "Coilfang Ray"
-msgstr ""
+msgstr "Rayo Colmillo Torcido"
 
 #: npc:19784
 msgid "Coilskar Cobra"
-msgstr ""
+msgstr "Cobra Cicatriz Espiral"
 
 #: npc:16170
 msgid "Coldmist Stalker"
-msgstr ""
+msgstr "Acechador Bruma Fría"
 
 #: npc:16171
 msgid "Coldmist Widow"
-msgstr ""
+msgstr "Viuda Bruma Fría"
 
 #: npc:6352
 msgid "Coralshell Lurker"
-msgstr ""
+msgstr "Rondador Corazacoral"
 
 #: npc:6369
 msgid "Coralshell Tortoise"
-msgstr ""
+msgstr "Tortuga Corazacoral"
 
 #: npc:3227
 msgid "Corrupted Bloodtalon Scythemaw"
-msgstr ""
+msgstr "Rojomorro Garrasangre corrupto"
 
 #: npc:3231
 msgid "Corrupted Dreadmaw Crocolisk"
-msgstr ""
+msgstr "Crocolisco Fauzatroz corrupto"
 
 #: npc:3225
 msgid "Corrupted Mottled Boar"
-msgstr ""
+msgstr "Jabalí jaspeado corrupto"
 
 #: npc:3226
 msgid "Corrupted Scorpid"
-msgstr ""
+msgstr "Escórpido corrupto"
 
 #: npc:3228
 msgid "Corrupted Surf Crawler"
-msgstr ""
+msgstr "Reptador de espuma corrupto"
 
 #: npc:834
 msgid "Coyote"
-msgstr ""
+msgstr "Coyote"
 
 #: npc:833
 msgid "Coyote Packleader"
-msgstr ""
+msgstr "Coyote líder"
 
 #: npc:1125
 msgid "Crag Boar"
-msgstr ""
+msgstr "Jabalí del risco"
 
 #: npc:2727
 msgid "Crag Coyote"
-msgstr ""
+msgstr "Coyote del risco"
 
 #: npc:4126
 msgid "Crag Stalker"
-msgstr ""
+msgstr "Acechador del risco"
 
 #: npc:14223
 msgid "Cranky Benj"
-msgstr ""
+msgstr "Cascarrabias Ben"
 
 #: npc:6250
 msgid "Crawler"
-msgstr ""
+msgstr "Reptador"
 
 #: npc:15650
 msgid "Crazed Dragonhawk"
-msgstr ""
+msgstr "Dracohalcón enloquecido"
 
 #: npc:4725
 msgid "Crazed Sandstrider"
-msgstr ""
+msgstr "Zancarena enloquecido"
 
 #: npc:14279
 msgid "Creepthess"
-msgstr ""
+msgstr "Trepazoso"
 
 #: npc:18241
 msgid "Crusty"
-msgstr ""
+msgstr "Pincitas"
 
 #: npc:22052
 msgid "Daggermaw Blackhide"
-msgstr ""
+msgstr "Pellejo negro Faucedaga"
 
 #: npc:20754
 msgid "Daggermaw Devourer"
-msgstr ""
+msgstr "Devorador Faucedaga"
 
 #: npc:20751
 msgid "Daggermaw Lashtail"
-msgstr ""
+msgstr "Colazote Faucedaga"
 
 #: npc:20734
 msgid "Daggermaw Raptor"
-msgstr ""
+msgstr "Raptor Faucedaga"
 
 #: npc:22255
 msgid "Daggertail Lizard"
-msgstr ""
+msgstr "Lagarto Espinadaga"
 
 #: npc:8927
 msgid "Dark Screecher"
-msgstr ""
+msgstr "Estridador sombrío"
 
 #: npc:18033
 msgid "Dark Worg"
-msgstr ""
+msgstr "Huargo oscuro"
 
 #: npc:4412
 msgid "Darkfang Creeper"
-msgstr ""
+msgstr "Trepador Colmilloumbrío"
 
 #: npc:4411
 msgid "Darkfang Lurker"
-msgstr ""
+msgstr "Rondador Colmilloumbrío"
 
 #: npc:4413
 msgid "Darkfang Spider"
-msgstr ""
+msgstr "Araña Colmilloumbrío"
 
 #: npc:4414
 msgid "Darkfang Venomspitter"
-msgstr ""
+msgstr "Escupetósigo Colmilloumbrío"
 
 #: npc:20615
 msgid "Darkmaw Cub"
-msgstr ""
+msgstr "Cachorro Fauceoscura"
 
 #: npc:4377
 msgid "Darkmist Hatchling"
-msgstr ""
+msgstr "Prole Niebla Negra"
 
 #: npc:4378
 msgid "Darkmist Recluse"
-msgstr ""
+msgstr "Ermitaña Niebla Negra"
 
 #: npc:4379
 msgid "Darkmist Silkspinner"
-msgstr ""
+msgstr "Virasedal Niebla Negra"
 
 #: npc:4376
 msgid "Darkmist Spider"
-msgstr ""
+msgstr "Araña Niebla Negra"
 
 #: npc:4380
 msgid "Darkmist Widow"
-msgstr ""
+msgstr "Viuda Niebla Negra"
 
 #: npc:20075 npc:20075
 msgid "Darkwater Crocolisk"
-msgstr ""
+msgstr "Crocolisco Aguaoscura"
 
 #: npc:14232
 msgid "Dart"
-msgstr ""
+msgstr "Dardo"
 
 #: npc:7405
 msgid "Deadly Cleft Scorpid"
-msgstr ""
+msgstr "Escórpido del Risco Mortal"
 
 #: npc:4841
 msgid "Deadmire"
-msgstr ""
+msgstr "Lodomuerto"
 
 #: npc:5823
 msgid "Death Flayer"
-msgstr ""
+msgstr "Despellejador de la Muerte"
 
 #: npc:14339
 msgid "Death Howl"
-msgstr ""
+msgstr "Aullador de la Muerte"
 
 #: npc:17661
 msgid "Deathclaw"
-msgstr ""
+msgstr "Garraletal"
 
 #: npc:9695
 msgid "Deathlash Scorpid"
-msgstr ""
+msgstr "Escórpido Latimorte"
 
 #: npc:22257
 msgid "Deathlash Stinger"
-msgstr ""
+msgstr "Aguijonero Latimorte"
 
 #: npc:10077
 msgid "Deathmaw"
-msgstr ""
+msgstr "Morifauces"
 
 #: npc:18647
 msgid "Deathskitter"
-msgstr ""
+msgstr "Danzarina de la Muerte"
 
 #: npc:769
 msgid "Deathstrike Tarantula"
-msgstr ""
+msgstr "Tarántula Golpemortal"
 
 #: npc:8926
 msgid "Deep Stinger"
-msgstr ""
+msgstr "Aguijonero profundo"
 
 #: npc:4005
 msgid "Deepmoss Creeper"
-msgstr ""
+msgstr "Trepador Musgondo"
 
 #: npc:4263
 msgid "Deepmoss Hatchling"
-msgstr ""
+msgstr "Prole de Musgondo"
 
 #: npc:4264
 msgid "Deepmoss Matriarch"
-msgstr ""
+msgstr "Matriarca Musgondo"
 
 #: npc:4007
 msgid "Deepmoss Venomspitter"
-msgstr ""
+msgstr "Escupetósigo Musgondo"
 
 #: npc:4006
 msgid "Deepmoss Webspinner"
-msgstr ""
+msgstr "Tejerred Musgondo"
 
 #: npc:6788
 msgid "Den Mother"
-msgstr ""
+msgstr "Madre del cubil"
 
 #: npc:21340
 msgid "Detrafila"
-msgstr ""
+msgstr "Detrafila"
 
 #: npc:5048
 msgid "Deviate Adder"
-msgstr ""
+msgstr "Víboris descarriada"
 
 #: npc:3630
 msgid "Deviate Coiler"
-msgstr ""
+msgstr "Volutador descarriado"
 
 #: npc:20797
 msgid "Deviate Coiler Hatchling"
-msgstr ""
+msgstr "Prole de volutador descarriado"
 
 #: npc:3632
 msgid "Deviate Creeper"
-msgstr ""
+msgstr "Trepador descarriado"
 
 #: npc:5053
 msgid "Deviate Crocolisk"
-msgstr ""
+msgstr "Crocolisco descarriado"
 
 #: npc:5056
 msgid "Deviate Dreadfang"
-msgstr ""
+msgstr "Colminferno descarriado"
 
 #: npc:3637
 msgid "Deviate Guardian"
-msgstr ""
+msgstr "Guardián descarriado"
 
 #: npc:5762
 msgid "Deviate Moccasin"
-msgstr ""
+msgstr "Mocasín descarriada"
 
 #: npc:3636
 msgid "Deviate Ravager"
-msgstr ""
+msgstr "Devastador descarriado"
 
 #: npc:3633
 msgid "Deviate Slayer"
-msgstr ""
+msgstr "Destripador descarriado"
 
 #: npc:3634
 msgid "Deviate Stalker"
-msgstr ""
+msgstr "Acechador descarriado"
 
 #: npc:3631
 msgid "Deviate Stinglash"
-msgstr ""
+msgstr "Latigador con aguijón descarriado"
 
 #: npc:5756
 msgid "Deviate Venomwing"
-msgstr ""
+msgstr "Venala descarriada"
 
 #: npc:5755
 msgid "Deviate Viper"
-msgstr ""
+msgstr "Víbora descarriada"
 
 #: npc:428
 msgid "Dire Condor"
-msgstr ""
+msgstr "Condor temible"
 
 #: npc:3099
 msgid "Dire Mottled Boar"
-msgstr ""
+msgstr "Jabalí jaspeado temible"
 
 #: npc:21042
 msgid "Dire Raven"
-msgstr ""
+msgstr "Cuervo temible"
 
 #: npc:17854
 msgid "Dire Wolf"
-msgstr ""
+msgstr "Lobo temible"
 
 #: npc:1815
 msgid "Diseased Black Bear"
-msgstr ""
+msgstr "Oso negro malsano"
 
 #: npc:1816
 msgid "Diseased Grizzly"
-msgstr ""
+msgstr "Pardo malsano"
 
 #: npc:1817
 msgid "Diseased Wolf"
-msgstr ""
+msgstr "Lobo malsano"
 
 #: npc:5865
 msgid "Dishu"
-msgstr ""
+msgstr "Dishu"
 
 #: npc:18851
 msgid "Dragonhawk Protector"
-msgstr ""
+msgstr "Protector dracohalcón"
 
 #: npc:4693
 msgid "Dread Flyer"
-msgstr ""
+msgstr "Volater aterrador"
 
 #: npc:4694
 msgid "Dread Ripper"
-msgstr ""
+msgstr "Desgarrador aterrador"
 
 #: npc:4692
 msgid "Dread Swoop"
-msgstr ""
+msgstr "Aguilón aterrador"
 
 #: npc:18466
 msgid "Dreadfang Lurker"
-msgstr ""
+msgstr "Rondador Colminferno"
 
 #: npc:18467
 msgid "Dreadfang Widow"
-msgstr ""
+msgstr "Viuda Colminferno"
 
 #: npc:3110
 msgid "Dreadmaw Crocolisk"
-msgstr ""
+msgstr "Crocolisco Fauzatroz"
 
 #: npc:4341
 msgid "Drywallow Crocolisk"
-msgstr ""
+msgstr "Crocolisco secorrón"
 
 #: npc:4345
 msgid "Drywallow Daggermaw"
-msgstr ""
+msgstr "Faucedaga secorrón"
 
 #: npc:4343
 msgid "Drywallow Snapper"
-msgstr ""
+msgstr "Sacudidor secorrón"
 
 #: npc:4342
 msgid "Drywallow Vicejaw"
-msgstr ""
+msgstr "Mentovilo secorrón"
 
 #: npc:22136
 msgid "Dubu"
-msgstr ""
+msgstr "Dubu"
 
 #: npc:3121
 msgid "Durotar Tiger"
-msgstr ""
+msgstr "Tigre de Durotar"
 
 #: npc:1512
 msgid "Duskbat"
-msgstr ""
+msgstr "Murciumbrío"
 
 #: npc:14430
 msgid "Duskstalker"
-msgstr ""
+msgstr "Acechapolvo"
 
 #: npc:3475
 msgid "Echeyakee"
-msgstr ""
+msgstr "Echeyakee"
 
 #: npc:20502
 msgid "Eclipsion Dragonhawk"
-msgstr ""
+msgstr "Dracohalcón eclipsiano"
 
 #: npc:20517
 msgid "Eclipsion Dragonhawk Hatchling"
-msgstr ""
+msgstr "Prole de dracohalcón eclipsiano"
 
 #: npc:3810
 msgid "Elder Ashenvale Bear"
-msgstr ""
+msgstr "Oso viejo de Vallefresno"
 
 #: npc:1186
 msgid "Elder Black Bear"
-msgstr ""
+msgstr "Oso negro viejo"
 
 #: npc:17348
 msgid "Elder Brown Bear"
-msgstr ""
+msgstr "Oso marrón adulto"
 
 #: npc:4119
 msgid "Elder Cloud Serpent"
-msgstr ""
+msgstr "Serpiente nubosa viejo"
 
 #: npc:1127
 msgid "Elder Crag Boar"
-msgstr ""
+msgstr "Jabalí del risco mayor"
 
 #: npc:2729
 msgid "Elder Crag Coyote"
-msgstr ""
+msgstr "Coyote del risco mayor"
 
 #: npc:2356
 msgid "Elder Gray Bear"
-msgstr ""
+msgstr "Oso gris viejo"
 
 #: npc:2580
 msgid "Elder Mesa Buzzard"
-msgstr ""
+msgstr "Águila ratonera Mesa"
 
 #: npc:1557
 msgid "Elder Mistvale Gorilla"
-msgstr ""
+msgstr "Gorila del Valle Velo de Bruma viejo"
 
 #: npc:2348
 msgid "Elder Moss Creeper"
-msgstr ""
+msgstr "Trepamusgo mayor"
 
 #: npc:3100
 msgid "Elder Mottled Boar"
-msgstr ""
+msgstr "Jabalí jaspeado mayor"
 
 #: npc:1192
 msgid "Elder Mountain Boar"
-msgstr ""
+msgstr "Jabalí montés mayor"
 
 #: npc:2033
 msgid "Elder Nightsaber"
-msgstr ""
+msgstr "Sable de la noche mayor"
 
 #: npc:2957
 msgid "Elder Plainstrider"
-msgstr ""
+msgstr "Zancudo de llanura viejo"
 
 #: npc:1019
 msgid "Elder Razormaw"
-msgstr ""
+msgstr "Ancestro Tajobuche"
 
 #: npc:2635
 msgid "Elder Saltwater Crocolisk"
-msgstr ""
+msgstr "Crocolisco marino mayor"
 
 #: npc:1713
 msgid "Elder Shadowmaw Panther"
-msgstr ""
+msgstr "Pantera Faucesombría vieja"
 
 #: npc:7445
 msgid "Elder Shardtooth"
-msgstr ""
+msgstr "Ancestro Dentoesquirla"
 
 #: npc:15652
 msgid "Elder Springpaw"
-msgstr ""
+msgstr "Garragil mayor"
 
 #: npc:1085
 msgid "Elder Stranglethorn Tiger"
-msgstr ""
+msgstr "Tigre de Tuercespina mayor"
 
 #: npc:9690
 msgid "Ember Worg"
-msgstr ""
+msgstr "Huargo brasal"
 
 #: npc:3108
 msgid "Encrusted Surf Crawler"
-msgstr ""
+msgstr "Reptador de espuma escamado"
 
 #: npc:2233
 msgid "Encrusted Tide Crawler"
-msgstr ""
+msgstr "Reptador de marea escamado"
 
 #: npc:9521
 msgid "Enraged Felbat"
-msgstr ""
+msgstr "Murciélago vil iracundo"
 
 #: npc:17527
 msgid "Enraged Ravager"
-msgstr ""
+msgstr "Devastador iracundo"
 
 #: npc:12347
 msgid "Enraged Reef Crawler"
-msgstr ""
+msgstr "Reptador de arrecife iracundo"
 
 #: npc:1511
 msgid "Enraged Silverback Gorilla"
-msgstr ""
+msgstr "Gorila Lomoplata iracundo"
 
 #: npc:2275
 msgid "Enraged Stanley"
-msgstr ""
+msgstr "Stanley iracundo"
 
 #: npc:22120
 msgid "Fathom Sporebat"
-msgstr ""
+msgstr "Esporiélago de las profundidades"
 
 #: npc:8961
 msgid "Felpaw Ravager"
-msgstr ""
+msgstr "Devastador Zarpayel"
 
 #: npc:8960
 msgid "Felpaw Scavenger"
-msgstr ""
+msgstr "Carroñero Zarpayel"
 
 #: npc:8959
 msgid "Felpaw Wolf"
-msgstr ""
+msgstr "Lobo Zarpayel"
 
 #: npc:21124
 msgid "Felsworn Daggermaw"
-msgstr ""
+msgstr "Jurapenas Faucedaga"
 
 #: npc:21123
 msgid "Felsworn Scalewing"
-msgstr ""
+msgstr "Jurapenas Alaescama"
 
 #: npc:17034
 msgid "Female Kaliri Hatchling"
-msgstr ""
+msgstr "Cría de kaliri hembra"
 
 #: npc:17731
 msgid "Fen Ray"
-msgstr ""
+msgstr "Rayo del cubil"
 
 #: npc:19459
 msgid "Feng"
-msgstr ""
+msgstr "Feng"
 
 #: npc:2728
 msgid "Feral Crag Coyote"
-msgstr ""
+msgstr "Coyote del risco feral"
 
 #: npc:15649
 msgid "Feral Dragonhawk Hatchling"
-msgstr ""
+msgstr "Prole de dracohalcón feral"
 
 #: npc:2385
 msgid "Feral Mountain Lion"
-msgstr ""
+msgstr "León de montaña feral"
 
 #: npc:2034
 msgid "Feral Nightsaber"
-msgstr ""
+msgstr "Sable de la noche salvaje"
 
 #: npc:1778
 msgid "Ferocious Grizzled Bear"
-msgstr ""
+msgstr "Oso grisáceo feroz"
 
 #: npc:5429
 msgid "Fire Roc"
-msgstr ""
+msgstr "Roc de fuego"
 
 #: npc:9698
 msgid "Firetail Scorpid"
-msgstr ""
+msgstr "Escórpido Colafuego"
 
 #: npc:3035
 msgid "Flatland Cougar"
-msgstr ""
+msgstr "Puma de las estepas"
 
 #: npc:3566
 msgid "Flatland Prowler"
-msgstr ""
+msgstr "Merodeador de las estepas"
 
 #: npc:3246
 msgid "Fleeting Plainstrider"
-msgstr ""
+msgstr "Zancudo veloz de llanura"
 
 #: npc:1109
 msgid "Fleshripper"
-msgstr ""
+msgstr "Desgarrador"
 
 #: npc:1195
 msgid "Forest Lurker"
-msgstr ""
+msgstr "Rondador del bosque"
 
 #: npc:2350
 msgid "Forest Moss Creeper"
-msgstr ""
+msgstr "Trepamusgo del bosque"
 
 #: npc:30
 msgid "Forest Spider"
-msgstr ""
+msgstr "Araña del bosque"
 
 #: npc:120
 msgid "Forest Stalker"
-msgstr ""
+msgstr "Acechador del bosque"
 
 #: npc:21634 npc:21634
 msgid "Forest Strider"
-msgstr ""
+msgstr "Zancudo del bosque"
 
 #: npc:2322
 msgid "Foreststrider"
-msgstr ""
+msgstr "Zancudo del bosque"
 
 #: npc:2321
 msgid "Foreststrider Fledgling"
-msgstr ""
+msgstr "Fugalante zancudo del bosque"
 
 #: npc:14965
 msgid "Frenzied Bloodseeker Bat"
-msgstr ""
+msgstr "Murciélago buscasangre demenciado"
 
 #: npc:7431
 msgid "Frostsaber"
-msgstr ""
+msgstr "Sable de Hielo"
 
 #: npc:7430
 msgid "Frostsaber Cub"
-msgstr ""
+msgstr "Cachorro Sable de Hielo"
 
 #: npc:7433
 msgid "Frostsaber Huntress"
-msgstr ""
+msgstr "Cazadora Sable de Hielo"
 
 #: npc:7434
 msgid "Frostsaber Pride Watcher"
-msgstr ""
+msgstr "Vigía del orgullo Sable de Hielo"
 
 #: npc:7432
 msgid "Frostsaber Stalker"
-msgstr ""
+msgstr "Acechador Sable de Hielo"
 
 #: npc:10981
 msgid "Frostwolf"
-msgstr ""
+msgstr "Lobo Gélido"
 
 #: npc:4250
 msgid "Galak Packhound"
-msgstr ""
+msgstr "Can de manada Galak"
 
 #: npc:178449
 msgid "Generic Hunter Pet"
-msgstr ""
+msgstr "Mascota de cazador genérica"
 
 #: npc:4887
 msgid "Ghamoo-ra"
-msgstr ""
+msgstr "Ghamoo-Ra"
 
 #: npc:3619
 msgid "Ghost Saber"
-msgstr ""
+msgstr "Sable Fantasma"
 
 #: npc:16348
 msgid "Ghostclaw Lynx"
-msgstr ""
+msgstr "Lince garrafantasma"
 
 #: npc:16349
 msgid "Ghostclaw Ravager"
-msgstr ""
+msgstr "Devastador garrafantasma"
 
 #: npc:3825
 msgid "Ghostpaw Alpha"
-msgstr ""
+msgstr "Alfa Fangarra"
 
 #: npc:3824
 msgid "Ghostpaw Howler"
-msgstr ""
+msgstr "Aullador Fangarra"
 
 #: npc:3823
 msgid "Ghostpaw Runner"
-msgstr ""
+msgstr "Corredor Fangarra"
 
 #: npc:3811
 msgid "Giant Ashenvale Bear"
-msgstr ""
+msgstr "Oso gigante de Vallefresno"
 
 #: npc:2831
 msgid "Giant Buzzard"
-msgstr ""
+msgstr "Águila ratonera gigante"
 
 #: npc:4415
 msgid "Giant Darkfang Spider"
-msgstr ""
+msgstr "Araña Colmilloumbrío gigante"
 
 #: npc:9697
 msgid "Giant Ember Worg"
-msgstr ""
+msgstr "Huargo brasal gigante"
 
 #: npc:2323
 msgid "Giant Foreststrider"
-msgstr ""
+msgstr "Zancudo del bosque gigante"
 
 #: npc:1797
 msgid "Giant Grizzled Bear"
-msgstr ""
+msgstr "Oso grisáceo gigante"
 
 #: npc:2349
 msgid "Giant Moss Creeper"
-msgstr ""
+msgstr "Trepamusgo gigante"
 
 #: npc:2565
 msgid "Giant Plains Creeper"
-msgstr ""
+msgstr "Trepador de las llanuras gigante"
 
 #: npc:5432
 msgid "Giant Surf Glider"
-msgstr ""
+msgstr "Planeolador gigante"
 
 #: npc:2001
 msgid "Giant Webwood Spider"
-msgstr ""
+msgstr "Araña Tejemadera gigante"
 
 #: npc:2089
 msgid "Giant Wetlands Crocolisk"
-msgstr ""
+msgstr "Crocolisco gigante de Los Humedales"
 
 #: npc:14228
 msgid "Giggler"
-msgstr ""
+msgstr "Mueca"
 
 #: npc:1994
 msgid "Githyiss the Vile"
-msgstr ""
+msgstr "Githyiss la Vil"
 
 #: npc:5856
 msgid "Glassweb Spider"
-msgstr ""
+msgstr "Araña Cristalderma"
 
 #: npc:24740
 msgid "Goodie"
-msgstr ""
+msgstr "Gudi"
 
 #: npc:23873
 msgid "Goreclaw the Ravenous"
-msgstr ""
+msgstr "Garrasangrienta el Voraz"
 
 #: npc:12431
 msgid "Gorefang"
-msgstr ""
+msgstr "Mandisangre"
 
 #: npc:17144
 msgid "Goretooth"
-msgstr ""
+msgstr "Dientegore"
 
 #: npc:157
 msgid "Goretusk"
-msgstr ""
+msgstr "Dentosangre"
 
 #: npc:2351
 msgid "Gray Bear"
-msgstr ""
+msgstr "Oso gris"
 
 #: npc:1922
 msgid "Gray Forest Wolf"
-msgstr ""
+msgstr "Lobo grisáceo del bosque"
 
 #: npc:547
 msgid "Great Goretusk"
-msgstr ""
+msgstr "Gran dentosangre"
 
 #: npc:1553
 msgid "Greater Duskbat"
-msgstr ""
+msgstr "Murciumbrío superior"
 
 #: npc:8207
 msgid "Greater Firebird"
-msgstr ""
+msgstr "Pájaro de fuego superior"
 
 #: npc:154
 msgid "Greater Fleshripper"
-msgstr ""
+msgstr "Desgarrador superior"
 
 #: npc:4539
 msgid "Greater Kraul Bat"
-msgstr ""
+msgstr "Murciélago del Horado superior"
 
 #: npc:5858
 msgid "Greater Lava Spider"
-msgstr ""
+msgstr "Araña de lava superior"
 
 #: npc:3244
 msgid "Greater Plainstrider"
-msgstr ""
+msgstr "Zancudo de llanura superior"
 
 #: npc:16174
 msgid "Greater Shadowbat"
-msgstr ""
+msgstr "Murciélago de las Sombras superior"
 
 #: npc:19771
 msgid "Greater Snap Dragon"
-msgstr ""
+msgstr "Tarasca superior"
 
 #: npc:16352
 msgid "Greater Spindleweb"
-msgstr ""
+msgstr "Husaraña superior"
 
 #: npc:18129
 msgid "Greater Sporebat"
-msgstr ""
+msgstr "Esporiélago superior"
 
 #: npc:505
 msgid "Greater Tarantula"
-msgstr ""
+msgstr "Tarántula superior"
 
 #: npc:3249
 msgid "Greater Thunderhawk"
-msgstr ""
+msgstr "Halcón Trueno superior"
 
 #: npc:17374
 msgid "Greater Timberstrider"
-msgstr ""
+msgstr "Maderazancudo superior"
 
 #: npc:17129
 msgid "Greater Windroc"
-msgstr ""
+msgstr "Vientorroc superior"
 
 #: npc:569
 msgid "Green Recluse"
-msgstr ""
+msgstr "Ermitaña verde"
 
 #: npc:14472
 msgid "Gretheer"
-msgstr ""
+msgstr "Gretheer"
 
 #: npc:1188
 msgid "Grizzled Black Bear"
-msgstr ""
+msgstr "Oso negro grisáceo"
 
 #: npc:17347
 msgid "Grizzled Brown Bear"
-msgstr ""
+msgstr "Oso marrón grisáceo"
 
 #: npc:5272
 msgid "Grizzled Ironfur Bear"
-msgstr ""
+msgstr "Oso cueracero grisáceo"
 
 #: npc:2165
 msgid "Grizzled Thistle Bear"
-msgstr ""
+msgstr "Oso cardo grisáceo"
 
 #: npc:5260
 msgid "Groddoc Ape"
-msgstr ""
+msgstr "Simio Groddoc"
 
 #: npc:5264
 msgid "Groddoc Chestpounder"
-msgstr ""
+msgstr "Rompepechos Groddoc"
 
 #: npc:5262
 msgid "Groddoc Thunderer"
-msgstr ""
+msgstr "Tronador Groddoc"
 
 #: npc:21022
 msgid "Grovestalker Lynx"
-msgstr ""
+msgstr "Lince acecharboleda"
 
 #: npc:8303
 msgid "Grunter"
-msgstr ""
+msgstr "Gruñón"
 
 #: npc:18257
 msgid "Gutripper"
-msgstr ""
+msgstr "Arrancatripas"
 
 #: npc:5291
 msgid "Hakkari Frostwing"
-msgstr ""
+msgstr "Alascarcha Hakkari"
 
 #: npc:8336
 msgid "Hakkari Sapper"
-msgstr ""
+msgstr "Zapador Hakkari"
 
 #: npc:21724
 msgid "Hawkbane"
-msgstr ""
+msgstr "Aterralcón"
 
 #: npc:14234
 msgid "Hayoc"
-msgstr ""
+msgstr "Hayoc"
 
 #: npc:4127
 msgid "Hecklefang Hyena"
-msgstr ""
+msgstr "Hiena Dentecenado"
 
 #: npc:4129
 msgid "Hecklefang Snarler"
-msgstr ""
+msgstr "Gruñidor Dentecenado"
 
 #: npc:4128
 msgid "Hecklefang Stalker"
-msgstr ""
+msgstr "Acechador Dentecenado"
 
 #: npc:2561
 msgid "Highland Fleshstalker"
-msgstr ""
+msgstr "Acechacarne de las Tierras Altas"
 
 #: npc:1016
 msgid "Highland Lashtail"
-msgstr ""
+msgstr "Colazote de las Tierras Altas"
 
 #: npc:1015
 msgid "Highland Raptor"
-msgstr ""
+msgstr "Raptor de las Tierras Altas"
 
 #: npc:1018
 msgid "Highland Razormaw"
-msgstr ""
+msgstr "Tajobuche de las Tierras Altas"
 
 #: npc:1017
 msgid "Highland Scytheclaw"
-msgstr ""
+msgstr "Segador de la Tierras Altas"
 
 #: npc:2559
 msgid "Highland Strider"
-msgstr ""
+msgstr "Zancudo de las Tierras Altas"
 
 #: npc:2560
 msgid "Highland Thrasher"
-msgstr ""
+msgstr "Vándalo de las Tierras Altas"
 
 #: npc:2407
 msgid "Hulking Mountain Lion"
-msgstr ""
+msgstr "León de montaña descomunal"
 
 #: npc:5828
 msgid "Humar the Pridelord"
-msgstr ""
+msgstr "Humar el Señor Orgulloso"
 
 #: npc:1196
 msgid "Ice Claw Bear"
-msgstr ""
+msgstr "Oso zarpahelada"
 
 #: npc:17202
 msgid "Infected Nightstalker Runt"
-msgstr ""
+msgstr "Cachorro de acechador nocturno infectado"
 
 #: npc:8213
 msgid "Ironback"
-msgstr ""
+msgstr "Espaldacerada"
 
 #: npc:7099
 msgid "Ironbeak Hunter"
-msgstr ""
+msgstr "Cazador Cortezaférrea"
 
 #: npc:7097
 msgid "Ironbeak Owl"
-msgstr ""
+msgstr "Lechuza Cortezaférrea"
 
 #: npc:7098
 msgid "Ironbeak Screecher"
-msgstr ""
+msgstr "Estridador Cortezaférrea"
 
 #: npc:5268
 msgid "Ironfur Bear"
-msgstr ""
+msgstr "Oso Cueracero"
 
 #: npc:5274
 msgid "Ironfur Patriarch"
-msgstr ""
+msgstr "Patriarca Cueracero"
 
 #: npc:18670
 msgid "Ironjaw"
-msgstr ""
+msgstr "Quijahierro"
 
 #: npc:3257
 msgid "Ishamuhale"
-msgstr ""
+msgstr "Ishamuhale"
 
 #: npc:2522
 msgid "Jaguero Stalker"
-msgstr ""
+msgstr "Acechador Jaguero"
 
 #: npc:687
 msgid "Jungle Stalker"
-msgstr ""
+msgstr "Acechador de la selva"
 
 #: npc:1114
 msgid "Jungle Thunderer"
-msgstr ""
+msgstr "Tronador de la selva"
 
 #: npc:1199
 msgid "Juvenile Snow Leopard"
-msgstr ""
+msgstr "Leopardo de la nieve joven"
 
 #: npc:17035
 msgid "Kaliri Matriarch"
-msgstr ""
+msgstr "Matriarca kaliri"
 
 #: npc:17053
 msgid "Kaliri Swooper"
-msgstr ""
+msgstr "Picada kaliri"
 
 #: npc:21468
 msgid "Kaliri Totem"
-msgstr ""
+msgstr "Tótem Kaliri"
 
 #: npc:731
 msgid "King Bangalash"
-msgstr ""
+msgstr "Rey Bangalash"
 
 #: npc:4316
 msgid "Kolkar Packhound"
-msgstr ""
+msgstr "Can de manada Kolkar"
 
 #: npc:1516
 msgid "Konda"
-msgstr ""
+msgstr "Konda"
 
 #: npc:4538
 msgid "Kraul Bat"
-msgstr ""
+msgstr "Murciélago del Horado"
 
 #: npc:14476
 msgid "Krellack"
-msgstr ""
+msgstr "Krellack"
 
 #: npc:3653
 msgid "Kresh"
-msgstr ""
+msgstr "Kresh"
 
 #: npc:12433
 msgid "Krethis Shadowspinner"
-msgstr ""
+msgstr "Krethis Sombravolta"
 
 #: npc:14491
 msgid "Kurmokk"
-msgstr ""
+msgstr "Kurmokk"
 
 #: npc:977
 msgid "Kurzen War Panther"
-msgstr ""
+msgstr "Pantera de guerra Kurzen"
 
 #: npc:976
 msgid "Kurzen War Tiger"
-msgstr ""
+msgstr "Tigre de guerra Kurzen"
 
 #: npc:7319
 msgid "Lady Sathrah"
-msgstr ""
+msgstr "Lady Sathrah"
 
 #: npc:1126
 msgid "Large Crag Boar"
-msgstr ""
+msgstr "Gran jabalí del risco"
 
 #: npc:2476
 msgid "Large Loch Crocolisk"
-msgstr ""
+msgstr "Gran crocolisco del lago"
 
 #: npc:20109
 msgid "Lashh'an Kaliri"
-msgstr ""
+msgstr "Kaliri Lashh'an"
 
 #: npc:686
 msgid "Lashtail Raptor"
-msgstr ""
+msgstr "Raptor colazote"
 
 #: npc:1111
 msgid "Leech Stalker"
-msgstr ""
+msgstr "Acechador sanguijuela"
 
 #: npc:1112
 msgid "Leech Widow"
-msgstr ""
+msgstr "Viuda sanguijuela"
 
 #: npc:16355
 msgid "Lesser Scourgebat"
-msgstr ""
+msgstr "Murciélago de plaga inferior"
 
 #: npc:21952
 msgid "Lobo"
-msgstr ""
+msgstr "Lobo"
 
 #: npc:1693
 msgid "Loch Crocolisk"
-msgstr ""
+msgstr "Crocolisco del lago"
 
 #: npc:119
 msgid "Longsnout"
-msgstr ""
+msgstr "Morrolargo"
 
 #: npc:5287
 msgid "Longtooth Howler"
-msgstr ""
+msgstr "Aullador Dientelargo"
 
 #: npc:5286
 msgid "Longtooth Runner"
-msgstr ""
+msgstr "Corredor Dientelargo"
 
 #: npc:14268
 msgid "Lord Condar"
-msgstr ""
+msgstr "Lord Condar"
 
 #: npc:22807
 msgid "Lost Torranche"
-msgstr ""
+msgstr "Zancudo dodo perdido"
 
 #: npc:521
 msgid "Lupos"
-msgstr ""
+msgstr "Lupos"
 
 #: npc:4662
 msgid "Magram Bonepaw"
-msgstr ""
+msgstr "Zarpósea Magram"
 
 #: npc:17039
 msgid "Male Kaliri Hatchling"
-msgstr ""
+msgstr "Cría de kaliri macho"
 
 #: npc:1961
 msgid "Mangeclaw"
-msgstr ""
+msgstr "Sarnagarra"
 
 #: npc:1513
 msgid "Mangy Duskbat"
-msgstr ""
+msgstr "Murciumbrío sarnoso"
 
 #: npc:1191
 msgid "Mangy Mountain Boar"
-msgstr ""
+msgstr "Jabalí montés sarnoso"
 
 #: npc:2032
 msgid "Mangy Nightsaber"
-msgstr ""
+msgstr "Sable de la noche sarnoso"
 
 #: npc:2923
 msgid "Mangy Silvermane"
-msgstr ""
+msgstr "Melenargenta sarnoso"
 
 #: npc:525
 msgid "Mangy Wolf"
-msgstr ""
+msgstr "Lobo sarnoso"
 
 #: npc:4660
 msgid "Maraudine Bonepaw"
-msgstr ""
+msgstr "Zarpósea Maraudine"
 
 #: npc:18130
 msgid "Marshfang Ripper"
-msgstr ""
+msgstr "Destripador Colmillo de la marisma"
 
 #: npc:18131
 msgid "Marshfang Slicer"
-msgstr ""
+msgstr "Cercenador Colmillo de la marisma"
 
 #: npc:22132
 msgid "Mature Cavern Crawler"
-msgstr ""
+msgstr "Reptador de cavernas adulto"
 
 #: npc:3068
 msgid "Mazzranache"
-msgstr ""
+msgstr "Mazzranache"
 
 #: npc:2579
 msgid "Mesa Buzzard"
-msgstr ""
+msgstr "Águila ratonera Mesa"
 
 #: npc:43
 msgid "Mine Spider"
-msgstr ""
+msgstr "Araña de mina"
 
 #: npc:1781
 msgid "Mist Creeper"
-msgstr ""
+msgstr "Trepanieblas"
 
 #: npc:10644
 msgid "Mist Howler"
-msgstr ""
+msgstr "Aullanieblas"
 
 #: npc:16353
 msgid "Mistbat"
-msgstr ""
+msgstr "Murciélago brumoso"
 
 #: npc:1108
 msgid "Mistvale Gorilla"
-msgstr ""
+msgstr "Gorila Velo de Bruma"
 
 #: npc:14344
 msgid "Mongress"
-msgstr ""
+msgstr "Mongress"
 
 #: npc:1088
 msgid "Monstrous Crawler"
-msgstr ""
+msgstr "Reptador monstruoso"
 
 #: npc:8602
 msgid "Monstrous Plaguebat"
-msgstr ""
+msgstr "Murcipeste monstruoso"
 
 #: npc:2069
 msgid "Moonstalker"
-msgstr ""
+msgstr "Acechalunas"
 
 #: npc:2071
 msgid "Moonstalker Matriarch"
-msgstr ""
+msgstr "Matriarca Acechalunas"
 
 #: npc:2070
 msgid "Moonstalker Runt"
-msgstr ""
+msgstr "Cachorro Acechalunas"
 
 #: npc:2237
 msgid "Moonstalker Sire"
-msgstr ""
+msgstr "Patriarca Acechalunas"
 
 #: npc:1780
 msgid "Moss Stalker"
-msgstr ""
+msgstr "Acechamusgo"
 
 #: npc:471
 msgid "Mother Fang"
-msgstr ""
+msgstr "Madre Colmillo"
 
 #: npc:3098
 msgid "Mottled Boar"
-msgstr ""
+msgstr "Jabalí jaspeado"
 
 #: npc:4344
 msgid "Mottled Drywallow Crocolisk"
-msgstr ""
+msgstr "Crocolisco secorrón jaspeado"
 
 #: npc:1020
 msgid "Mottled Raptor"
-msgstr ""
+msgstr "Raptor jaspeado"
 
 #: npc:1023
 msgid "Mottled Razormaw"
-msgstr ""
+msgstr "Tajobuche jaspeado"
 
 #: npc:1021
 msgid "Mottled Screecher"
-msgstr ""
+msgstr "Estridador jaspeado"
 
 #: npc:1022
 msgid "Mottled Scytheclaw"
-msgstr ""
+msgstr "Segador jaspeado"
 
 #: npc:1766
 msgid "Mottled Worg"
-msgstr ""
+msgstr "Huargo jaspeado"
 
 #: npc:1190
 msgid "Mountain Boar"
-msgstr ""
+msgstr "Jabalí montés"
 
 #: npc:1194
 msgid "Mountain Buzzard"
-msgstr ""
+msgstr "Águila ratonera montesa"
 
 #: npc:2961
 msgid "Mountain Cougar"
-msgstr ""
+msgstr "Puma montés"
 
 #: npc:2406
 msgid "Mountain Lion"
-msgstr ""
+msgstr "León de montaña"
 
 #: npc:3460
 msgid "Mud Crawler"
-msgstr ""
+msgstr "Reptador del fango"
 
 #: npc:4399
 msgid "Mudrock Borer"
-msgstr ""
+msgstr "Cavapozos Fangorroca"
 
 #: npc:4398
 msgid "Mudrock Burrower"
-msgstr ""
+msgstr "Perforador Fangorroca"
 
 #: npc:4400
 msgid "Mudrock Snapjaw"
-msgstr ""
+msgstr "Quijaforte Fangorroca"
 
 #: npc:4397
 msgid "Mudrock Spikeshell"
-msgstr ""
+msgstr "Caparapico Fangorroca"
 
 #: npc:4396
 msgid "Mudrock Tortoise"
-msgstr ""
+msgstr "Tortuga Fangorroca"
 
 #: npc:8208
 msgid "Murderous Blisterpaw"
-msgstr ""
+msgstr "Llagapata mortífera"
 
 #: npc:4691
 msgid "Murderous Bonepaw"
-msgstr ""
+msgstr "Zarpósea mortífera"
 
 #: npc:5224
 msgid "Murk Slitherer"
-msgstr ""
+msgstr "Deslizador de la oscuridad"
 
 #: npc:5225
 msgid "Murk Spitter"
-msgstr ""
+msgstr "Escupidor de la oscuridad"
 
 #: npc:17523
 msgid "Myst Leecher"
-msgstr ""
+msgstr "Brumasanguijuela"
 
 #: npc:17522
 msgid "Myst Spinner"
-msgstr ""
+msgstr "Brumahiladora"
 
 #: npc:995
 msgid "Nahr'ek's Pack"
-msgstr ""
+msgstr "Manada de Nahr'ek"
 
 #: npc:574
 msgid "Naraxis"
-msgstr ""
+msgstr "Naraxis"
 
 #: npc:4124
 msgid "Needles Cougar"
-msgstr ""
+msgstr "Puma de las Agujas"
 
 #: npc:18880
 msgid "Nether Ray"
-msgstr ""
+msgstr "Raya abisal"
 
 #: npc:20681
 msgid "Nether Skimmer"
-msgstr ""
+msgstr "Rayador abisal"
 
 #: npc:23326
 msgid "Nethermine Ravager"
-msgstr ""
+msgstr "Devastador mina abisal"
 
 #: npc:21901
 msgid "Netherskate"
-msgstr ""
+msgstr "Raya abisal"
 
 #: npc:23501
 msgid "Netherwing Ray"
-msgstr ""
+msgstr "Raya Ala Abisal"
 
 #: npc:1688
 msgid "Night Web Matriarch"
-msgstr ""
+msgstr "Matriarca nocturácnida"
 
 #: npc:1505
 msgid "Night Web Spider"
-msgstr ""
+msgstr "Araña nocturácnida"
 
 #: npc:2042
 msgid "Nightsaber"
-msgstr ""
+msgstr "Sable de la noche"
 
 #: npc:2043
 msgid "Nightsaber Stalker"
-msgstr ""
+msgstr "Acechador sable de la noche"
 
 #: npc:17203
 msgid "Nightstalker"
-msgstr ""
+msgstr "Acechador nocturno"
 
 #: npc:4346
 msgid "Noxious Flayer"
-msgstr ""
+msgstr "Despellejador tóxico"
 
 #: npc:8601
 msgid "Noxious Plaguebat"
-msgstr ""
+msgstr "Murcipeste tóxico"
 
 #: npc:4347
 msgid "Noxious Reaver"
-msgstr ""
+msgstr "Atracador tóxico"
 
 #: npc:4348
 msgid "Noxious Shredder"
-msgstr ""
+msgstr "Machacador tóxico"
 
 #: npc:3461
 msgid "Oasis Snapjaw"
-msgstr ""
+msgstr "Quijaforte oasis"
 
 #: npc:1225
 msgid "Ol' Sooty"
-msgstr ""
+msgstr "Viejo Sooty"
 
 #: npc:8211
 msgid "Old Cliff Jumper"
-msgstr ""
+msgstr "Viejo Saltariscos"
 
 #: npc:5352
 msgid "Old Grizzlegut"
-msgstr ""
+msgstr "Viejo Tripasgrises"
 
 #: npc:12432
 msgid "Old Vicejaw"
-msgstr ""
+msgstr "Viejo mentovilo"
 
 #: npc:14343
 msgid "Olm the Wise"
-msgstr ""
+msgstr "Olm el Sabio"
 
 #: npc:3245
 msgid "Ornery Plainstrider"
-msgstr ""
+msgstr "Zancudo ornario de llanura"
 
 #: npc:21015
 msgid "Outland Warp Stalker Black"
-msgstr ""
+msgstr "Outland Warp Stalker Black"
 
 #: npc:21014
 msgid "Outland Warp Stalker Blue"
-msgstr ""
+msgstr "Outland Warp Stalker Blue"
 
 #: npc:21012
 msgid "Outland Warp Stalker Green"
-msgstr ""
+msgstr "Outland Warp Stalker Green"
 
 #: npc:21016
 msgid "Outland Warp Stalker Red"
-msgstr ""
+msgstr "Outland Warp Stalker Red"
 
 #: npc:21013
 msgid "Outland Warp Stalker Turquoise"
-msgstr ""
+msgstr "Outland Warp Stalker Turquoise"
 
 #: npc:21017
 msgid "Outland Warp Stalker White"
-msgstr ""
+msgstr "Outland Warp Stalker White"
 
 #: npc:736
 msgid "Panther"
-msgstr ""
+msgstr "Pantera"
 
 #: npc:4248
 msgid "Pesterhide Hyena"
-msgstr ""
+msgstr "Hiena Molestapiel"
 
 #: npc:4249
 msgid "Pesterhide Snarler"
-msgstr ""
+msgstr "Gruñidor Irriculto"
 
 #: npc:20039
 msgid "Phoenix-Hawk"
-msgstr ""
+msgstr "Fénix-halcón"
 
 #: npc:20038
 msgid "Phoenix-Hawk Hatchling"
-msgstr ""
+msgstr "Prole de fénix-halcón"
 
 #: npc:1824
 msgid "Plague Lurker"
-msgstr ""
+msgstr "Rondador de la Peste"
 
 #: npc:8600
 msgid "Plaguebat"
-msgstr ""
+msgstr "Murcipeste"
 
 #: npc:16117
 msgid "Plagued Swine"
-msgstr ""
+msgstr "Puerco apestado"
 
 #: npc:1811
 msgid "Plaguewing Vulture"
-msgstr ""
+msgstr "Buitre Alapeste"
 
 #: npc:2563
 msgid "Plains Creeper"
-msgstr ""
+msgstr "Trepador de las llanuras"
 
 #: npc:2955
 msgid "Plainstrider"
-msgstr ""
+msgstr "Zancudo de llanura"
 
 #: npc:390
 msgid "Porcine Entourage"
-msgstr ""
+msgstr "Séquito porcino"
 
 #: npc:2959
 msgid "Prairie Stalker"
-msgstr ""
+msgstr "Acechador de pradera"
 
 #: npc:2958
 msgid "Prairie Wolf"
-msgstr ""
+msgstr "Lobo de pradera"
 
 #: npc:2960
 msgid "Prairie Wolf Alpha"
-msgstr ""
+msgstr "Lobo alfa de pradera"
 
 #: npc:330
 msgid "Princess"
-msgstr ""
+msgstr "Princesa"
 
 #: npc:118
 msgid "Prowler"
-msgstr ""
+msgstr "Merodeador"
 
 #: npc:3106
 msgid "Pygmy Surf Crawler"
-msgstr ""
+msgstr "Reptador de espuma pigmeo"
 
 #: npc:2231
 msgid "Pygmy Tide Crawler"
-msgstr ""
+msgstr "Reptador de marea Marepígmeo"
 
 #: npc:539
 msgid "Pygmy Venom Web Spider"
-msgstr ""
+msgstr "Telarácnida pigmeovenenosa"
 
 #: npc:16934
 msgid "Quillfang Ravager"
-msgstr ""
+msgstr "Devastador jabacolmillo"
 
 #: npc:19189
 msgid "Quillfang Skitterer"
-msgstr ""
+msgstr "Arácnida jabacolmillo"
 
 #: npc:5427
 msgid "Rabid Blisterpaw"
-msgstr ""
+msgstr "Llagapata rabiosa"
 
 #: npc:4690
 msgid "Rabid Bonepaw"
-msgstr ""
+msgstr "Zarpósea rabiosa"
 
 #: npc:2730
 msgid "Rabid Crag Coyote"
-msgstr ""
+msgstr "Coyote del risco rabioso"
 
 #: npc:565
 msgid "Rabid Dire Wolf"
-msgstr ""
+msgstr "Lobo temible rabioso"
 
 #: npc:3826
 msgid "Rabid Ghostpaw"
-msgstr ""
+msgstr "Patafantasma rabioso"
 
 #: npc:5288
 msgid "Rabid Longtooth"
-msgstr ""
+msgstr "Dientelargo rabioso"
 
 #: npc:7446
 msgid "Rabid Shardtooth"
-msgstr ""
+msgstr "Dentoesquirla rabioso"
 
 #: npc:4862
 msgid "Rabid Shrike Bat"
-msgstr ""
+msgstr "Alcaudociélago rabioso"
 
 #: npc:5986
 msgid "Rabid Snickerfang"
-msgstr ""
+msgstr "Hiena risitas rabiosa"
 
 #: npc:1509
 msgid "Ragged Scavenger"
-msgstr ""
+msgstr "Carroñero andrajoso"
 
 #: npc:704
 msgid "Ragged Timber Wolf"
-msgstr ""
+msgstr "Lobo gris andrajoso"
 
 #: npc:705
 msgid "Ragged Young Wolf"
-msgstr ""
+msgstr "Lobo joven andrajoso"
 
 #: npc:4514
 msgid "Raging Agam'ar"
-msgstr ""
+msgstr "Agam'ar enfurecido"
 
 #: npc:2236
 msgid "Raging Reef Crawler"
-msgstr ""
+msgstr "Reptador de arrecife enfurecido"
 
 #: npc:10200
 msgid "Rak'shiri"
-msgstr ""
+msgstr "Rak'shiri"
 
 #: npc:107
 msgid "Raptor"
-msgstr ""
+msgstr "Raptor"
 
 #: npc:8300
 msgid "Ravage"
-msgstr ""
+msgstr "Devastatia"
 
 #: npc:17620
 msgid "Ravager Ambusher"
-msgstr ""
+msgstr "Emboscador devastador"
 
 #: npc:17198
 msgid "Ravager Hatchling"
-msgstr ""
+msgstr "Prole de devastador"
 
 #: npc:17199
 msgid "Ravager Specimen"
-msgstr ""
+msgstr "Espécimen de devastador"
 
 #: npc:21495
 msgid "Raven Vision"
-msgstr ""
+msgstr "Visión de Cuervo"
 
 #: npc:19770
 msgid "Ravening Snap Dragon"
-msgstr ""
+msgstr "Tarasca voraz"
 
 #: npc:18220
 msgid "Ravenous Windroc"
-msgstr ""
+msgstr "Vientorroc voraz"
 
 #: npc:16932
 msgid "Razorfang Hatchling"
-msgstr ""
+msgstr "Prole de colmillo tajante"
 
 #: npc:16933
 msgid "Razorfang Ravager"
-msgstr ""
+msgstr "Devastador colmillo tajante"
 
 #: npc:3939
 msgid "Razormane Wolf"
-msgstr ""
+msgstr "Lobo Crines de Acero"
 
 #: npc:1140
 msgid "Razormaw Matriarch"
-msgstr ""
+msgstr "Matriarca Tajobuche"
 
 #: npc:11372
 msgid "Razzashi Adder"
-msgstr ""
+msgstr "Víboris Razzashi"
 
 #: npc:11370
 msgid "Razzashi Broodwidow"
-msgstr ""
+msgstr "Proleviuda Razzashi"
 
 #: npc:11373
 msgid "Razzashi Cobra"
-msgstr ""
+msgstr "Cobra Razzashi"
 
 #: npc:14821
 msgid "Razzashi Raptor"
-msgstr ""
+msgstr "Raptor Razzashi"
 
 #: npc:11371
 msgid "Razzashi Serpent"
-msgstr ""
+msgstr "Serpiente Razzashi"
 
 #: npc:14532
 msgid "Razzashi Venombrood"
-msgstr ""
+msgstr "Venenoso Razzashi"
 
 #: npc:2235
 msgid "Reef Crawler"
-msgstr ""
+msgstr "Reptador de arrecife"
 
 #: npc:8277
 msgid "Rekk'tilac"
-msgstr ""
+msgstr "Rekk'tilac"
 
 #: npc:21956
 msgid "Rema"
-msgstr ""
+msgstr "Rema"
 
 #: npc:10357
 msgid "Ressan the Needler"
-msgstr ""
+msgstr "Ressan el Agujas"
 
 #: npc:2732
 msgid "Ridge Huntress"
-msgstr ""
+msgstr "Cazadora de la cresta"
 
 #: npc:2731
 msgid "Ridge Stalker"
-msgstr ""
+msgstr "Acechador de la cresta"
 
 #: npc:2734
 msgid "Ridge Stalker Patriarch"
-msgstr ""
+msgstr "Patriarca acechador de la cresta"
 
 #: npc:20998
 msgid "Ridgespine Horror"
-msgstr ""
+msgstr "Horror Crestaespina"
 
 #: npc:20714
 msgid "Ridgespine Stalker"
-msgstr ""
+msgstr "Acechadora Crestaespina"
 
 #: npc:22123
 msgid "Rip-Blade Ravager"
-msgstr ""
+msgstr "Devastador filoagudo"
 
 #: npc:20671
 msgid "Ripfang Lynx"
-msgstr ""
+msgstr "Lince Rasgacolmillo"
 
 #: npc:19458
 msgid "Ripp"
-msgstr ""
+msgstr "Ripp"
 
 #: npc:14233
 msgid "Ripscale"
-msgstr ""
+msgstr "Rasgascama"
 
 #: npc:1150
 msgid "River Crocolisk"
-msgstr ""
+msgstr "Crocolisco fluvial"
 
 #: npc:5428
 msgid "Roc"
-msgstr ""
+msgstr "Roc"
 
 #: npc:11739
 msgid "Rock Stalker"
-msgstr ""
+msgstr "Acechador de piedra"
 
 #: npc:524
 msgid "Rockhide Boar"
-msgstr ""
+msgstr "Jabalí Pielroca"
 
 #: npc:5308
 msgid "Rogue Vale Screecher"
-msgstr ""
+msgstr "Pícaro estridador del valle"
 
 #: npc:4512
 msgid "Rotting Agam'ar"
-msgstr ""
+msgstr "Agam'ar putrefacto"
 
 #: npc:1810
 msgid "Rotting Condor"
-msgstr ""
+msgstr "Cóndor putrefacto"
 
 #: npc:18982
 msgid "Sable Jaguar"
-msgstr ""
+msgstr "Jaguar sable"
 
 #: npc:4154
 msgid "Salt Flats Scavenger"
-msgstr ""
+msgstr "Carroñero de los Llanos de Sal"
 
 #: npc:4158
 msgid "Salt Flats Vulture"
-msgstr ""
+msgstr "Buitre de los Llanos de Sal"
 
 #: npc:1151
 msgid "Saltwater Crocolisk"
-msgstr ""
+msgstr "Crocolisco marino"
 
 #: npc:2505
 msgid "Saltwater Snapjaw"
-msgstr ""
+msgstr "Quijaforte marino"
 
 #: npc:830
 msgid "Sand Crawler"
-msgstr ""
+msgstr "Reptador de arena"
 
 #: npc:11738
 msgid "Sand Skitterer"
-msgstr ""
+msgstr "Arácnido de arena"
 
 #: npc:7268
 msgid "Sandfury Guardian"
-msgstr ""
+msgstr "Guardián Furiarena"
 
 #: npc:4724
 msgid "Sandstrider"
-msgstr ""
+msgstr "Zancarena"
 
 #: npc:3281
 msgid "Sarkoth"
-msgstr ""
+msgstr "Sarkoth"
 
 #: npc:1353
 msgid "Sarltooth"
-msgstr ""
+msgstr "Sarldente"
 
 #: npc:5766
 msgid "Savannah Cub"
-msgstr ""
+msgstr "Cachorro de la sabana"
 
 #: npc:3243
 msgid "Savannah Highmane"
-msgstr ""
+msgstr "Crinalta de la sabana"
 
 #: npc:3415
 msgid "Savannah Huntress"
-msgstr ""
+msgstr "Cazadora de la sabana"
 
 #: npc:3416
 msgid "Savannah Matriarch"
-msgstr ""
+msgstr "Matriarca de la sabana"
 
 #: npc:3241
 msgid "Savannah Patriarch"
-msgstr ""
+msgstr "Patriarca de la sabana"
 
 #: npc:3425
 msgid "Savannah Prowler"
-msgstr ""
+msgstr "Merodeador de la sabana"
 
 #: npc:1082
 msgid "Sawtooth Crocolisk"
-msgstr ""
+msgstr "Crocolisco Denteserra"
 
 #: npc:1087
 msgid "Sawtooth Snapper"
-msgstr ""
+msgstr "Sacudidor Denteserra"
 
 #: npc:20749
 msgid "Scalewing Serpent"
-msgstr ""
+msgstr "Serpiente Alaescama"
 
 #: npc:20999
 msgid "Scalewing Soarer"
-msgstr ""
+msgstr "Alaescama"
 
 #: npc:10979
 msgid "Scarlet Hound"
-msgstr ""
+msgstr "Can Escarlata"
 
 #: npc:4304
 msgid "Scarlet Tracking Hound"
-msgstr ""
+msgstr "Sabueso Escarlata"
 
 #: npc:1689
 msgid "Scarred Crag Boar"
-msgstr ""
+msgstr "Jabalí del risco cicatríceo"
 
 #: npc:9416
 msgid "Scarshield Worg"
-msgstr ""
+msgstr "Huargo del Escudo del Estigma"
 
 #: npc:21864
 msgid "Scorchshell Pincer"
-msgstr ""
+msgstr "Tenazario caparazón quemado"
 
 #: npc:4697
 msgid "Scorpashi Lasher"
-msgstr ""
+msgstr "Azotador Scorpashi"
 
 #: npc:4696
 msgid "Scorpashi Snapper"
-msgstr ""
+msgstr "Sacudidor Scorpashi"
 
 #: npc:4699
 msgid "Scorpashi Venomlash"
-msgstr ""
+msgstr "Lativenenoso Scorpashi"
 
 #: npc:22100
 msgid "Scorpid Bonecrawler"
-msgstr ""
+msgstr "Reptahuesos escórpido"
 
 #: npc:7803
 msgid "Scorpid Duneburrower"
-msgstr ""
+msgstr "Perforadunas escórpido"
 
 #: npc:5424
 msgid "Scorpid Dunestalker"
-msgstr ""
+msgstr "Acechadunas escórpido"
 
 #: npc:5422
 msgid "Scorpid Hunter"
-msgstr ""
+msgstr "Cazador escórpido"
 
 #: npc:4140
 msgid "Scorpid Reaver"
-msgstr ""
+msgstr "Atracador escórpido"
 
 #: npc:5423
 msgid "Scorpid Tail Lasher"
-msgstr ""
+msgstr "Colazote escórpido"
 
 #: npc:4139
 msgid "Scorpid Terror"
-msgstr ""
+msgstr "Terror escórpido"
 
 #: npc:3124
 msgid "Scorpid Worker"
-msgstr ""
+msgstr "Escórpido obrero"
 
 #: npc:5989
 msgid "Scorpok Lasher"
-msgstr ""
+msgstr "Azotador Scorpok"
 
 #: npc:5987
 msgid "Scorpok Snapper"
-msgstr ""
+msgstr "Sacudidor Scorpok"
 
 #: npc:5988
 msgid "Scorpok Stinger"
-msgstr ""
+msgstr "Aguijonero Scorpok"
 
 #: npc:20634
 msgid "Scythetooth Raptor"
-msgstr ""
+msgstr "Raptor dienteguadaña"
 
 #: npc:831
 msgid "Sea Crawler"
-msgstr ""
+msgstr "Reptador de mar"
 
 #: npc:5857
 msgid "Searing Lava Spider"
-msgstr ""
+msgstr "Araña de lava abrasadora"
 
 #: npc:5430
 msgid "Searing Roc"
-msgstr ""
+msgstr "Roc abrasador"
 
 #: npc:21246
 msgid "Serpentshrine Sporebat"
-msgstr ""
+msgstr "Esporiélago del Santuario Serpiente"
 
 #: npc:3581
 msgid "Sewer Beast"
-msgstr ""
+msgstr "Bestia de alcantarilla"
 
 #: npc:768
 msgid "Shadow Panther"
-msgstr ""
+msgstr "Pantera sombría"
 
 #: npc:16173
 msgid "Shadowbat"
-msgstr ""
+msgstr "Murciélago de las sombras"
 
 #: npc:2175
 msgid "Shadowclaw"
-msgstr ""
+msgstr "Garrasombría"
 
 #: npc:17411
 msgid "Shadowmaw Alpha Transform"
-msgstr ""
+msgstr "Transformación de alfa Faucesombría"
 
 #: npc:684
 msgid "Shadowmaw Panther"
-msgstr ""
+msgstr "Pantera Faucesombría"
 
 #: npc:22265
 msgid "Shadowwing Owl"
-msgstr ""
+msgstr "Búho Alaoscura"
 
 #: npc:14266
 msgid "Shanda the Spinner"
-msgstr ""
+msgstr "Shanda la Giratoria"
 
 #: npc:7444
 msgid "Shardtooth Bear"
-msgstr ""
+msgstr "Oso Dentoesquirla"
 
 #: npc:7443
 msgid "Shardtooth Mauler"
-msgstr ""
+msgstr "Aplastador Dentoesquirla"
 
 #: npc:1216
 msgid "Shore Crawler"
-msgstr ""
+msgstr "Reptador de costas"
 
 #: npc:4861
 msgid "Shrike Bat"
-msgstr ""
+msgstr "Alcaudociélago"
 
 #: npc:10737
 msgid "Shy-Rotam"
-msgstr ""
+msgstr "Shi-Rotam"
 
 #: npc:10741
 msgid "Sian-Rotam"
-msgstr ""
+msgstr "Sian-Rotam"
 
 #: npc:3250
 msgid "Silithid Creeper"
-msgstr ""
+msgstr "Trepador silítido"
 
 #: npc:3503
 msgid "Silithid Protector"
-msgstr ""
+msgstr "Protector silítido"
 
 #: npc:3252
 msgid "Silithid Swarmer"
-msgstr ""
+msgstr "Enjambrista silítido"
 
 #: npc:922
 msgid "Silt Crawler"
-msgstr ""
+msgstr "Reptador de cieno"
 
 #: npc:1558
 msgid "Silverback Patriarch"
-msgstr ""
+msgstr "Patriarca Lomoplata"
 
 #: npc:2925
 msgid "Silvermane Howler"
-msgstr ""
+msgstr "Aullador melenargenta"
 
 #: npc:2926
 msgid "Silvermane Stalker"
-msgstr ""
+msgstr "Acechador melenargenta"
 
 #: npc:2924
 msgid "Silvermane Wolf"
-msgstr ""
+msgstr "Lobo melenargenta"
 
 #: npc:27946
 msgid "Silvermoon Dragonhawk"
-msgstr ""
+msgstr "Dracohalcón de Lunargenta"
 
 #: npc:729
 msgid "Sin'Dall"
-msgstr ""
+msgstr "Sin'Dall"
 
 #: npc:21804
 msgid "Skettis Kaliri"
-msgstr ""
+msgstr "Kaliri Skettis"
 
 #: npc:4821
 msgid "Skittering Crustacean"
-msgstr ""
+msgstr "Crustarácnido"
 
 #: npc:756
 msgid "Skullsplitter Panther"
-msgstr ""
+msgstr "Pantera Machacacráneos"
 
 #: npc:758
 msgid "Skullsplitter Tiger"
-msgstr ""
+msgstr "Tigre Machacacráneos"
 
 #: npc:7376
 msgid "Sky Shadow"
-msgstr ""
+msgstr "Sombra de los cielos"
 
 #: npc:2521
 msgid "Skymane Gorilla"
-msgstr ""
+msgstr "Gorila Cieloleno"
 
 #: npc:9694
 msgid "Slavering Ember Worg"
-msgstr ""
+msgstr "Huargo brasal esclavizante"
 
 #: npc:3862
 msgid "Slavering Worg"
-msgstr ""
+msgstr "Huargo esclavizante"
 
 #: npc:708
 msgid "Small Crag Boar"
-msgstr ""
+msgstr "Jabalí del risco pequeño"
 
 #: npc:2408
 msgid "Snapjaw"
-msgstr ""
+msgstr "Quijaforte"
 
 #: npc:1152
 msgid "Snapjaw Crocolisk"
-msgstr ""
+msgstr "Crocolisco Quijaforte"
 
 #: npc:4822
 msgid "Snapping Crustacean"
-msgstr ""
+msgstr "Crustáceo mordedor"
 
 #: npc:5356
 msgid "Snarler"
-msgstr ""
+msgstr "Gruñidor"
 
 #: npc:5985
 msgid "Snickerfang Hyena"
-msgstr ""
+msgstr "Hiena risitas"
 
 #: npc:5829
 msgid "Snort the Heckler"
-msgstr ""
+msgstr "Bufo el Molesto"
 
 #: npc:1201
 msgid "Snow Leopard"
-msgstr ""
+msgstr "Leopardo de la nieve"
 
 #: npc:1138
 msgid "Snow Tracker Wolf"
-msgstr ""
+msgstr "Lobo rastreador de nieve"
 
 #: npc:11357
 msgid "Son of Hakkar"
-msgstr ""
+msgstr "Hijo de Hakkar"
 
 #: npc:858
 msgid "Sorrow Spinner"
-msgstr ""
+msgstr "Girapenas"
 
 #: npc:11359
 msgid "Soulflayer"
-msgstr ""
+msgstr "Cazador de Almas"
 
 #: npc:2544
 msgid "Southern Sand Crawler"
-msgstr ""
+msgstr "Reptador de las arenas del sur"
 
 #: npc:4144
 msgid "Sparkleshell Borer"
-msgstr ""
+msgstr "Cavapozos caparallante"
 
 #: npc:4143
 msgid "Sparkleshell Snapper"
-msgstr ""
+msgstr "Sacudidor caparallante"
 
 #: npc:4142
 msgid "Sparkleshell Tortoise"
-msgstr ""
+msgstr "Tortuga caparallante"
 
 #: npc:5708
 msgid "Spawn of Hakkar"
-msgstr ""
+msgstr "Engendro de Hakkar"
 
 #: npc:15041
 msgid "Spawn of Mar'li"
-msgstr ""
+msgstr "Engendro de Mar'li"
 
 #: npc:16351
 msgid "Spindleweb Lurker"
-msgstr ""
+msgstr "Rondador husaraña"
 
 #: npc:16350
 msgid "Spindleweb Spider"
-msgstr ""
+msgstr "Araña husaraña"
 
 #: npc:3814
 msgid "Spined Crawler"
-msgstr ""
+msgstr "Reptador espinado"
 
 #: npc:10375
 msgid "Spire Spiderling"
-msgstr ""
+msgstr "Arañita de la cumbre"
 
 #: npc:8299
 msgid "Spiteflayer"
-msgstr ""
+msgstr "Escupetripas"
 
 #: npc:18128
 msgid "Sporebat"
-msgstr ""
+msgstr "Esporiélago"
 
 #: npc:18280
 msgid "Sporewing"
-msgstr ""
+msgstr "Esporala"
 
 #: npc:4950
 msgid "Spot"
-msgstr ""
+msgstr "Toby"
 
 #: npc:15366
 msgid "Springpaw Cub"
-msgstr ""
+msgstr "Cachorro Garragil"
 
 #: npc:15372
 msgid "Springpaw Lynx"
-msgstr ""
+msgstr "Lince Garragil"
 
 #: npc:15653
 msgid "Springpaw Matriarch"
-msgstr ""
+msgstr "Matriarca garragil"
 
 #: npc:15651
 msgid "Springpaw Stalker"
-msgstr ""
+msgstr "Acechador garragil"
 
 #: npc:10359
 msgid "Sri'skulk"
-msgstr ""
+msgstr "Sri'skulk"
 
 #: npc:5425
 msgid "Starving Blisterpaw"
-msgstr ""
+msgstr "Llagapata famélico"
 
 #: npc:4689
 msgid "Starving Bonepaw"
-msgstr ""
+msgstr "Zarpósea famélico"
 
 #: npc:2829
 msgid "Starving Buzzard"
-msgstr ""
+msgstr "Águila ratonera famélica"
 
 #: npc:213
 msgid "Starving Dire Wolf"
-msgstr ""
+msgstr "Lobo temible famélico"
 
 #: npc:16347
 msgid "Starving Ghostclaw"
-msgstr ""
+msgstr "Garrafantasma famélico"
 
 #: npc:2384
 msgid "Starving Mountain Lion"
-msgstr ""
+msgstr "León de montaña famélico"
 
 #: npc:5984
 msgid "Starving Snickerfang"
-msgstr ""
+msgstr "Hiena risitas famélica"
 
 #: npc:1133
 msgid "Starving Winter Wolf"
-msgstr ""
+msgstr "Lobo invernal famélico"
 
 #: npc:14123
 msgid "Steeljaw Snapper"
-msgstr ""
+msgstr "Sacudidor Mandiacero"
 
 #: npc:4548
 msgid "Steelsnap"
-msgstr ""
+msgstr "Metaleador"
 
 #: npc:13599
 msgid "Stolid Snapjaw"
-msgstr ""
+msgstr "Quijaforte imperturbable"
 
 #: npc:11737
 msgid "Stonelash Flayer"
-msgstr ""
+msgstr "Despellejador Latigosólido"
 
 #: npc:11736
 msgid "Stonelash Pincer"
-msgstr ""
+msgstr "Tenazario Latigosólido"
 
 #: npc:11735
 msgid "Stonelash Scorpid"
-msgstr ""
+msgstr "Escórpido Latigosólido"
 
 #: npc:113
 msgid "Stonetusk Boar"
-msgstr ""
+msgstr "Jabalí colmillopétreo"
 
 #: npc:14283
 msgid "Stormpike Owl"
-msgstr ""
+msgstr "Lechuza de Pico Tormenta"
 
 #: npc:685
 msgid "Stranglethorn Raptor"
-msgstr ""
+msgstr "Raptor de Tuercespina"
 
 #: npc:682
 msgid "Stranglethorn Tiger"
-msgstr ""
+msgstr "Tigre de Tuercespina"
 
 #: npc:772
 msgid "Stranglethorn Tigress"
-msgstr ""
+msgstr "Tigresa de Tuercespina"
 
 #: npc:2172
 msgid "Strider Clutchmother"
-msgstr ""
+msgstr "Zancador Pedalar"
 
 #: npc:1997
 msgid "Strigid Hunter"
-msgstr ""
+msgstr "Cazador estrígido"
 
 #: npc:1995
 msgid "Strigid Owl"
-msgstr ""
+msgstr "Lechuza estrígida"
 
 #: npc:1996
 msgid "Strigid Screecher"
-msgstr ""
+msgstr "Estridador estrígido"
 
 #: npc:3254
 msgid "Sunscale Lashtail"
-msgstr ""
+msgstr "Colazote solescama"
 
 #: npc:3255
 msgid "Sunscale Screecher"
-msgstr ""
+msgstr "Estridador solescama"
 
 #: npc:3256
 msgid "Sunscale Scytheclaw"
-msgstr ""
+msgstr "Segador solescama"
 
 #: npc:3107
 msgid "Surf Crawler"
-msgstr ""
+msgstr "Reptador de espuma"
 
 #: npc:5431
 msgid "Surf Glider"
-msgstr ""
+msgstr "Planoleador"
 
 #: npc:767
 msgid "Swamp Jaguar"
-msgstr ""
+msgstr "Jaguar del pantano"
 
 #: npc:20673
 msgid "Swiftwing Shredder"
-msgstr ""
+msgstr "Machacador Alapresta"
 
 #: npc:2970
 msgid "Swoop"
-msgstr ""
+msgstr "Aguilón"
 
 #: npc:1979
 msgid "TEST WOLF (ALPHA FIRST)"
-msgstr ""
+msgstr "TEST WOLF (ALPHA FIRST)"
 
 #: npc:1980
 msgid "TEST WOLF (ALPHA SECOND)"
-msgstr ""
+msgstr "TEST WOLF (ALPHA SECOND)"
 
 #: npc:5842
 msgid "Takk the Leaper"
-msgstr ""
+msgstr "Takk el Saltarín"
 
 #: npc:2971
 msgid "Taloned Swoop"
-msgstr ""
+msgstr "Aguilón garrudo"
 
 #: npc:26017
 msgid "Tamable Bat"
-msgstr ""
+msgstr "Murciélago domesticable"
 
 #: npc:26020
 msgid "Tamable Boar"
-msgstr ""
+msgstr "Jabalí domesticable"
 
 #: npc:26019
 msgid "Tamable Carrion Bird"
-msgstr ""
+msgstr "Ave carroñera domesticable"
 
 #: npc:26021
 msgid "Tamable Cat"
-msgstr ""
+msgstr "Felino domesticable"
 
 #: npc:26024
 msgid "Tamable Dragonhawk"
-msgstr ""
+msgstr "Dracohalcón domesticable"
 
 #: npc:26027
 msgid "Tamable Nether Ray"
-msgstr ""
+msgstr "Raya abisal domesticable"
 
 #: npc:26028
 msgid "Tamable Owl"
-msgstr ""
+msgstr "Búho domesticable"
 
 #: npc:26029
 msgid "Tamable Raptor"
-msgstr ""
+msgstr "Raptor domesticable"
 
 #: npc:26030
 msgid "Tamable Ravager"
-msgstr ""
+msgstr "Devastador domesticable"
 
 #: npc:26031
 msgid "Tamable Scorpid"
-msgstr ""
+msgstr "Escórpido domesticable"
 
 #: npc:26032
 msgid "Tamable Serpent"
-msgstr ""
+msgstr "Serpiente domesticable"
 
 #: npc:26033
 msgid "Tamable Spider"
-msgstr ""
+msgstr "Araña domesticable"
 
 #: npc:26037
 msgid "Tamable Warp Stalker"
-msgstr ""
+msgstr "Acechador de distorsión"
 
 #: npc:26038
 msgid "Tamable Wind Serpent"
-msgstr ""
+msgstr "Serpiente alada domesticable"
 
 #: npc:26016
 msgid "Tamable Wolf"
-msgstr ""
+msgstr "Lobo domesticable"
 
 #: npc:24138
 msgid "Tamed Amani Crocolisk"
-msgstr ""
+msgstr "Crocolisco Amani domesticado"
 
 #: npc:4535
 msgid "Tamed Battleboar"
-msgstr ""
+msgstr "Jabaguerrero domesticado"
 
 #: npc:4534
 msgid "Tamed Hyena"
-msgstr ""
+msgstr "Hiena domesticada"
 
 #: npc:442
 msgid "Tarantula"
-msgstr ""
+msgstr "Tarántula"
 
 #: npc:17236
 msgid "Tcha'kaz"
-msgstr ""
+msgstr "Tcha'kaz"
 
 #: npc:22005
 msgid "Tem"
-msgstr ""
+msgstr "Tem"
 
 #: npc:20412
 msgid "Test Gem Tiger"
-msgstr ""
+msgstr "Test Gem Tiger"
 
 #: npc:17042
 msgid "Test Name 2"
-msgstr ""
+msgstr "Test Name 2"
 
 #: npc:730
 msgid "Tethis"
-msgstr ""
+msgstr "Tethis"
 
 #: npc:5807
 msgid "The Rake"
-msgstr ""
+msgstr "El Despedazador"
 
 #: npc:2163
 msgid "Thistle Bear"
-msgstr ""
+msgstr "Oso Cardo"
 
 #: npc:1985
 msgid "Thistle Boar"
-msgstr ""
+msgstr "Jabalí Cardo"
 
 #: npc:6789
 msgid "Thistle Cub"
-msgstr ""
+msgstr "Cachorro Cardo"
 
 #: npc:19349
 msgid "Thornfang Ravager"
-msgstr ""
+msgstr "Devastador Colmillespinado"
 
 #: npc:19350
 msgid "Thornfang Venomspitter"
-msgstr ""
+msgstr "Escupetósigo Colmillespinado"
 
 #: npc:3424
 msgid "Thunderhawk Cloudscraper"
-msgstr ""
+msgstr "Desechanube Halcón Trueno"
 
 #: npc:3247
 msgid "Thunderhawk Hatchling"
-msgstr ""
+msgstr "Prole de Halcón Trueno"
 
 #: npc:20748
 msgid "Thunderlord Dire Wolf"
-msgstr ""
+msgstr "Lobo temible Señor del Trueno"
 
 #: npc:2232
 msgid "Tide Crawler"
-msgstr ""
+msgstr "Reptador de marea"
 
 #: npc:1132
 msgid "Timber"
-msgstr ""
+msgstr "Gris"
 
 #: npc:69
 msgid "Timber Wolf"
-msgstr ""
+msgstr "Lobo gris"
 
 #: npc:18476
 msgid "Timber Worg"
-msgstr ""
+msgstr "Huargo gris"
 
 #: npc:18477
 msgid "Timber Worg Alpha"
-msgstr ""
+msgstr "Huargo gris alfa"
 
 #: npc:17373
 msgid "Timberstrider"
-msgstr ""
+msgstr "Maderazancudo"
 
 #: npc:17372
 msgid "Timberstrider Fledgling"
-msgstr ""
+msgstr "Fugalante Maderazancudo"
 
 #: npc:8762
 msgid "Timberweb Recluse"
-msgstr ""
+msgstr "Ermitaña Telamadera"
 
 #: npc:17548
 msgid "Tito"
-msgstr ""
+msgstr "Tito"
 
 #: npc:21515
 msgid "Trachela"
-msgstr ""
+msgstr "Trachela"
 
 #: npc:6867
 msgid "Tracking Hound"
-msgstr ""
+msgstr "Sabueso"
 
 #: npc:5596
 msgid "Twain Test Prop"
-msgstr ""
+msgstr "Twain Test Prop"
 
 #: npc:22353
 msgid "Twilight Ridge Worg [PH]"
-msgstr ""
+msgstr "Twilight Ridge Worg [PH]"
 
 #: npc:4067
 msgid "Twilight Runner"
-msgstr ""
+msgstr "Corredor Crepuscular"
 
 #: npc:9622
 msgid "U'cha"
-msgstr ""
+msgstr "U'cha"
 
 #: npc:6585
 msgid "Uhk'loc"
-msgstr ""
+msgstr "Uhk'loc"
 
 #: npc:6514
 msgid "Un'Goro Gorilla"
-msgstr ""
+msgstr "Gorila de Un'Goro"
 
 #: npc:6513
 msgid "Un'Goro Stomper"
-msgstr ""
+msgstr "Vapuleador de Un'Goro"
 
 #: npc:6516
 msgid "Un'Goro Thunderer"
-msgstr ""
+msgstr "Tronador de Un'Goro"
 
 #: npc:17724
 msgid "Underbat"
-msgstr ""
+msgstr "Submurciélago"
 
 #: npc:17736
 msgid "Underbat Swarmer"
-msgstr ""
+msgstr "Enjambrista submurciélago"
 
 #: npc:18854
 msgid "Unstable Dragonhawk"
-msgstr ""
+msgstr "Dracohalcón inestable"
 
 #: npc:10806
 msgid "Ursius"
-msgstr ""
+msgstr "Ursius"
 
 #: npc:12037
 msgid "Ursol'lok"
-msgstr ""
+msgstr "Ursol'lok"
 
 #: npc:5307
 msgid "Vale Screecher"
-msgstr ""
+msgstr "Estridador del valle"
 
 #: npc:1554
 msgid "Vampiric Duskbat"
-msgstr ""
+msgstr "Murciumbrío vampírico"
 
 #: npc:16354
 msgid "Vampiric Mistbat"
-msgstr ""
+msgstr "Murciélago brumoso vampírico"
 
 #: npc:17221
 msgid "Vampiric Tracker"
-msgstr ""
+msgstr "Rastreador vampírico"
 
 #: npc:1822
 msgid "Venom Mist Lurker"
-msgstr ""
+msgstr "Rondador nebovenenoso"
 
 #: npc:217
 msgid "Venom Web Spider"
-msgstr ""
+msgstr "Telarácnida venenosa"
 
 #: npc:19785
 msgid "Venomcowl Cobra"
-msgstr ""
+msgstr "Cobra capucha venenosa"
 
 #: npc:7022
 msgid "Venomlash Scorpid"
-msgstr ""
+msgstr "Escórpido lativenenoso"
 
 #: npc:4118
 msgid "Venomous Cloud Serpent"
-msgstr ""
+msgstr "Nubeserpiente Venenosa"
 
 #: npc:3127
 msgid "Venomtail Scorpid"
-msgstr ""
+msgstr "Escórpido Venocola"
 
 #: npc:9691
 msgid "Venomtip Scorpid"
-msgstr ""
+msgstr "Escórpido Venopunta"
 
 #: npc:2354
 msgid "Vicious Gray Bear"
-msgstr ""
+msgstr "Oso gris feroz"
 
 #: npc:1555
 msgid "Vicious Night Web Spider"
-msgstr ""
+msgstr "Nocturácnida feroz"
 
 #: npc:3866
 msgid "Vile Bat"
-msgstr ""
+msgstr "Murciovil"
 
 #: npc:5937
 msgid "Vile Sting"
-msgstr ""
+msgstr "Aguijón vil"
 
 #: npc:2681
 msgid "Vilebranch Raiding Wolf"
-msgstr ""
+msgstr "Lobo de montar Vilrama"
 
 #: npc:4482
 msgid "Vilebranch Wolf"
-msgstr ""
+msgstr "Lobo Vilrama"
 
 #: npc:2680
 msgid "Vilebranch Wolf Pup"
-msgstr ""
+msgstr "Lobizón Vilrama"
 
 #: npc:462
 msgid "Vultros"
-msgstr ""
+msgstr "Vultros"
 
 #: npc:18878
 msgid "Warp Beast"
-msgstr ""
+msgstr "Bestia de distorsión"
 
 #: npc:18884
 msgid "Warp Chaser"
-msgstr ""
+msgstr "Persecutor de distorsión"
 
 #: npc:18465
 msgid "Warp Hunter"
-msgstr ""
+msgstr "Cazador de distorsión"
 
 #: npc:18464
 msgid "Warp Stalker"
-msgstr ""
+msgstr "Acechador de distorsión"
 
 #: npc:3472
 msgid "Washte Pawne"
-msgstr ""
+msgstr "Washte Pawne"
 
 #: npc:6013
 msgid "Wayward Buzzard"
-msgstr ""
+msgstr "Águila ratonera Guardapaso"
 
 #: npc:1998
 msgid "Webwood Lurker"
-msgstr ""
+msgstr "Rondador Tejemadera"
 
 #: npc:2000
 msgid "Webwood Silkspinner"
-msgstr ""
+msgstr "Virasedal Tejemadera"
 
 #: npc:1986
 msgid "Webwood Spider"
-msgstr ""
+msgstr "Araña Tejemadera"
 
 #: npc:1999
 msgid "Webwood Venomfang"
-msgstr ""
+msgstr "Venolmillo Tejemadera"
 
 #: npc:1400
 msgid "Wetlands Crocolisk"
-msgstr ""
+msgstr "Crocolisco de Los Humedales"
 
 #: npc:3821
 msgid "Wildthorn Lurker"
-msgstr ""
+msgstr "Rondador espina salvaje"
 
 #: npc:3819
 msgid "Wildthorn Stalker"
-msgstr ""
+msgstr "Acechador espina salvaje"
 
 #: npc:3820
 msgid "Wildthorn Venomspitter"
-msgstr ""
+msgstr "Escupetósigo espina salvaje"
 
 #: npc:17128
 msgid "Windroc"
-msgstr ""
+msgstr "Vientorroc"
 
 #: npc:18996
 msgid "Windroc Hunter"
-msgstr ""
+msgstr "Cazador vientorroc"
 
 #: npc:18963
 msgid "Windroc Huntress"
-msgstr ""
+msgstr "Cazadora vientorroc"
 
 #: npc:19055
 msgid "Windroc Matriarch"
-msgstr ""
+msgstr "Matriarca vientoroc"
 
 #: npc:1131
 msgid "Winter Wolf"
-msgstr ""
+msgstr "Lobo invernal"
 
 #: npc:7455
 msgid "Winterspring Owl"
-msgstr ""
+msgstr "Lechuza de Cuna del Invierno"
 
 #: npc:7456
 msgid "Winterspring Screecher"
-msgstr ""
+msgstr "Estridador de Cuna del Invierno"
 
 #: npc:2969
 msgid "Wiry Swoop"
-msgstr ""
+msgstr "Aguilón nervudo"
 
 #: npc:2686
 msgid "Witherbark Broodguard"
-msgstr ""
+msgstr "Guardia de la prole Secacorteza"
 
 #: npc:1185
 msgid "Wood Lurker"
-msgstr ""
+msgstr "Rondadora de bosque"
 
 #: npc:1765
 msgid "Worg"
-msgstr ""
+msgstr "Huargo"
 
 #: npc:10581
 msgid "Young Arikara"
-msgstr ""
+msgstr "Arikara joven"
 
 #: npc:1128
 msgid "Young Black Bear"
-msgstr ""
+msgstr "Oso negro joven"
 
 #: npc:923
 msgid "Young Black Ravager"
-msgstr ""
+msgstr "Devastador negro joven"
 
 #: npc:199
 msgid "Young Fleshripper"
-msgstr ""
+msgstr "Desgarrador joven"
 
 #: npc:822
 msgid "Young Forest Bear"
-msgstr ""
+msgstr "Oso del bosque joven"
 
 #: npc:454
 msgid "Young Goretusk"
-msgstr ""
+msgstr "Dentosangre joven"
 
 #: npc:854
 msgid "Young Jungle Stalker"
-msgstr ""
+msgstr "Acechador joven de la selva"
 
 #: npc:856
 msgid "Young Lashtail Raptor"
-msgstr ""
+msgstr "Raptor colazote joven"
 
 #: npc:2578
 msgid "Young Mesa Buzzard"
-msgstr ""
+msgstr "Águila ratonera de mesa joven"
 
 #: npc:1504
 msgid "Young Night Web Spider"
-msgstr ""
+msgstr "Nocturácnida joven"
 
 #: npc:2031
 msgid "Young Nightsaber"
-msgstr ""
+msgstr "Sable de la noche joven"
 
 #: npc:683
 msgid "Young Panther"
-msgstr ""
+msgstr "Pantera joven"
 
 #: npc:2234
 msgid "Young Reef Crawler"
-msgstr ""
+msgstr "Reptador de arrecife joven"
 
 #: npc:1084
 msgid "Young Sawtooth Crocolisk"
-msgstr ""
+msgstr "Crocolisco Denteserra joven"
 
 #: npc:1508
 msgid "Young Scavenger"
-msgstr ""
+msgstr "Carroñero joven"
 
 #: npc:20387
 msgid "Young Sporebat"
-msgstr ""
+msgstr "Esporiélago joven"
 
 #: npc:855
 msgid "Young Stranglethorn Raptor"
-msgstr ""
+msgstr "Raptor joven de Tuercespina"
 
 #: npc:681
 msgid "Young Stranglethorn Tiger"
-msgstr ""
+msgstr "Tigre joven de Tuercespina"
 
 #: npc:1984
 msgid "Young Thistle Boar"
-msgstr ""
+msgstr "Joven jabalí Cardo"
 
 #: npc:1417
 msgid "Young Wetlands Crocolisk"
-msgstr ""
+msgstr "Crocolisco joven de Los Humedales"
 
 #: npc:299
 msgid "Young Wolf"
-msgstr ""
+msgstr "Lobo joven"
 
 #: npc:17683
 msgid "Zarakh"
-msgstr ""
+msgstr "Zarakh"
 
 #: npc:2931
 msgid "Zaricotl"
-msgstr ""
+msgstr "Zaricotl"
 
 #: npc:15043
 msgid "Zulian Crocolisk"
-msgstr ""
+msgstr "Crocolisco Zulian"
 
 #: npc:11360
 msgid "Zulian Cub"
-msgstr ""
+msgstr "Cachorro Zulian"
 
 #: npc:11365
 msgid "Zulian Panther"
-msgstr ""
+msgstr "Pantera Zulian"
 
 #: npc:15101
 msgid "Zulian Prowler"
-msgstr ""
+msgstr "Merodeador Zulian"
 
 #: npc:15067
 msgid "Zulian Stalker"
-msgstr ""
+msgstr "Acechador Zulian"
 
 #: npc:166359 npc:166359
 msgid "Zulian Tiger"
-msgstr ""
+msgstr "Tigre Zulian"
