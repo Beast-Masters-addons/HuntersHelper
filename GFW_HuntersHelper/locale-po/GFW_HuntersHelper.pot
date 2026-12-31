@@ -106,3 +106,45 @@ msgstr "Always show beast list for abilities you already know"
 
 msgid "Show tooltips detailing ability/rank availability"
 msgstr "Show tooltips detailing ability/rank availability"
+
+msgid "Button position"
+msgstr "Button position"
+
+msgid "Beast tooltip"
+msgstr "Beast tooltip"
+
+msgid "Pet training dialog"
+msgstr "Pet training dialog"
+
+msgid "Show tooltips detailing ability/rank availability"
+msgstr "Show tooltips detailing ability/rank availability"
+
+msgid "Show minimap button"
+msgstr "Show minimap button"
+
+msgid "Minimap button"
+msgstr "Minimap button"
+
+msgid "Only when playing a hunter"
+msgstr "Only when playing a hunter"
+
+msgid "Only show information in beast tooltips when playing a hunter"
+msgstr "Only show information in beast tooltips when playing a hunter"
+
+msgid "Always show beast list for abilities you already know"
+msgstr "Always show beast list for abilities you already know"
+
+msgid "Show abilities"
+msgstr "Show abilities"
+
+msgid "Show learnable and learned abilities in beast tooltips"
+msgstr "Show learnable and learned abilities in beast tooltips"
+
+msgid ""
+"To show the Hunter's Helper panel, type /huntershelper (or /hh), cast Beast "
+"Training (from your spellbook, an action bar, a macro, etc), or enable the "
+"minimap button below."
+msgstr ""
+"To show the Hunter's Helper panel, type /huntershelper (or /hh), cast Beast "
+"Training (from your spellbook, an action bar, a macro, etc), or enable the "
+"minimap button below."
