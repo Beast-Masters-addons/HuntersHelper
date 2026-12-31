@@ -6,12 +6,15 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
+"Language-Team: French <https://weblate.quadduo.net/projects/fizzwidget-"
+"hunters-helper/fizzwidget-hunters-helper-main/fr/>\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
+"PO-Revision-Date: 2026-12-31 15:48+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgid "all beast families"
-msgstr ""
+msgstr "Toutes les familles animales"
 
 msgid "Show the Hunter"
 msgstr ""
@@ -37,7 +40,7 @@ msgid "List where beasts with a given ability (e.g. Bite 6) can be found."
 msgstr ""
 
 msgid "Hunter"
-msgstr ""
+msgstr "Hunter"
 
 msgid "%s is not a known beast ability."
 msgstr ""
@@ -73,34 +76,34 @@ msgid "%s can be learned from:"
 msgstr ""
 
 msgid "%d beasts with learnable abilities in this zone"
-msgstr ""
+msgstr "%d bêtes avec des compétence apprenables dans cette zone."
 
 msgid "Rare"
-msgstr ""
+msgstr "Rare"
 
 msgid "Rare Elite"
-msgstr ""
+msgstr "Rare Elite"
 
 msgid "To show the Hunter"
-msgstr ""
+msgstr "Pour afficher le panneau de Hunter"
 
 msgid "Show tamed abilities in beast tooltips"
-msgstr ""
+msgstr "Afficher les compétences apprenables dans les infobulles"
 
 msgid "Only when playing a hunter"
-msgstr ""
+msgstr "Seulement quand on joue un chasseur"
 
 msgid "Show minimap button"
-msgstr ""
+msgstr "Afficher le bouton sur la minicarte"
 
 msgid "Minimap button position"
-msgstr ""
+msgstr "Position du bouton"
 
 msgid "In Hunter"
-msgstr ""
+msgstr "Dans le panneau de Hunter"
 
 msgid "Always show beast list for abilities you already know"
-msgstr ""
+msgstr "Afficher la liste des bêtes pour les compétences connues"
 
 msgid "Show tooltips detailing ability/rank availability"
-msgstr ""
+msgstr "Afficher les infobulles de détails"
