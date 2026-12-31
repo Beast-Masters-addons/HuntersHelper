@@ -7,1079 +7,3218 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "Aku'mai Fisher"
-msgstr "Aku'mai Fisher"
-
-msgid "Aku'mai Snapjaw"
-msgstr "Aku'mai Snapjaw"
-
-msgid "Angerclaw Mauler"
-msgstr "Angerclaw Mauler"
-
-msgid "Ashenvale Bear"
-msgstr "Ashenvale Bear"
-
-msgid "Ashmane Boar"
-msgstr "Ashmane Boar"
-
-msgid "Barbed Crustacean"
-msgstr "Barbed Crustacean"
-
-msgid "Battleboar"
-msgstr "Battleboar"
-
-msgid "Bellygrub"
-msgstr "Bellygrub"
-
-msgid "Black Bear Patriarch"
-msgstr "Black Bear Patriarch"
-
-msgid "Black Ravager"
-msgstr "Black Ravager"
-
-msgid "Black Ravager Mastiff"
-msgstr "Black Ravager Mastiff"
-
-msgid "Blackrock Worg"
-msgstr "Blackrock Worg"
-
-msgid "Blackwind Warp Chaser"
-msgstr "Blackwind Warp Chaser"
-
-msgid "Blind Hunter"
-msgstr "Blind Hunter"
-
-msgid "Blisterpaw Hyena"
-msgstr "Blisterpaw Hyena"
-
-msgid "Bloodaxe Worg"
-msgstr "Bloodaxe Worg"
-
-msgid "Bloodfalcon"
-msgstr "Bloodfalcon"
-
-msgid "Bloodsnout Worg"
-msgstr "Bloodsnout Worg"
-
-msgid "Bonepaw Hyena"
-msgstr "Bonepaw Hyena"
-
-msgid "Bristleback Battleboar"
-msgstr "Bristleback Battleboar"
-
-msgid "Broken Tooth"
-msgstr "Broken Tooth"
-
-msgid "Carrion Vulture"
-msgstr "Carrion Vulture"
-
-msgid "Cave Creeper"
-msgstr "Cave Creeper"
-
-msgid "Clack the Reaver"
-msgstr "Clack the Reaver"
-
-msgid "Clattering Crawler"
-msgstr "Clattering Crawler"
-
-msgid "Cleft Scorpid"
-msgstr "Cleft Scorpid"
-
-msgid "Cloud Serpent"
-msgstr "Cloud Serpent"
-
-msgid "Cobalt Serpent"
-msgstr "Cobalt Serpent"
-
-msgid "Corrupted Mottled Boar"
-msgstr "Corrupted Mottled Boar"
-
-msgid "Corrupted Scorpid"
-msgstr "Corrupted Scorpid"
-
-msgid "Coyote"
-msgstr "Coyote"
-
-msgid "Coyote Packleader"
-msgstr "Coyote Packleader"
-
-msgid "Crag Boar"
-msgstr "Crag Boar"
-
-msgid "Crag Coyote"
-msgstr "Crag Coyote"
-
-msgid "Crag Stalker"
-msgstr "Crag Stalker"
-
-msgid "Creepthess"
-msgstr "Creepthess"
-
-msgid "Dark Screecher"
-msgstr "Dark Screecher"
-
-msgid "Darkfang Creeper"
-msgstr "Darkfang Creeper"
-
-msgid "Darkfang Lurker"
-msgstr "Darkfang Lurker"
-
-msgid "Darkfang Spider"
-msgstr "Darkfang Spider"
-
-msgid "Deadly Cleft Scorpid"
-msgstr "Deadly Cleft Scorpid"
-
-msgid "Deadmire"
-msgstr "Deadmire"
-
-msgid "Death Flayer"
-msgstr "Death Flayer"
-
-msgid "Death Howl"
-msgstr "Death Howl"
-
-msgid "Deathlash Scorpid"
-msgstr "Deathlash Scorpid"
-
-msgid "Deathstrike Tarantula"
-msgstr "Deathstrike Tarantula"
-
-msgid "Deep Stinger"
-msgstr "Deep Stinger"
-
-msgid "Deepmoss Creeper"
-msgstr "Deepmoss Creeper"
-
-msgid "Deepmoss Webspinner"
-msgstr "Deepmoss Webspinner"
-
-msgid "Den Mother"
-msgstr "Den Mother"
-
-msgid "Deviate Adder"
-msgstr "Deviate Adder"
-
-msgid "Deviate Coiler"
-msgstr "Deviate Coiler"
-
-msgid "Deviate Coiler Hatchling"
-msgstr "Deviate Coiler Hatchling"
-
-msgid "Deviate Crocolisk"
-msgstr "Deviate Crocolisk"
-
-msgid "Deviate Dreadfang"
-msgstr "Deviate Dreadfang"
-
-msgid "Deviate Stinglash"
-msgstr "Deviate Stinglash"
-
-msgid "Deviate Venomwing"
-msgstr "Deviate Venomwing"
-
-msgid "Deviate Viper"
-msgstr "Deviate Viper"
-
-msgid "Dire Mottled Boar"
-msgstr "Dire Mottled Boar"
-
-msgid "Diseased Grizzly"
-msgstr "Diseased Grizzly"
-
-msgid "Diseased Wolf"
-msgstr "Diseased Wolf"
-
-msgid "Dread Flyer"
-msgstr "Dread Flyer"
-
-msgid "Dread Ripper"
-msgstr "Dread Ripper"
-
-msgid "Dreadmaw Crocolisk"
-msgstr "Dreadmaw Crocolisk"
-
-msgid "Drywallow Crocolisk"
-msgstr "Drywallow Crocolisk"
-
-msgid "Drywallow Daggermaw"
-msgstr "Drywallow Daggermaw"
-
-msgid "Drywallow Snapper"
-msgstr "Drywallow Snapper"
-
-msgid "Durotar Tiger"
-msgstr "Durotar Tiger"
-
-msgid "Eclipsion Dragonhawk"
-msgstr "Eclipsion Dragonhawk"
-
-msgid "Elder Ashenvale Bear"
-msgstr "Elder Ashenvale Bear"
-
-msgid "Elder Cloud Serpent"
-msgstr "Elder Cloud Serpent"
-
-msgid "Elder Crag Boar"
-msgstr "Elder Crag Boar"
-
-msgid "Elder Crag Coyote"
-msgstr "Elder Crag Coyote"
-
-msgid "Elder Mistvale Gorilla"
-msgstr "Elder Mistvale Gorilla"
-
-msgid "Elder Moss Creeper"
-msgstr "Elder Moss Creeper"
-
-msgid "Elder Mottled Boar"
-msgstr "Elder Mottled Boar"
-
-msgid "Elder Mountain Boar"
-msgstr "Elder Mountain Boar"
-
-msgid "Elder Plainstrider"
-msgstr "Elder Plainstrider"
-
-msgid "Elder Shadowmaw Panther"
-msgstr "Elder Shadowmaw Panther"
-
-msgid "Elder Shardtooth"
-msgstr "Elder Shardtooth"
-
-msgid "Encrusted Surf Crawler"
-msgstr "Encrusted Surf Crawler"
-
-msgid "Felpaw Ravager"
-msgstr "Felpaw Ravager"
-
-msgid "Felpaw Wolf"
-msgstr "Felpaw Wolf"
-
-msgid "Feral Crag Coyote"
-msgstr "Feral Crag Coyote"
-
-msgid "Feral Mountain Lion"
-msgstr "Feral Mountain Lion"
-
-msgid "Ferocious Grizzled Bear"
-msgstr "Ferocious Grizzled Bear"
-
-msgid "Fire Roc"
-msgstr "Fire Roc"
-
-msgid "Firetail Scorpid"
-msgstr "Firetail Scorpid"
-
-msgid "Flatland Cougar"
-msgstr "Flatland Cougar"
-
-msgid "Fleeting Plainstrider"
-msgstr "Fleeting Plainstrider"
-
-msgid "Forest Lurker"
-msgstr "Forest Lurker"
-
-msgid "Forest Moss Creeper"
-msgstr "Forest Moss Creeper"
-
-msgid "Forest Spider"
-msgstr "Forest Spider"
-
-msgid "Foreststrider Fledgling"
-msgstr "Foreststrider Fledgling"
-
-msgid "Frostsaber Cub"
-msgstr "Frostsaber Cub"
-
-msgid "Frostsaber Huntress"
-msgstr "Frostsaber Huntress"
-
-msgid "Frostsaber Stalker"
-msgstr "Frostsaber Stalker"
-
-msgid "Ghost Saber"
-msgstr "Ghost Saber"
-
-msgid "Ghostpaw Alpha"
-msgstr "Ghostpaw Alpha"
-
-msgid "Ghostpaw Runner"
-msgstr "Ghostpaw Runner"
-
-msgid "Giant Foreststrider"
-msgstr "Giant Foreststrider"
-
-msgid "Giant Moss Creeper"
-msgstr "Giant Moss Creeper"
-
-msgid "Giant Plains Creeper"
-msgstr "Giant Plains Creeper"
-
-msgid "Giant Surf Glider"
-msgstr "Giant Surf Glider"
-
-msgid "Giant Webwood Spider"
-msgstr "Giant Webwood Spider"
-
-msgid "Giant Wetlands Crocolisk"
-msgstr "Giant Wetlands Crocolisk"
-
-msgid "Githyiss the Vile"
-msgstr "Githyiss the Vile"
-
-msgid "Goretusk"
-msgstr "Goretusk"
-
-msgid "Gray Bear"
-msgstr "Gray Bear"
-
-msgid "Gray Forest Wolf"
-msgstr "Gray Forest Wolf"
-
-msgid "Great Goretusk"
-msgstr "Great Goretusk"
-
-msgid "Greater Duskbat"
-msgstr "Greater Duskbat"
-
-msgid "Greater Firebird"
-msgstr "Greater Firebird"
-
-msgid "Greater Fleshripper"
-msgstr "Greater Fleshripper"
-
-msgid "Greater Kraul Bat"
-msgstr "Greater Kraul Bat"
-
-msgid "Greater Tarantula"
-msgstr "Greater Tarantula"
-
-msgid "Greater Thunderhawk"
-msgstr "Greater Thunderhawk"
-
-msgid "Green Recluse"
-msgstr "Green Recluse"
-
-msgid "Groddoc Thunderer"
-msgstr "Groddoc Thunderer"
-
-msgid "Grunter"
-msgstr "Grunter"
-
-msgid "Hakkari Frostwing"
-msgstr "Hakkari Frostwing"
-
-msgid "Hakkari Sapper"
-msgstr "Hakkari Sapper"
-
-msgid "Hulking Mountain Lion"
-msgstr "Hulking Mountain Lion"
-
-msgid "Ice Claw Bear"
-msgstr "Ice Claw Bear"
-
-msgid "Ironback"
-msgstr "Ironback"
-
-msgid "Ironbeak Hunter"
-msgstr "Ironbeak Hunter"
-
-msgid "Ironbeak Owl"
-msgstr "Ironbeak Owl"
-
-msgid "Ironbeak Screecher"
-msgstr "Ironbeak Screecher"
-
-msgid "Ironfur Bear"
-msgstr "Ironfur Bear"
-
-msgid "Ironfur Patriarch"
-msgstr "Ironfur Patriarch"
-
-msgid "Jaguero Stalker"
-msgstr "Jaguero Stalker"
-
-msgid "Jungle Thunderer"
-msgstr "Jungle Thunderer"
-
-msgid "Juvenile Snow Leopard"
-msgstr "Juvenile Snow Leopard"
-
-msgid "King Bangalash"
-msgstr "King Bangalash"
-
-msgid "Kraul Bat"
-msgstr "Kraul Bat"
-
-msgid "Kurzen War Tiger"
-msgstr "Kurzen War Tiger"
-
-msgid "Large Crag Boar"
-msgstr "Large Crag Boar"
-
-msgid "Large Loch Crocolisk"
-msgstr "Large Loch Crocolisk"
-
-msgid "Leech Widow"
-msgstr "Leech Widow"
-
-msgid "Loch Crocolisk"
-msgstr "Loch Crocolisk"
-
-msgid "Longsnout"
-msgstr "Longsnout"
-
-msgid "Longtooth Howler"
-msgstr "Longtooth Howler"
-
-msgid "Longtooth Runner"
-msgstr "Longtooth Runner"
-
-msgid "Magram Bonepaw"
-msgstr "Magram Bonepaw"
-
-msgid "Mangeclaw"
-msgstr "Mangeclaw"
-
-msgid "Mangy Mountain Boar"
-msgstr "Mangy Mountain Boar"
-
-msgid "Mangy Nightsaber"
-msgstr "Mangy Nightsaber"
-
-msgid "Mesa Buzzard"
-msgstr "Mesa Buzzard"
-
-msgid "Mist Howler"
-msgstr "Mist Howler"
-
-msgid "Mistvale Gorilla"
-msgstr "Mistvale Gorilla"
-
-msgid "Monstrous Crawler"
-msgstr "Monstrous Crawler"
-
-msgid "Monstrous Plaguebat"
-msgstr "Monstrous Plaguebat"
-
-msgid "Moonstalker Runt"
-msgstr "Moonstalker Runt"
-
-msgid "Moonstalker Sire"
-msgstr "Moonstalker Sire"
-
-msgid "Mother Fang"
-msgstr "Mother Fang"
-
-msgid "Mottled Boar"
-msgstr "Mottled Boar"
-
-msgid "Mottled Drywallow Crocolisk"
-msgstr "Mottled Drywallow Crocolisk"
-
-msgid "Mountain Boar"
-msgstr "Mountain Boar"
-
-msgid "Mountain Lion"
-msgstr "Mountain Lion"
-
-msgid "Mudrock Snapjaw"
-msgstr "Mudrock Snapjaw"
-
-msgid "Mudrock Tortoise"
-msgstr "Mudrock Tortoise"
-
-msgid "Night Web Matriarch"
-msgstr "Night Web Matriarch"
-
-msgid "Night Web Spider"
-msgstr "Night Web Spider"
-
-msgid "Nightsaber"
-msgstr "Nightsaber"
-
-msgid "Noxious Plaguebat"
-msgstr "Noxious Plaguebat"
-
-msgid "Oasis Snapjaw"
-msgstr "Oasis Snapjaw"
-
-msgid "Ol' Sooty"
-msgstr "Ol' Sooty"
-
-msgid "Olm the Wise"
-msgstr "Olm the Wise"
-
-msgid "Ornery Plainstrider"
-msgstr "Ornery Plainstrider"
-
-msgid "Phoenix-Hawk Hatchling"
-msgstr "Phoenix-Hawk Hatchling"
-
-msgid "Plague Lurker"
-msgstr "Plague Lurker"
-
-msgid "Plaguebat"
-msgstr "Plaguebat"
-
-msgid "Plains Creeper"
-msgstr "Plains Creeper"
-
-msgid "Porcine Entourage"
-msgstr "Porcine Entourage"
-
-msgid "Prairie Stalker"
-msgstr "Prairie Stalker"
-
-msgid "Prairie Wolf"
-msgstr "Prairie Wolf"
-
-msgid "Prairie Wolf Alpha"
-msgstr "Prairie Wolf Alpha"
-
-msgid "Princess"
-msgstr "Princess"
-
-msgid "Prowler"
-msgstr "Prowler"
-
-msgid "Pygmy Surf Crawler"
-msgstr "Pygmy Surf Crawler"
-
-msgid "Rabid Blisterpaw"
-msgstr "Rabid Blisterpaw"
-
-msgid "Ragged Scavenger"
-msgstr "Ragged Scavenger"
-
-msgid "Raging Agam'ar"
-msgstr "Raging Agam'ar"
-
-msgid "Ravage"
-msgstr "Ravage"
-
-msgid "Razzashi Cobra"
-msgstr "Razzashi Cobra"
-
-msgid "Ridge Huntress"
-msgstr "Ridge Huntress"
-
-msgid "Ridge Stalker"
-msgstr "Ridge Stalker"
-
-msgid "Ridge Stalker Patriarch"
-msgstr "Ridge Stalker Patriarch"
-
-msgid "Rip-Blade Ravager"
-msgstr "Rip-Blade Ravager"
-
-msgid "Rockhide Boar"
-msgstr "Rockhide Boar"
-
-msgid "Rogue Vale Screecher"
-msgstr "Rogue Vale Screecher"
-
-msgid "Rotting Agam'ar"
-msgstr "Rotting Agam'ar"
-
-msgid "Salt Flats Vulture"
-msgstr "Salt Flats Vulture"
-
-msgid "Saltwater Snapjaw"
-msgstr "Saltwater Snapjaw"
-
-msgid "Savannah Patriarch"
-msgstr "Savannah Patriarch"
-
-msgid "Sawtooth Snapper"
-msgstr "Sawtooth Snapper"
-
-msgid "Scarlet Tracking Hound"
-msgstr "Scarlet Tracking Hound"
-
-msgid "Scarred Crag Boar"
-msgstr "Scarred Crag Boar"
-
-msgid "Scorpashi Lasher"
-msgstr "Scorpashi Lasher"
-
-msgid "Scorpashi Snapper"
-msgstr "Scorpashi Snapper"
-
-msgid "Scorpashi Venomlash"
-msgstr "Scorpashi Venomlash"
-
-msgid "Scorpid Dunestalker"
-msgstr "Scorpid Dunestalker"
-
-msgid "Scorpid Hunter"
-msgstr "Scorpid Hunter"
-
-msgid "Scorpid Reaver"
-msgstr "Scorpid Reaver"
-
-msgid "Scorpid Tail Lasher"
-msgstr "Scorpid Tail Lasher"
-
-msgid "Scorpid Terror"
-msgstr "Scorpid Terror"
-
-msgid "Scorpid Worker"
-msgstr "Scorpid Worker"
-
-msgid "Scorpok Stinger"
-msgstr "Scorpok Stinger"
-
-msgid "Sewer Beast"
-msgstr "Sewer Beast"
-
-msgid "Shadow Panther"
-msgstr "Shadow Panther"
-
-msgid "Shadowmaw Panther"
-msgstr "Shadowmaw Panther"
-
-msgid "Shanda the Spinner"
-msgstr "Shanda the Spinner"
-
-msgid "Shardtooth Bear"
-msgstr "Shardtooth Bear"
-
-msgid "Shore Crawler"
-msgstr "Shore Crawler"
-
-msgid "Shrike Bat"
-msgstr "Shrike Bat"
-
-msgid "Silithid Creeper"
-msgstr "Silithid Creeper"
-
-msgid "Silithid Swarmer"
-msgstr "Silithid Swarmer"
-
-msgid "Silt Crawler"
-msgstr "Silt Crawler"
-
-msgid "Silvermane Howler"
-msgstr "Silvermane Howler"
-
-msgid "Silvermane Stalker"
-msgstr "Silvermane Stalker"
-
-msgid "Silvermane Wolf"
-msgstr "Silvermane Wolf"
-
-msgid "Skettis Kaliri"
-msgstr "Skettis Kaliri"
-
-msgid "Skittering Crustacean"
-msgstr "Skittering Crustacean"
-
-msgid "Small Crag Boar"
-msgstr "Small Crag Boar"
-
-msgid "Snapjaw"
-msgstr "Snapjaw"
-
-msgid "Snapping Crustacean"
-msgstr "Snapping Crustacean"
-
-msgid "Snarler"
-msgstr "Snarler"
-
-msgid "Snow Tracker Wolf"
-msgstr "Snow Tracker Wolf"
-
-msgid "Son of Hakkar"
-msgstr "Son of Hakkar"
-
-msgid "Sparkleshell Snapper"
-msgstr "Sparkleshell Snapper"
-
-msgid "Spawn of Hakkar"
-msgstr "Spawn of Hakkar"
-
-msgid "Spiteflayer"
-msgstr "Spiteflayer"
-
-msgid "Starving Blisterpaw"
-msgstr "Starving Blisterpaw"
-
-msgid "Starving Mountain Lion"
-msgstr "Starving Mountain Lion"
-
-msgid "Starving Winter Wolf"
-msgstr "Starving Winter Wolf"
-
-msgid "Stonelash Flayer"
-msgstr "Stonelash Flayer"
-
-msgid "Stonelash Pincer"
-msgstr "Stonelash Pincer"
-
-msgid "Stonelash Scorpid"
-msgstr "Stonelash Scorpid"
-
-msgid "Stonetusk Boar"
-msgstr "Stonetusk Boar"
-
-msgid "Stranglethorn Tiger"
-msgstr "Stranglethorn Tiger"
-
-msgid "Strigid Hunter"
-msgstr "Strigid Hunter"
-
-msgid "Strigid Owl"
-msgstr "Strigid Owl"
-
-msgid "Swamp Jaguar"
-msgstr "Swamp Jaguar"
-
-msgid "Tarantula"
-msgstr "Tarantula"
-
-msgid "The Rake"
-msgstr "The Rake"
-
-msgid "Thistle Bear"
-msgstr "Thistle Bear"
-
-msgid "Thistle Boar"
-msgstr "Thistle Boar"
-
-msgid "Thunderhawk Cloudscraper"
-msgstr "Thunderhawk Cloudscraper"
-
-msgid "Thunderhawk Hatchling"
-msgstr "Thunderhawk Hatchling"
-
-msgid "Tide Crawler"
-msgstr "Tide Crawler"
-
-msgid "Timber"
-msgstr "Timber"
-
-msgid "Timberweb Recluse"
-msgstr "Timberweb Recluse"
-
-msgid "Twilight Runner"
-msgstr "Twilight Runner"
-
-msgid "Un'Goro Thunderer"
-msgstr "Un'Goro Thunderer"
-
-msgid "Vale Screecher"
-msgstr "Vale Screecher"
-
-msgid "Venomous Cloud Serpent"
-msgstr "Venomous Cloud Serpent"
-
-msgid "Venomtail Scorpid"
-msgstr "Venomtail Scorpid"
-
-msgid "Vicious Night Web Spider"
-msgstr "Vicious Night Web Spider"
-
-msgid "Vilebranch Raiding Wolf"
-msgstr "Vilebranch Raiding Wolf"
-
-msgid "Warp Chaser"
-msgstr "Warp Chaser"
-
-msgid "Warp Hunter"
-msgstr "Warp Hunter"
-
-msgid "Webwood Silkspinner"
-msgstr "Webwood Silkspinner"
-
-msgid "Webwood Venomfang"
-msgstr "Webwood Venomfang"
-
-msgid "Wildthorn Lurker"
-msgstr "Wildthorn Lurker"
-
-msgid "Windroc Matriarch"
-msgstr "Windroc Matriarch"
-
-msgid "Winter Wolf"
-msgstr "Winter Wolf"
-
-msgid "Winterspring Owl"
-msgstr "Winterspring Owl"
-
-msgid "Winterspring Screecher"
-msgstr "Winterspring Screecher"
-
-msgid "Witherbark Broodguard"
-msgstr "Witherbark Broodguard"
-
-msgid "Wood Lurker"
-msgstr "Wood Lurker"
-
-msgid "Young Forest Bear"
-msgstr "Young Forest Bear"
-
-msgid "Young Goretusk"
-msgstr "Young Goretusk"
-
-msgid "Young Mesa Buzzard"
-msgstr "Young Mesa Buzzard"
-
-msgid "Young Panther"
-msgstr "Young Panther"
-
-msgid "Young Stranglethorn Tiger"
-msgstr "Young Stranglethorn Tiger"
-
-msgid "Young Thistle Boar"
-msgstr "Young Thistle Boar"
-
-msgid "Zulian Panther"
-msgstr "Zulian Panther"
-
-msgid "Zulian Prowler"
-msgstr "Zulian Prowler"
-
-msgid "Zulian Stalker"
-msgstr "Zulian Stalker"
-
-msgid "Lady Sathrah"
-msgstr "Lady Sathrah"
-
-msgid "Old Cliff Jumper"
-msgstr "Old Cliff Jumper"
-
-msgid "Panther"
-msgstr "Panther"
-
-msgid "Bhag'Thera"
-msgstr "Bhag'Thera"
-
-msgid "Verheeren"
-msgstr "Verheeren"
-
+#: npc:18285
+msgid "\"Count\" Ungula"
+msgstr "\"Count\" Ungula"
+
+#: npc:2956
+msgid "Adult Plainstrider"
+msgstr "Adult Plainstrider"
+
+#: npc:4511
 msgid "Agam'ar"
 msgstr "Agam'ar"
 
+#: npc:23206
+msgid "Akkarai Hatchling"
+msgstr "Akkarai Hatchling"
+
+#: npc:4824
+msgid "Aku'mai Fisher"
+msgstr "Aku'mai Fisher"
+
+#: npc:4825
+msgid "Aku'mai Snapjaw"
+msgstr "Aku'mai Snapjaw"
+
+#: npc:24047
+msgid "Amani Crocolisk"
+msgstr "Amani Crocolisk"
+
+#: npc:24530
+msgid "Amani Elder Lynx"
+msgstr "Amani Elder Lynx"
+
+#: npc:24043
+msgid "Amani Lynx"
+msgstr "Amani Lynx"
+
+#: npc:24064
+msgid "Amani Lynx Cub"
+msgstr "Amani Lynx Cub"
+
+#: npc:24133
+msgid "Ancient Grimtotem Spirit Guide"
+msgstr "Ancient Grimtotem Spirit Guide"
+
+#: npc:8956
+msgid "Angerclaw Bear"
+msgstr "Angerclaw Bear"
+
+#: npc:8957
+msgid "Angerclaw Grizzly"
+msgstr "Angerclaw Grizzly"
+
+#: npc:8958
+msgid "Angerclaw Mauler"
+msgstr "Angerclaw Mauler"
+
+#: npc:14222
+msgid "Araga"
+msgstr "Araga"
+
+#: npc:5349
 msgid "Arash-ethis"
 msgstr "Arash-ethis"
 
+#: npc:10882
+msgid "Arikara"
+msgstr "Arikara"
+
+#: npc:22193
+msgid "Armored Blade Stinger"
+msgstr "Armored Blade Stinger"
+
+#: npc:3126
+msgid "Armored Scorpid"
+msgstr "Armored Scorpid"
+
+#: npc:3809
+msgid "Ashenvale Bear"
+msgstr "Ashenvale Bear"
+
+#: npc:5992
+msgid "Ashmane Boar"
+msgstr "Ashmane Boar"
+
+#: npc:19429
+msgid "Avian Darkhawk"
+msgstr "Avian Darkhawk"
+
+#: npc:21891
+msgid "Avian Ripper"
+msgstr "Avian Ripper"
+
+#: npc:21904
+msgid "Avian Warhawk"
+msgstr "Avian Warhawk"
+
+#: npc:5834
+msgid "Azzere the Skyblade"
+msgstr "Azzere the Skyblade"
+
+#: npc:17217
+msgid "Barbed Crawler"
+msgstr "Barbed Crawler"
+
+#: npc:4823
+msgid "Barbed Crustacean"
+msgstr "Barbed Crustacean"
+
+#: npc:20773
+msgid "Barbscale Crocolisk"
+msgstr "Barbscale Crocolisk"
+
+#: npc:2753
 msgid "Barnabus"
 msgstr "Barnabus"
 
+#: npc:2966
+msgid "Battleboar"
+msgstr "Battleboar"
+
+#: npc:345
+msgid "Bellygrub"
+msgstr "Bellygrub"
+
+#: npc:11921
 msgid "Besseleth"
 msgstr "Besseleth"
 
+#: npc:728
+msgid "Bhag'thera"
+msgstr "Bhag'thera"
+
+#: npc:14280
+msgid "Big Samras"
+msgstr "Big Samras"
+
+#: npc:1130
 msgid "Bjarn"
 msgstr "Bjarn"
 
-msgid "Bloodhawk"
-msgstr "Bloodhawk"
+#: npc:1129
+msgid "Black Bear"
+msgstr "Black Bear"
 
+#: npc:1189
+msgid "Black Bear Patriarch"
+msgstr "Black Bear Patriarch"
+
+#: npc:628
+msgid "Black Ravager"
+msgstr "Black Ravager"
+
+#: npc:1258
+msgid "Black Ravager Mastiff"
+msgstr "Black Ravager Mastiff"
+
+#: npc:5982
+msgid "Black Slayer"
+msgstr "Black Slayer"
+
+#: npc:930
+msgid "Black Widow Hatchling"
+msgstr "Black Widow Hatchling"
+
+#: npc:18983
+msgid "Blackfang Tarantula"
+msgstr "Blackfang Tarantula"
+
+#: npc:20027
+msgid "Blackfang Tarantula Specimen"
+msgstr "Blackfang Tarantula Specimen"
+
+#: npc:7055
+msgid "Blackrock Worg"
+msgstr "Blackrock Worg"
+
+#: npc:21723
+msgid "Blackwind Sabercat"
+msgstr "Blackwind Sabercat"
+
+#: npc:23219
+msgid "Blackwind Warp Chaser"
+msgstr "Blackwind Warp Chaser"
+
+#: npc:20728
+msgid "Bladespire Raptor"
+msgstr "Bladespire Raptor"
+
+#: npc:20729
+msgid "Bladespire Ravager"
+msgstr "Bladespire Ravager"
+
+#: npc:22191
+msgid "Bladestalker"
+msgstr "Bladestalker"
+
+#: npc:3861
+msgid "Bleak Worg"
+msgstr "Bleak Worg"
+
+#: npc:19423
+msgid "Bleeding Hollow Worg"
+msgstr "Bleeding Hollow Worg"
+
+#: npc:4425
+msgid "Blind Hunter"
+msgstr "Blind Hunter"
+
+#: npc:5426
+msgid "Blisterpaw Hyena"
+msgstr "Blisterpaw Hyena"
+
+#: npc:3868
+msgid "Blood Seeker"
+msgstr "Blood Seeker"
+
+#: npc:9696
+msgid "Bloodaxe Worg"
+msgstr "Bloodaxe Worg"
+
+#: npc:10221
+msgid "Bloodaxe Worg Pup"
+msgstr "Bloodaxe Worg Pup"
+
+#: npc:18155
+msgid "Bloodfalcon"
+msgstr "Bloodfalcon"
+
+#: npc:4357
+msgid "Bloodfen Lashtail"
+msgstr "Bloodfen Lashtail"
+
+#: npc:4351
+msgid "Bloodfen Raptor"
+msgstr "Bloodfen Raptor"
+
+#: npc:4356
+msgid "Bloodfen Razormaw"
+msgstr "Bloodfen Razormaw"
+
+#: npc:4352
+msgid "Bloodfen Screecher"
+msgstr "Bloodfen Screecher"
+
+#: npc:4355
+msgid "Bloodfen Scytheclaw"
+msgstr "Bloodfen Scytheclaw"
+
+#: npc:20330
 msgid "Bloodmaul Battle Worg"
 msgstr "Bloodmaul Battle Worg"
 
+#: npc:20058
 msgid "Bloodmaul Dire Wolf"
 msgstr "Bloodmaul Dire Wolf"
 
+#: npc:17526
+msgid "Bloodmyst Ravager"
+msgstr "Bloodmyst Ravager"
+
+#: npc:700
+msgid "Bloodscalp Panther"
+msgstr "Bloodscalp Panther"
+
+#: npc:698
+msgid "Bloodscalp Tiger"
+msgstr "Bloodscalp Tiger"
+
+#: npc:11368
+msgid "Bloodseeker Bat"
+msgstr "Bloodseeker Bat"
+
+#: npc:1923
+msgid "Bloodsnout Worg"
+msgstr "Bloodsnout Worg"
+
+#: npc:3123
+msgid "Bloodtalon Scythemaw"
+msgstr "Bloodtalon Scythemaw"
+
+#: npc:3122
+msgid "Bloodtalon Taillasher"
+msgstr "Bloodtalon Taillasher"
+
+#: npc:20196
+msgid "Bloodthirsty Marshfang"
+msgstr "Bloodthirsty Marshfang"
+
+#: npc:16926
+msgid "Bonechewer War Wolf"
+msgstr "Bonechewer War Wolf"
+
+#: npc:18470
+msgid "Bonelasher"
+msgstr "Bonelasher"
+
+#: npc:4688
+msgid "Bonepaw Hyena"
+msgstr "Bonepaw Hyena"
+
+#: npc:5983
+msgid "Bonepicker"
+msgstr "Bonepicker"
+
+#: npc:16972
+msgid "Bonestripper Buzzard"
+msgstr "Bonestripper Buzzard"
+
+#: npc:16973
+msgid "Bonestripper Vulture"
+msgstr "Bonestripper Vulture"
+
+#: npc:2954
+msgid "Bristleback Battleboar"
+msgstr "Bristleback Battleboar"
+
+#: npc:2850
+msgid "Broken Tooth"
+msgstr "Broken Tooth"
+
+#: npc:17345
+msgid "Brown Bear"
+msgstr "Brown Bear"
+
+#: npc:2830
+msgid "Buzzard"
+msgstr "Buzzard"
+
+#: npc:16900
+msgid "Captive Ravager Hatchling"
+msgstr "Captive Ravager Hatchling"
+
+#: npc:4695
+msgid "Carrion Horror"
+msgstr "Carrion Horror"
+
+#: npc:1821
+msgid "Carrion Lurker"
+msgstr "Carrion Lurker"
+
+#: npc:949
+msgid "Carrion Recluse"
+msgstr "Carrion Recluse"
+
+#: npc:1809
+msgid "Carrion Vulture"
+msgstr "Carrion Vulture"
+
+#: npc:8933
+msgid "Cave Creeper"
+msgstr "Cave Creeper"
+
+#: npc:4040
+msgid "Cave Stalker"
+msgstr "Cave Stalker"
+
+#: npc:22044
+msgid "Cavern Crawler"
+msgstr "Cavern Crawler"
+
+#: npc:616
 msgid "Chatter"
 msgstr "Chatter"
 
+#: npc:8301
+msgid "Clack the Reaver"
+msgstr "Clack the Reaver"
+
+#: npc:3812
+msgid "Clattering Crawler"
+msgstr "Clattering Crawler"
+
+#: npc:3125
+msgid "Clattering Scorpid"
+msgstr "Clattering Scorpid"
+
+#: npc:7078
+msgid "Cleft Scorpid"
+msgstr "Cleft Scorpid"
+
+#: npc:1184
+msgid "Cliff Lurker"
+msgstr "Cliff Lurker"
+
+#: npc:4117
+msgid "Cloud Serpent"
+msgstr "Cloud Serpent"
+
+#: npc:19428
+msgid "Cobalt Serpent"
+msgstr "Cobalt Serpent"
+
+#: npc:21128
+msgid "Coilfang Ray"
+msgstr "Coilfang Ray"
+
+#: npc:19784
 msgid "Coilskar Cobra"
 msgstr "Coilskar Cobra"
 
+#: npc:16170
+msgid "Coldmist Stalker"
+msgstr "Coldmist Stalker"
+
+#: npc:16171
+msgid "Coldmist Widow"
+msgstr "Coldmist Widow"
+
+#: npc:6352
+msgid "Coralshell Lurker"
+msgstr "Coralshell Lurker"
+
+#: npc:6369
+msgid "Coralshell Tortoise"
+msgstr "Coralshell Tortoise"
+
+#: npc:3227
+msgid "Corrupted Bloodtalon Scythemaw"
+msgstr "Corrupted Bloodtalon Scythemaw"
+
+#: npc:3231
+msgid "Corrupted Dreadmaw Crocolisk"
+msgstr "Corrupted Dreadmaw Crocolisk"
+
+#: npc:3225
+msgid "Corrupted Mottled Boar"
+msgstr "Corrupted Mottled Boar"
+
+#: npc:3226
+msgid "Corrupted Scorpid"
+msgstr "Corrupted Scorpid"
+
+#: npc:3228
+msgid "Corrupted Surf Crawler"
+msgstr "Corrupted Surf Crawler"
+
+#: npc:834
+msgid "Coyote"
+msgstr "Coyote"
+
+#: npc:833
+msgid "Coyote Packleader"
+msgstr "Coyote Packleader"
+
+#: npc:1125
+msgid "Crag Boar"
+msgstr "Crag Boar"
+
+#: npc:2727
+msgid "Crag Coyote"
+msgstr "Crag Coyote"
+
+#: npc:4126
+msgid "Crag Stalker"
+msgstr "Crag Stalker"
+
+#: npc:14223
+msgid "Cranky Benj"
+msgstr "Cranky Benj"
+
+#: npc:6250
+msgid "Crawler"
+msgstr "Crawler"
+
+#: npc:15650
 msgid "Crazed Dragonhawk"
 msgstr "Crazed Dragonhawk"
 
+#: npc:4725
+msgid "Crazed Sandstrider"
+msgstr "Crazed Sandstrider"
+
+#: npc:14279
+msgid "Creepthess"
+msgstr "Creepthess"
+
+#: npc:18241
+msgid "Crusty"
+msgstr "Crusty"
+
+#: npc:22052
+msgid "Daggermaw Blackhide"
+msgstr "Daggermaw Blackhide"
+
+#: npc:20754
+msgid "Daggermaw Devourer"
+msgstr "Daggermaw Devourer"
+
+#: npc:20751
+msgid "Daggermaw Lashtail"
+msgstr "Daggermaw Lashtail"
+
+#: npc:20734
+msgid "Daggermaw Raptor"
+msgstr "Daggermaw Raptor"
+
+#: npc:22255
+msgid "Daggertail Lizard"
+msgstr "Daggertail Lizard"
+
+#: npc:8927
+msgid "Dark Screecher"
+msgstr "Dark Screecher"
+
+#: npc:18033
 msgid "Dark Worg"
 msgstr "Dark Worg"
 
+#: npc:4412
+msgid "Darkfang Creeper"
+msgstr "Darkfang Creeper"
+
+#: npc:4411
+msgid "Darkfang Lurker"
+msgstr "Darkfang Lurker"
+
+#: npc:4413
+msgid "Darkfang Spider"
+msgstr "Darkfang Spider"
+
+#: npc:4414
+msgid "Darkfang Venomspitter"
+msgstr "Darkfang Venomspitter"
+
+#: npc:20615
+msgid "Darkmaw Cub"
+msgstr "Darkmaw Cub"
+
+#: npc:4377
+msgid "Darkmist Hatchling"
+msgstr "Darkmist Hatchling"
+
+#: npc:4378
+msgid "Darkmist Recluse"
+msgstr "Darkmist Recluse"
+
+#: npc:4379
+msgid "Darkmist Silkspinner"
+msgstr "Darkmist Silkspinner"
+
+#: npc:4376
+msgid "Darkmist Spider"
+msgstr "Darkmist Spider"
+
+#: npc:4380
+msgid "Darkmist Widow"
+msgstr "Darkmist Widow"
+
+#: npc:20075 npc:20075
+msgid "Darkwater Crocolisk"
+msgstr "Darkwater Crocolisk"
+
+#: npc:14232
+msgid "Dart"
+msgstr "Dart"
+
+#: npc:7405
+msgid "Deadly Cleft Scorpid"
+msgstr "Deadly Cleft Scorpid"
+
+#: npc:4841
+msgid "Deadmire"
+msgstr "Deadmire"
+
+#: npc:5823
+msgid "Death Flayer"
+msgstr "Death Flayer"
+
+#: npc:14339
+msgid "Death Howl"
+msgstr "Death Howl"
+
+#: npc:17661
+msgid "Deathclaw"
+msgstr "Deathclaw"
+
+#: npc:9695
+msgid "Deathlash Scorpid"
+msgstr "Deathlash Scorpid"
+
+#: npc:22257
+msgid "Deathlash Stinger"
+msgstr "Deathlash Stinger"
+
+#: npc:10077
+msgid "Deathmaw"
+msgstr "Deathmaw"
+
+#: npc:18647
+msgid "Deathskitter"
+msgstr "Deathskitter"
+
+#: npc:769
+msgid "Deathstrike Tarantula"
+msgstr "Deathstrike Tarantula"
+
+#: npc:8926
+msgid "Deep Stinger"
+msgstr "Deep Stinger"
+
+#: npc:4005
+msgid "Deepmoss Creeper"
+msgstr "Deepmoss Creeper"
+
+#: npc:4263
+msgid "Deepmoss Hatchling"
+msgstr "Deepmoss Hatchling"
+
+#: npc:4264
+msgid "Deepmoss Matriarch"
+msgstr "Deepmoss Matriarch"
+
+#: npc:4007
+msgid "Deepmoss Venomspitter"
+msgstr "Deepmoss Venomspitter"
+
+#: npc:4006
+msgid "Deepmoss Webspinner"
+msgstr "Deepmoss Webspinner"
+
+#: npc:6788
+msgid "Den Mother"
+msgstr "Den Mother"
+
+#: npc:21340
+msgid "Detrafila"
+msgstr "Detrafila"
+
+#: npc:5048
+msgid "Deviate Adder"
+msgstr "Deviate Adder"
+
+#: npc:3630
+msgid "Deviate Coiler"
+msgstr "Deviate Coiler"
+
+#: npc:20797
+msgid "Deviate Coiler Hatchling"
+msgstr "Deviate Coiler Hatchling"
+
+#: npc:3632
+msgid "Deviate Creeper"
+msgstr "Deviate Creeper"
+
+#: npc:5053
+msgid "Deviate Crocolisk"
+msgstr "Deviate Crocolisk"
+
+#: npc:5056
+msgid "Deviate Dreadfang"
+msgstr "Deviate Dreadfang"
+
+#: npc:3637
+msgid "Deviate Guardian"
+msgstr "Deviate Guardian"
+
+#: npc:5762
+msgid "Deviate Moccasin"
+msgstr "Deviate Moccasin"
+
+#: npc:3636
+msgid "Deviate Ravager"
+msgstr "Deviate Ravager"
+
+#: npc:3633
+msgid "Deviate Slayer"
+msgstr "Deviate Slayer"
+
+#: npc:3634
+msgid "Deviate Stalker"
+msgstr "Deviate Stalker"
+
+#: npc:3631
+msgid "Deviate Stinglash"
+msgstr "Deviate Stinglash"
+
+#: npc:5756
+msgid "Deviate Venomwing"
+msgstr "Deviate Venomwing"
+
+#: npc:5755
+msgid "Deviate Viper"
+msgstr "Deviate Viper"
+
+#: npc:428
+msgid "Dire Condor"
+msgstr "Dire Condor"
+
+#: npc:3099
+msgid "Dire Mottled Boar"
+msgstr "Dire Mottled Boar"
+
+#: npc:21042
+msgid "Dire Raven"
+msgstr "Dire Raven"
+
+#: npc:17854
+msgid "Dire Wolf"
+msgstr "Dire Wolf"
+
+#: npc:1815
+msgid "Diseased Black Bear"
+msgstr "Diseased Black Bear"
+
+#: npc:1816
+msgid "Diseased Grizzly"
+msgstr "Diseased Grizzly"
+
+#: npc:1817
+msgid "Diseased Wolf"
+msgstr "Diseased Wolf"
+
+#: npc:5865
+msgid "Dishu"
+msgstr "Dishu"
+
+#: npc:18851
+msgid "Dragonhawk Protector"
+msgstr "Dragonhawk Protector"
+
+#: npc:4693
+msgid "Dread Flyer"
+msgstr "Dread Flyer"
+
+#: npc:4694
+msgid "Dread Ripper"
+msgstr "Dread Ripper"
+
+#: npc:4692
+msgid "Dread Swoop"
+msgstr "Dread Swoop"
+
+#: npc:18466
 msgid "Dreadfang Lurker"
 msgstr "Dreadfang Lurker"
 
+#: npc:18467
 msgid "Dreadfang Widow"
 msgstr "Dreadfang Widow"
 
+#: npc:3110
+msgid "Dreadmaw Crocolisk"
+msgstr "Dreadmaw Crocolisk"
+
+#: npc:4341
+msgid "Drywallow Crocolisk"
+msgstr "Drywallow Crocolisk"
+
+#: npc:4345
+msgid "Drywallow Daggermaw"
+msgstr "Drywallow Daggermaw"
+
+#: npc:4343
+msgid "Drywallow Snapper"
+msgstr "Drywallow Snapper"
+
+#: npc:4342
+msgid "Drywallow Vicejaw"
+msgstr "Drywallow Vicejaw"
+
+#: npc:22136
+msgid "Dubu"
+msgstr "Dubu"
+
+#: npc:3121
+msgid "Durotar Tiger"
+msgstr "Durotar Tiger"
+
+#: npc:1512
+msgid "Duskbat"
+msgstr "Duskbat"
+
+#: npc:14430
+msgid "Duskstalker"
+msgstr "Duskstalker"
+
+#: npc:3475
+msgid "Echeyakee"
+msgstr "Echeyakee"
+
+#: npc:20502
+msgid "Eclipsion Dragonhawk"
+msgstr "Eclipsion Dragonhawk"
+
+#: npc:20517
+msgid "Eclipsion Dragonhawk Hatchling"
+msgstr "Eclipsion Dragonhawk Hatchling"
+
+#: npc:3810
+msgid "Elder Ashenvale Bear"
+msgstr "Elder Ashenvale Bear"
+
+#: npc:1186
+msgid "Elder Black Bear"
+msgstr "Elder Black Bear"
+
+#: npc:17348
+msgid "Elder Brown Bear"
+msgstr "Elder Brown Bear"
+
+#: npc:4119
+msgid "Elder Cloud Serpent"
+msgstr "Elder Cloud Serpent"
+
+#: npc:1127
+msgid "Elder Crag Boar"
+msgstr "Elder Crag Boar"
+
+#: npc:2729
+msgid "Elder Crag Coyote"
+msgstr "Elder Crag Coyote"
+
+#: npc:2356
+msgid "Elder Gray Bear"
+msgstr "Elder Gray Bear"
+
+#: npc:2580
+msgid "Elder Mesa Buzzard"
+msgstr "Elder Mesa Buzzard"
+
+#: npc:1557
+msgid "Elder Mistvale Gorilla"
+msgstr "Elder Mistvale Gorilla"
+
+#: npc:2348
+msgid "Elder Moss Creeper"
+msgstr "Elder Moss Creeper"
+
+#: npc:3100
+msgid "Elder Mottled Boar"
+msgstr "Elder Mottled Boar"
+
+#: npc:1192
+msgid "Elder Mountain Boar"
+msgstr "Elder Mountain Boar"
+
+#: npc:2033
+msgid "Elder Nightsaber"
+msgstr "Elder Nightsaber"
+
+#: npc:2957
+msgid "Elder Plainstrider"
+msgstr "Elder Plainstrider"
+
+#: npc:1019
+msgid "Elder Razormaw"
+msgstr "Elder Razormaw"
+
+#: npc:2635
+msgid "Elder Saltwater Crocolisk"
+msgstr "Elder Saltwater Crocolisk"
+
+#: npc:1713
+msgid "Elder Shadowmaw Panther"
+msgstr "Elder Shadowmaw Panther"
+
+#: npc:7445
+msgid "Elder Shardtooth"
+msgstr "Elder Shardtooth"
+
+#: npc:15652
 msgid "Elder Springpaw"
 msgstr "Elder Springpaw"
 
+#: npc:1085
+msgid "Elder Stranglethorn Tiger"
+msgstr "Elder Stranglethorn Tiger"
+
+#: npc:9690
+msgid "Ember Worg"
+msgstr "Ember Worg"
+
+#: npc:3108
+msgid "Encrusted Surf Crawler"
+msgstr "Encrusted Surf Crawler"
+
+#: npc:2233
+msgid "Encrusted Tide Crawler"
+msgstr "Encrusted Tide Crawler"
+
+#: npc:9521
+msgid "Enraged Felbat"
+msgstr "Enraged Felbat"
+
+#: npc:17527
 msgid "Enraged Ravager"
 msgstr "Enraged Ravager"
 
+#: npc:12347
+msgid "Enraged Reef Crawler"
+msgstr "Enraged Reef Crawler"
+
+#: npc:1511
+msgid "Enraged Silverback Gorilla"
+msgstr "Enraged Silverback Gorilla"
+
+#: npc:2275
+msgid "Enraged Stanley"
+msgstr "Enraged Stanley"
+
+#: npc:22120
+msgid "Fathom Sporebat"
+msgstr "Fathom Sporebat"
+
+#: npc:8961
+msgid "Felpaw Ravager"
+msgstr "Felpaw Ravager"
+
+#: npc:8960
+msgid "Felpaw Scavenger"
+msgstr "Felpaw Scavenger"
+
+#: npc:8959
+msgid "Felpaw Wolf"
+msgstr "Felpaw Wolf"
+
+#: npc:21124
+msgid "Felsworn Daggermaw"
+msgstr "Felsworn Daggermaw"
+
+#: npc:21123
 msgid "Felsworn Scalewing"
 msgstr "Felsworn Scalewing"
 
+#: npc:17034
 msgid "Female Kaliri Hatchling"
 msgstr "Female Kaliri Hatchling"
 
+#: npc:17731
+msgid "Fen Ray"
+msgstr "Fen Ray"
+
+#: npc:19459
+msgid "Feng"
+msgstr "Feng"
+
+#: npc:2728
+msgid "Feral Crag Coyote"
+msgstr "Feral Crag Coyote"
+
+#: npc:15649
 msgid "Feral Dragonhawk Hatchling"
 msgstr "Feral Dragonhawk Hatchling"
 
-msgid "Ghamoo-Ra"
-msgstr "Ghamoo-Ra"
+#: npc:2385
+msgid "Feral Mountain Lion"
+msgstr "Feral Mountain Lion"
 
+#: npc:2034
+msgid "Feral Nightsaber"
+msgstr "Feral Nightsaber"
+
+#: npc:1778
+msgid "Ferocious Grizzled Bear"
+msgstr "Ferocious Grizzled Bear"
+
+#: npc:5429
+msgid "Fire Roc"
+msgstr "Fire Roc"
+
+#: npc:9698
+msgid "Firetail Scorpid"
+msgstr "Firetail Scorpid"
+
+#: npc:3035
+msgid "Flatland Cougar"
+msgstr "Flatland Cougar"
+
+#: npc:3566
+msgid "Flatland Prowler"
+msgstr "Flatland Prowler"
+
+#: npc:3246
+msgid "Fleeting Plainstrider"
+msgstr "Fleeting Plainstrider"
+
+#: npc:1109
+msgid "Fleshripper"
+msgstr "Fleshripper"
+
+#: npc:1195
+msgid "Forest Lurker"
+msgstr "Forest Lurker"
+
+#: npc:2350
+msgid "Forest Moss Creeper"
+msgstr "Forest Moss Creeper"
+
+#: npc:30
+msgid "Forest Spider"
+msgstr "Forest Spider"
+
+#: npc:120
+msgid "Forest Stalker"
+msgstr "Forest Stalker"
+
+#: npc:21634 npc:21634
+msgid "Forest Strider"
+msgstr "Forest Strider"
+
+#: npc:2322
+msgid "Foreststrider"
+msgstr "Foreststrider"
+
+#: npc:2321
+msgid "Foreststrider Fledgling"
+msgstr "Foreststrider Fledgling"
+
+#: npc:14965
+msgid "Frenzied Bloodseeker Bat"
+msgstr "Frenzied Bloodseeker Bat"
+
+#: npc:7431
+msgid "Frostsaber"
+msgstr "Frostsaber"
+
+#: npc:7430
+msgid "Frostsaber Cub"
+msgstr "Frostsaber Cub"
+
+#: npc:7433
+msgid "Frostsaber Huntress"
+msgstr "Frostsaber Huntress"
+
+#: npc:7434
+msgid "Frostsaber Pride Watcher"
+msgstr "Frostsaber Pride Watcher"
+
+#: npc:7432
+msgid "Frostsaber Stalker"
+msgstr "Frostsaber Stalker"
+
+#: npc:10981
+msgid "Frostwolf"
+msgstr "Frostwolf"
+
+#: npc:4250
+msgid "Galak Packhound"
+msgstr "Galak Packhound"
+
+#: npc:178449
+msgid "Generic Hunter Pet"
+msgstr "Generic Hunter Pet"
+
+#: npc:4887
+msgid "Ghamoo-ra"
+msgstr "Ghamoo-ra"
+
+#: npc:3619
+msgid "Ghost Saber"
+msgstr "Ghost Saber"
+
+#: npc:16348
 msgid "Ghostclaw Lynx"
 msgstr "Ghostclaw Lynx"
 
+#: npc:16349
 msgid "Ghostclaw Ravager"
 msgstr "Ghostclaw Ravager"
 
+#: npc:3825
+msgid "Ghostpaw Alpha"
+msgstr "Ghostpaw Alpha"
+
+#: npc:3824
+msgid "Ghostpaw Howler"
+msgstr "Ghostpaw Howler"
+
+#: npc:3823
+msgid "Ghostpaw Runner"
+msgstr "Ghostpaw Runner"
+
+#: npc:3811
+msgid "Giant Ashenvale Bear"
+msgstr "Giant Ashenvale Bear"
+
+#: npc:2831
+msgid "Giant Buzzard"
+msgstr "Giant Buzzard"
+
+#: npc:4415
+msgid "Giant Darkfang Spider"
+msgstr "Giant Darkfang Spider"
+
+#: npc:9697
+msgid "Giant Ember Worg"
+msgstr "Giant Ember Worg"
+
+#: npc:2323
+msgid "Giant Foreststrider"
+msgstr "Giant Foreststrider"
+
+#: npc:1797
+msgid "Giant Grizzled Bear"
+msgstr "Giant Grizzled Bear"
+
+#: npc:2349
+msgid "Giant Moss Creeper"
+msgstr "Giant Moss Creeper"
+
+#: npc:2565
+msgid "Giant Plains Creeper"
+msgstr "Giant Plains Creeper"
+
+#: npc:5432
+msgid "Giant Surf Glider"
+msgstr "Giant Surf Glider"
+
+#: npc:2001
+msgid "Giant Webwood Spider"
+msgstr "Giant Webwood Spider"
+
+#: npc:2089
+msgid "Giant Wetlands Crocolisk"
+msgstr "Giant Wetlands Crocolisk"
+
+#: npc:14228
+msgid "Giggler"
+msgstr "Giggler"
+
+#: npc:1994
+msgid "Githyiss the Vile"
+msgstr "Githyiss the Vile"
+
+#: npc:5856
+msgid "Glassweb Spider"
+msgstr "Glassweb Spider"
+
+#: npc:24740
+msgid "Goodie"
+msgstr "Goodie"
+
+#: npc:23873
+msgid "Goreclaw the Ravenous"
+msgstr "Goreclaw the Ravenous"
+
+#: npc:12431
+msgid "Gorefang"
+msgstr "Gorefang"
+
+#: npc:17144
+msgid "Goretooth"
+msgstr "Goretooth"
+
+#: npc:157
+msgid "Goretusk"
+msgstr "Goretusk"
+
+#: npc:2351
+msgid "Gray Bear"
+msgstr "Gray Bear"
+
+#: npc:1922
+msgid "Gray Forest Wolf"
+msgstr "Gray Forest Wolf"
+
+#: npc:547
+msgid "Great Goretusk"
+msgstr "Great Goretusk"
+
+#: npc:1553
+msgid "Greater Duskbat"
+msgstr "Greater Duskbat"
+
+#: npc:8207
+msgid "Greater Firebird"
+msgstr "Greater Firebird"
+
+#: npc:154
+msgid "Greater Fleshripper"
+msgstr "Greater Fleshripper"
+
+#: npc:4539
+msgid "Greater Kraul Bat"
+msgstr "Greater Kraul Bat"
+
+#: npc:5858
+msgid "Greater Lava Spider"
+msgstr "Greater Lava Spider"
+
+#: npc:3244
+msgid "Greater Plainstrider"
+msgstr "Greater Plainstrider"
+
+#: npc:16174
+msgid "Greater Shadowbat"
+msgstr "Greater Shadowbat"
+
+#: npc:19771
+msgid "Greater Snap Dragon"
+msgstr "Greater Snap Dragon"
+
+#: npc:16352
+msgid "Greater Spindleweb"
+msgstr "Greater Spindleweb"
+
+#: npc:18129
+msgid "Greater Sporebat"
+msgstr "Greater Sporebat"
+
+#: npc:505
+msgid "Greater Tarantula"
+msgstr "Greater Tarantula"
+
+#: npc:3249
+msgid "Greater Thunderhawk"
+msgstr "Greater Thunderhawk"
+
+#: npc:17374
+msgid "Greater Timberstrider"
+msgstr "Greater Timberstrider"
+
+#: npc:17129
 msgid "Greater Windroc"
 msgstr "Greater Windroc"
 
+#: npc:569
+msgid "Green Recluse"
+msgstr "Green Recluse"
+
+#: npc:14472
+msgid "Gretheer"
+msgstr "Gretheer"
+
+#: npc:1188
+msgid "Grizzled Black Bear"
+msgstr "Grizzled Black Bear"
+
+#: npc:17347
+msgid "Grizzled Brown Bear"
+msgstr "Grizzled Brown Bear"
+
+#: npc:5272
+msgid "Grizzled Ironfur Bear"
+msgstr "Grizzled Ironfur Bear"
+
+#: npc:2165
+msgid "Grizzled Thistle Bear"
+msgstr "Grizzled Thistle Bear"
+
+#: npc:5260
+msgid "Groddoc Ape"
+msgstr "Groddoc Ape"
+
+#: npc:5264
+msgid "Groddoc Chestpounder"
+msgstr "Groddoc Chestpounder"
+
+#: npc:5262
+msgid "Groddoc Thunderer"
+msgstr "Groddoc Thunderer"
+
+#: npc:21022
+msgid "Grovestalker Lynx"
+msgstr "Grovestalker Lynx"
+
+#: npc:8303
+msgid "Grunter"
+msgstr "Grunter"
+
+#: npc:18257
 msgid "Gutripper"
 msgstr "Gutripper"
 
+#: npc:5291
+msgid "Hakkari Frostwing"
+msgstr "Hakkari Frostwing"
+
+#: npc:8336
+msgid "Hakkari Sapper"
+msgstr "Hakkari Sapper"
+
+#: npc:21724
+msgid "Hawkbane"
+msgstr "Hawkbane"
+
+#: npc:14234
+msgid "Hayoc"
+msgstr "Hayoc"
+
+#: npc:4127
+msgid "Hecklefang Hyena"
+msgstr "Hecklefang Hyena"
+
+#: npc:4129
+msgid "Hecklefang Snarler"
+msgstr "Hecklefang Snarler"
+
+#: npc:4128
+msgid "Hecklefang Stalker"
+msgstr "Hecklefang Stalker"
+
+#: npc:2561
+msgid "Highland Fleshstalker"
+msgstr "Highland Fleshstalker"
+
+#: npc:1016
+msgid "Highland Lashtail"
+msgstr "Highland Lashtail"
+
+#: npc:1015
+msgid "Highland Raptor"
+msgstr "Highland Raptor"
+
+#: npc:1018
+msgid "Highland Razormaw"
+msgstr "Highland Razormaw"
+
+#: npc:1017
+msgid "Highland Scytheclaw"
+msgstr "Highland Scytheclaw"
+
+#: npc:2559
+msgid "Highland Strider"
+msgstr "Highland Strider"
+
+#: npc:2560
+msgid "Highland Thrasher"
+msgstr "Highland Thrasher"
+
+#: npc:2407
+msgid "Hulking Mountain Lion"
+msgstr "Hulking Mountain Lion"
+
+#: npc:5828
+msgid "Humar the Pridelord"
+msgstr "Humar the Pridelord"
+
+#: npc:1196
+msgid "Ice Claw Bear"
+msgstr "Ice Claw Bear"
+
+#: npc:17202
+msgid "Infected Nightstalker Runt"
+msgstr "Infected Nightstalker Runt"
+
+#: npc:8213
+msgid "Ironback"
+msgstr "Ironback"
+
+#: npc:7099
+msgid "Ironbeak Hunter"
+msgstr "Ironbeak Hunter"
+
+#: npc:7097
+msgid "Ironbeak Owl"
+msgstr "Ironbeak Owl"
+
+#: npc:7098
+msgid "Ironbeak Screecher"
+msgstr "Ironbeak Screecher"
+
+#: npc:5268
+msgid "Ironfur Bear"
+msgstr "Ironfur Bear"
+
+#: npc:5274
+msgid "Ironfur Patriarch"
+msgstr "Ironfur Patriarch"
+
+#: npc:18670
+msgid "Ironjaw"
+msgstr "Ironjaw"
+
+#: npc:3257
+msgid "Ishamuhale"
+msgstr "Ishamuhale"
+
+#: npc:2522
+msgid "Jaguero Stalker"
+msgstr "Jaguero Stalker"
+
+#: npc:687
+msgid "Jungle Stalker"
+msgstr "Jungle Stalker"
+
+#: npc:1114
+msgid "Jungle Thunderer"
+msgstr "Jungle Thunderer"
+
+#: npc:1199
+msgid "Juvenile Snow Leopard"
+msgstr "Juvenile Snow Leopard"
+
+#: npc:17035
 msgid "Kaliri Matriarch"
 msgstr "Kaliri Matriarch"
 
+#: npc:17053
 msgid "Kaliri Swooper"
 msgstr "Kaliri Swooper"
 
+#: npc:21468
+msgid "Kaliri Totem"
+msgstr "Kaliri Totem"
+
+#: npc:731
+msgid "King Bangalash"
+msgstr "King Bangalash"
+
+#: npc:4316
+msgid "Kolkar Packhound"
+msgstr "Kolkar Packhound"
+
+#: npc:1516
+msgid "Konda"
+msgstr "Konda"
+
+#: npc:4538
+msgid "Kraul Bat"
+msgstr "Kraul Bat"
+
+#: npc:14476
 msgid "Krellack"
 msgstr "Krellack"
 
+#: npc:3653
 msgid "Kresh"
 msgstr "Kresh"
 
+#: npc:12433
+msgid "Krethis Shadowspinner"
+msgstr "Krethis Shadowspinner"
+
+#: npc:14491
+msgid "Kurmokk"
+msgstr "Kurmokk"
+
+#: npc:977
+msgid "Kurzen War Panther"
+msgstr "Kurzen War Panther"
+
+#: npc:976
+msgid "Kurzen War Tiger"
+msgstr "Kurzen War Tiger"
+
+#: npc:7319
+msgid "Lady Sathrah"
+msgstr "Lady Sathrah"
+
+#: npc:1126
+msgid "Large Crag Boar"
+msgstr "Large Crag Boar"
+
+#: npc:2476
+msgid "Large Loch Crocolisk"
+msgstr "Large Loch Crocolisk"
+
+#: npc:20109
+msgid "Lashh'an Kaliri"
+msgstr "Lashh'an Kaliri"
+
+#: npc:686
+msgid "Lashtail Raptor"
+msgstr "Lashtail Raptor"
+
+#: npc:1111
+msgid "Leech Stalker"
+msgstr "Leech Stalker"
+
+#: npc:1112
+msgid "Leech Widow"
+msgstr "Leech Widow"
+
+#: npc:16355
+msgid "Lesser Scourgebat"
+msgstr "Lesser Scourgebat"
+
+#: npc:21952
+msgid "Lobo"
+msgstr "Lobo"
+
+#: npc:1693
+msgid "Loch Crocolisk"
+msgstr "Loch Crocolisk"
+
+#: npc:119
+msgid "Longsnout"
+msgstr "Longsnout"
+
+#: npc:5287
+msgid "Longtooth Howler"
+msgstr "Longtooth Howler"
+
+#: npc:5286
+msgid "Longtooth Runner"
+msgstr "Longtooth Runner"
+
+#: npc:14268
+msgid "Lord Condar"
+msgstr "Lord Condar"
+
+#: npc:22807
+msgid "Lost Torranche"
+msgstr "Lost Torranche"
+
+#: npc:521
 msgid "Lupos"
 msgstr "Lupos"
 
+#: npc:4662
+msgid "Magram Bonepaw"
+msgstr "Magram Bonepaw"
+
+#: npc:17039
 msgid "Male Kaliri Hatchling"
 msgstr "Male Kaliri Hatchling"
 
+#: npc:1961
+msgid "Mangeclaw"
+msgstr "Mangeclaw"
+
+#: npc:1513
+msgid "Mangy Duskbat"
+msgstr "Mangy Duskbat"
+
+#: npc:1191
+msgid "Mangy Mountain Boar"
+msgstr "Mangy Mountain Boar"
+
+#: npc:2032
+msgid "Mangy Nightsaber"
+msgstr "Mangy Nightsaber"
+
+#: npc:2923
+msgid "Mangy Silvermane"
+msgstr "Mangy Silvermane"
+
+#: npc:525
+msgid "Mangy Wolf"
+msgstr "Mangy Wolf"
+
+#: npc:4660
+msgid "Maraudine Bonepaw"
+msgstr "Maraudine Bonepaw"
+
+#: npc:18130
+msgid "Marshfang Ripper"
+msgstr "Marshfang Ripper"
+
+#: npc:18131
+msgid "Marshfang Slicer"
+msgstr "Marshfang Slicer"
+
+#: npc:22132
+msgid "Mature Cavern Crawler"
+msgstr "Mature Cavern Crawler"
+
+#: npc:3068
 msgid "Mazzranache"
 msgstr "Mazzranache"
 
+#: npc:2579
+msgid "Mesa Buzzard"
+msgstr "Mesa Buzzard"
+
+#: npc:43
+msgid "Mine Spider"
+msgstr "Mine Spider"
+
+#: npc:1781
+msgid "Mist Creeper"
+msgstr "Mist Creeper"
+
+#: npc:10644
+msgid "Mist Howler"
+msgstr "Mist Howler"
+
+#: npc:16353
+msgid "Mistbat"
+msgstr "Mistbat"
+
+#: npc:1108
+msgid "Mistvale Gorilla"
+msgstr "Mistvale Gorilla"
+
+#: npc:14344
 msgid "Mongress"
 msgstr "Mongress"
 
+#: npc:1088
+msgid "Monstrous Crawler"
+msgstr "Monstrous Crawler"
+
+#: npc:8602
+msgid "Monstrous Plaguebat"
+msgstr "Monstrous Plaguebat"
+
+#: npc:2069
+msgid "Moonstalker"
+msgstr "Moonstalker"
+
+#: npc:2071
+msgid "Moonstalker Matriarch"
+msgstr "Moonstalker Matriarch"
+
+#: npc:2070
+msgid "Moonstalker Runt"
+msgstr "Moonstalker Runt"
+
+#: npc:2237
+msgid "Moonstalker Sire"
+msgstr "Moonstalker Sire"
+
+#: npc:1780
+msgid "Moss Stalker"
+msgstr "Moss Stalker"
+
+#: npc:471
+msgid "Mother Fang"
+msgstr "Mother Fang"
+
+#: npc:3098
+msgid "Mottled Boar"
+msgstr "Mottled Boar"
+
+#: npc:4344
+msgid "Mottled Drywallow Crocolisk"
+msgstr "Mottled Drywallow Crocolisk"
+
+#: npc:1020
+msgid "Mottled Raptor"
+msgstr "Mottled Raptor"
+
+#: npc:1023
+msgid "Mottled Razormaw"
+msgstr "Mottled Razormaw"
+
+#: npc:1021
+msgid "Mottled Screecher"
+msgstr "Mottled Screecher"
+
+#: npc:1022
+msgid "Mottled Scytheclaw"
+msgstr "Mottled Scytheclaw"
+
+#: npc:1766
+msgid "Mottled Worg"
+msgstr "Mottled Worg"
+
+#: npc:1190
+msgid "Mountain Boar"
+msgstr "Mountain Boar"
+
+#: npc:1194
+msgid "Mountain Buzzard"
+msgstr "Mountain Buzzard"
+
+#: npc:2961
+msgid "Mountain Cougar"
+msgstr "Mountain Cougar"
+
+#: npc:2406
+msgid "Mountain Lion"
+msgstr "Mountain Lion"
+
+#: npc:3460
+msgid "Mud Crawler"
+msgstr "Mud Crawler"
+
+#: npc:4399
+msgid "Mudrock Borer"
+msgstr "Mudrock Borer"
+
+#: npc:4398
+msgid "Mudrock Burrower"
+msgstr "Mudrock Burrower"
+
+#: npc:4400
+msgid "Mudrock Snapjaw"
+msgstr "Mudrock Snapjaw"
+
+#: npc:4397
+msgid "Mudrock Spikeshell"
+msgstr "Mudrock Spikeshell"
+
+#: npc:4396
+msgid "Mudrock Tortoise"
+msgstr "Mudrock Tortoise"
+
+#: npc:8208
+msgid "Murderous Blisterpaw"
+msgstr "Murderous Blisterpaw"
+
+#: npc:4691
+msgid "Murderous Bonepaw"
+msgstr "Murderous Bonepaw"
+
+#: npc:5224
 msgid "Murk Slitherer"
 msgstr "Murk Slitherer"
 
+#: npc:5225
 msgid "Murk Spitter"
 msgstr "Murk Spitter"
 
+#: npc:17523
+msgid "Myst Leecher"
+msgstr "Myst Leecher"
+
+#: npc:17522
+msgid "Myst Spinner"
+msgstr "Myst Spinner"
+
+#: npc:995
+msgid "Nahr'ek's Pack"
+msgstr "Nahr'ek's Pack"
+
+#: npc:574
 msgid "Naraxis"
 msgstr "Naraxis"
 
+#: npc:4124
+msgid "Needles Cougar"
+msgstr "Needles Cougar"
+
+#: npc:18880
+msgid "Nether Ray"
+msgstr "Nether Ray"
+
+#: npc:20681
+msgid "Nether Skimmer"
+msgstr "Nether Skimmer"
+
+#: npc:23326
+msgid "Nethermine Ravager"
+msgstr "Nethermine Ravager"
+
+#: npc:21901
+msgid "Netherskate"
+msgstr "Netherskate"
+
+#: npc:23501
+msgid "Netherwing Ray"
+msgstr "Netherwing Ray"
+
+#: npc:1688
+msgid "Night Web Matriarch"
+msgstr "Night Web Matriarch"
+
+#: npc:1505
+msgid "Night Web Spider"
+msgstr "Night Web Spider"
+
+#: npc:2042
+msgid "Nightsaber"
+msgstr "Nightsaber"
+
+#: npc:2043
+msgid "Nightsaber Stalker"
+msgstr "Nightsaber Stalker"
+
+#: npc:17203
+msgid "Nightstalker"
+msgstr "Nightstalker"
+
+#: npc:4346
+msgid "Noxious Flayer"
+msgstr "Noxious Flayer"
+
+#: npc:8601
+msgid "Noxious Plaguebat"
+msgstr "Noxious Plaguebat"
+
+#: npc:4347
+msgid "Noxious Reaver"
+msgstr "Noxious Reaver"
+
+#: npc:4348
+msgid "Noxious Shredder"
+msgstr "Noxious Shredder"
+
+#: npc:3461
+msgid "Oasis Snapjaw"
+msgstr "Oasis Snapjaw"
+
+#: npc:1225
+msgid "Ol' Sooty"
+msgstr "Ol' Sooty"
+
+#: npc:8211
+msgid "Old Cliff Jumper"
+msgstr "Old Cliff Jumper"
+
+#: npc:5352
 msgid "Old Grizzlegut"
 msgstr "Old Grizzlegut"
 
+#: npc:12432
+msgid "Old Vicejaw"
+msgstr "Old Vicejaw"
+
+#: npc:14343
+msgid "Olm the Wise"
+msgstr "Olm the Wise"
+
+#: npc:3245
+msgid "Ornery Plainstrider"
+msgstr "Ornery Plainstrider"
+
+#: npc:21015
+msgid "Outland Warp Stalker Black"
+msgstr "Outland Warp Stalker Black"
+
+#: npc:21014
+msgid "Outland Warp Stalker Blue"
+msgstr "Outland Warp Stalker Blue"
+
+#: npc:21012
+msgid "Outland Warp Stalker Green"
+msgstr "Outland Warp Stalker Green"
+
+#: npc:21016
+msgid "Outland Warp Stalker Red"
+msgstr "Outland Warp Stalker Red"
+
+#: npc:21013
+msgid "Outland Warp Stalker Turquoise"
+msgstr "Outland Warp Stalker Turquoise"
+
+#: npc:21017
+msgid "Outland Warp Stalker White"
+msgstr "Outland Warp Stalker White"
+
+#: npc:736
+msgid "Panther"
+msgstr "Panther"
+
+#: npc:4248
+msgid "Pesterhide Hyena"
+msgstr "Pesterhide Hyena"
+
+#: npc:4249
+msgid "Pesterhide Snarler"
+msgstr "Pesterhide Snarler"
+
+#: npc:20039
+msgid "Phoenix-Hawk"
+msgstr "Phoenix-Hawk"
+
+#: npc:20038
+msgid "Phoenix-Hawk Hatchling"
+msgstr "Phoenix-Hawk Hatchling"
+
+#: npc:1824
+msgid "Plague Lurker"
+msgstr "Plague Lurker"
+
+#: npc:8600
+msgid "Plaguebat"
+msgstr "Plaguebat"
+
+#: npc:16117
 msgid "Plagued Swine"
 msgstr "Plagued Swine"
 
+#: npc:1811
+msgid "Plaguewing Vulture"
+msgstr "Plaguewing Vulture"
+
+#: npc:2563
+msgid "Plains Creeper"
+msgstr "Plains Creeper"
+
+#: npc:2955
+msgid "Plainstrider"
+msgstr "Plainstrider"
+
+#: npc:390
+msgid "Porcine Entourage"
+msgstr "Porcine Entourage"
+
+#: npc:2959
+msgid "Prairie Stalker"
+msgstr "Prairie Stalker"
+
+#: npc:2958
+msgid "Prairie Wolf"
+msgstr "Prairie Wolf"
+
+#: npc:2960
+msgid "Prairie Wolf Alpha"
+msgstr "Prairie Wolf Alpha"
+
+#: npc:330
+msgid "Princess"
+msgstr "Princess"
+
+#: npc:118
+msgid "Prowler"
+msgstr "Prowler"
+
+#: npc:3106
+msgid "Pygmy Surf Crawler"
+msgstr "Pygmy Surf Crawler"
+
+#: npc:2231
+msgid "Pygmy Tide Crawler"
+msgstr "Pygmy Tide Crawler"
+
+#: npc:539
+msgid "Pygmy Venom Web Spider"
+msgstr "Pygmy Venom Web Spider"
+
+#: npc:16934
 msgid "Quillfang Ravager"
 msgstr "Quillfang Ravager"
 
+#: npc:19189
 msgid "Quillfang Skitterer"
 msgstr "Quillfang Skitterer"
 
+#: npc:5427
+msgid "Rabid Blisterpaw"
+msgstr "Rabid Blisterpaw"
+
+#: npc:4690
+msgid "Rabid Bonepaw"
+msgstr "Rabid Bonepaw"
+
+#: npc:2730
 msgid "Rabid Crag Coyote"
 msgstr "Rabid Crag Coyote"
 
+#: npc:565
+msgid "Rabid Dire Wolf"
+msgstr "Rabid Dire Wolf"
+
+#: npc:3826
+msgid "Rabid Ghostpaw"
+msgstr "Rabid Ghostpaw"
+
+#: npc:5288
+msgid "Rabid Longtooth"
+msgstr "Rabid Longtooth"
+
+#: npc:7446
+msgid "Rabid Shardtooth"
+msgstr "Rabid Shardtooth"
+
+#: npc:4862
+msgid "Rabid Shrike Bat"
+msgstr "Rabid Shrike Bat"
+
+#: npc:5986
+msgid "Rabid Snickerfang"
+msgstr "Rabid Snickerfang"
+
+#: npc:1509
+msgid "Ragged Scavenger"
+msgstr "Ragged Scavenger"
+
+#: npc:704
+msgid "Ragged Timber Wolf"
+msgstr "Ragged Timber Wolf"
+
+#: npc:705
+msgid "Ragged Young Wolf"
+msgstr "Ragged Young Wolf"
+
+#: npc:4514
+msgid "Raging Agam'ar"
+msgstr "Raging Agam'ar"
+
+#: npc:2236
+msgid "Raging Reef Crawler"
+msgstr "Raging Reef Crawler"
+
+#: npc:10200
+msgid "Rak'shiri"
+msgstr "Rak'shiri"
+
+#: npc:107
+msgid "Raptor"
+msgstr "Raptor"
+
+#: npc:8300
+msgid "Ravage"
+msgstr "Ravage"
+
+#: npc:17620
+msgid "Ravager Ambusher"
+msgstr "Ravager Ambusher"
+
+#: npc:17198
+msgid "Ravager Hatchling"
+msgstr "Ravager Hatchling"
+
+#: npc:17199
 msgid "Ravager Specimen"
 msgstr "Ravager Specimen"
 
+#: npc:21495
+msgid "Raven Vision"
+msgstr "Raven Vision"
+
+#: npc:19770
+msgid "Ravening Snap Dragon"
+msgstr "Ravening Snap Dragon"
+
+#: npc:18220
 msgid "Ravenous Windroc"
 msgstr "Ravenous Windroc"
 
+#: npc:16932
 msgid "Razorfang Hatchling"
 msgstr "Razorfang Hatchling"
 
+#: npc:16933
+msgid "Razorfang Ravager"
+msgstr "Razorfang Ravager"
+
+#: npc:3939
+msgid "Razormane Wolf"
+msgstr "Razormane Wolf"
+
+#: npc:1140
+msgid "Razormaw Matriarch"
+msgstr "Razormaw Matriarch"
+
+#: npc:11372
 msgid "Razzashi Adder"
 msgstr "Razzashi Adder"
 
+#: npc:11370
+msgid "Razzashi Broodwidow"
+msgstr "Razzashi Broodwidow"
+
+#: npc:11373
+msgid "Razzashi Cobra"
+msgstr "Razzashi Cobra"
+
+#: npc:14821
+msgid "Razzashi Raptor"
+msgstr "Razzashi Raptor"
+
+#: npc:11371
 msgid "Razzashi Serpent"
 msgstr "Razzashi Serpent"
 
+#: npc:14532
+msgid "Razzashi Venombrood"
+msgstr "Razzashi Venombrood"
+
+#: npc:2235
+msgid "Reef Crawler"
+msgstr "Reef Crawler"
+
+#: npc:8277
 msgid "Rekk'tilac"
 msgstr "Rekk'tilac"
 
+#: npc:21956
+msgid "Rema"
+msgstr "Rema"
+
+#: npc:10357
+msgid "Ressan the Needler"
+msgstr "Ressan the Needler"
+
+#: npc:2732
+msgid "Ridge Huntress"
+msgstr "Ridge Huntress"
+
+#: npc:2731
+msgid "Ridge Stalker"
+msgstr "Ridge Stalker"
+
+#: npc:2734
+msgid "Ridge Stalker Patriarch"
+msgstr "Ridge Stalker Patriarch"
+
+#: npc:20998
+msgid "Ridgespine Horror"
+msgstr "Ridgespine Horror"
+
+#: npc:20714
+msgid "Ridgespine Stalker"
+msgstr "Ridgespine Stalker"
+
+#: npc:22123
+msgid "Rip-Blade Ravager"
+msgstr "Rip-Blade Ravager"
+
+#: npc:20671
 msgid "Ripfang Lynx"
 msgstr "Ripfang Lynx"
 
+#: npc:19458
+msgid "Ripp"
+msgstr "Ripp"
+
+#: npc:14233
 msgid "Ripscale"
 msgstr "Ripscale"
 
+#: npc:1150
+msgid "River Crocolisk"
+msgstr "River Crocolisk"
+
+#: npc:5428
 msgid "Roc"
 msgstr "Roc"
 
+#: npc:11739
+msgid "Rock Stalker"
+msgstr "Rock Stalker"
+
+#: npc:524
+msgid "Rockhide Boar"
+msgstr "Rockhide Boar"
+
+#: npc:5308
+msgid "Rogue Vale Screecher"
+msgstr "Rogue Vale Screecher"
+
+#: npc:4512
+msgid "Rotting Agam'ar"
+msgstr "Rotting Agam'ar"
+
+#: npc:1810
+msgid "Rotting Condor"
+msgstr "Rotting Condor"
+
+#: npc:18982
+msgid "Sable Jaguar"
+msgstr "Sable Jaguar"
+
+#: npc:4154
+msgid "Salt Flats Scavenger"
+msgstr "Salt Flats Scavenger"
+
+#: npc:4158
+msgid "Salt Flats Vulture"
+msgstr "Salt Flats Vulture"
+
+#: npc:1151
+msgid "Saltwater Crocolisk"
+msgstr "Saltwater Crocolisk"
+
+#: npc:2505
+msgid "Saltwater Snapjaw"
+msgstr "Saltwater Snapjaw"
+
+#: npc:830
+msgid "Sand Crawler"
+msgstr "Sand Crawler"
+
+#: npc:11738
+msgid "Sand Skitterer"
+msgstr "Sand Skitterer"
+
+#: npc:7268
+msgid "Sandfury Guardian"
+msgstr "Sandfury Guardian"
+
+#: npc:4724
+msgid "Sandstrider"
+msgstr "Sandstrider"
+
+#: npc:3281
 msgid "Sarkoth"
 msgstr "Sarkoth"
 
+#: npc:1353
+msgid "Sarltooth"
+msgstr "Sarltooth"
+
+#: npc:5766
+msgid "Savannah Cub"
+msgstr "Savannah Cub"
+
+#: npc:3243
+msgid "Savannah Highmane"
+msgstr "Savannah Highmane"
+
+#: npc:3415
+msgid "Savannah Huntress"
+msgstr "Savannah Huntress"
+
+#: npc:3416
+msgid "Savannah Matriarch"
+msgstr "Savannah Matriarch"
+
+#: npc:3241
+msgid "Savannah Patriarch"
+msgstr "Savannah Patriarch"
+
+#: npc:3425
+msgid "Savannah Prowler"
+msgstr "Savannah Prowler"
+
+#: npc:1082
+msgid "Sawtooth Crocolisk"
+msgstr "Sawtooth Crocolisk"
+
+#: npc:1087
+msgid "Sawtooth Snapper"
+msgstr "Sawtooth Snapper"
+
+#: npc:20749
 msgid "Scalewing Serpent"
 msgstr "Scalewing Serpent"
 
+#: npc:20999
+msgid "Scalewing Soarer"
+msgstr "Scalewing Soarer"
+
+#: npc:10979
+msgid "Scarlet Hound"
+msgstr "Scarlet Hound"
+
+#: npc:4304
+msgid "Scarlet Tracking Hound"
+msgstr "Scarlet Tracking Hound"
+
+#: npc:1689
+msgid "Scarred Crag Boar"
+msgstr "Scarred Crag Boar"
+
+#: npc:9416
+msgid "Scarshield Worg"
+msgstr "Scarshield Worg"
+
+#: npc:21864
 msgid "Scorchshell Pincer"
 msgstr "Scorchshell Pincer"
 
+#: npc:4697
+msgid "Scorpashi Lasher"
+msgstr "Scorpashi Lasher"
+
+#: npc:4696
+msgid "Scorpashi Snapper"
+msgstr "Scorpashi Snapper"
+
+#: npc:4699
+msgid "Scorpashi Venomlash"
+msgstr "Scorpashi Venomlash"
+
+#: npc:22100
 msgid "Scorpid Bonecrawler"
 msgstr "Scorpid Bonecrawler"
 
+#: npc:7803
 msgid "Scorpid Duneburrower"
 msgstr "Scorpid Duneburrower"
 
+#: npc:5424
+msgid "Scorpid Dunestalker"
+msgstr "Scorpid Dunestalker"
+
+#: npc:5422
+msgid "Scorpid Hunter"
+msgstr "Scorpid Hunter"
+
+#: npc:4140
+msgid "Scorpid Reaver"
+msgstr "Scorpid Reaver"
+
+#: npc:5423
+msgid "Scorpid Tail Lasher"
+msgstr "Scorpid Tail Lasher"
+
+#: npc:4139
+msgid "Scorpid Terror"
+msgstr "Scorpid Terror"
+
+#: npc:3124
+msgid "Scorpid Worker"
+msgstr "Scorpid Worker"
+
+#: npc:5989
+msgid "Scorpok Lasher"
+msgstr "Scorpok Lasher"
+
+#: npc:5987
+msgid "Scorpok Snapper"
+msgstr "Scorpok Snapper"
+
+#: npc:5988
+msgid "Scorpok Stinger"
+msgstr "Scorpok Stinger"
+
+#: npc:20634
+msgid "Scythetooth Raptor"
+msgstr "Scythetooth Raptor"
+
+#: npc:831
+msgid "Sea Crawler"
+msgstr "Sea Crawler"
+
+#: npc:5857
+msgid "Searing Lava Spider"
+msgstr "Searing Lava Spider"
+
+#: npc:5430
 msgid "Searing Roc"
 msgstr "Searing Roc"
 
+#: npc:21246
+msgid "Serpentshrine Sporebat"
+msgstr "Serpentshrine Sporebat"
+
+#: npc:3581
+msgid "Sewer Beast"
+msgstr "Sewer Beast"
+
+#: npc:768
+msgid "Shadow Panther"
+msgstr "Shadow Panther"
+
+#: npc:16173
+msgid "Shadowbat"
+msgstr "Shadowbat"
+
+#: npc:2175
+msgid "Shadowclaw"
+msgstr "Shadowclaw"
+
+#: npc:17411
+msgid "Shadowmaw Alpha Transform"
+msgstr "Shadowmaw Alpha Transform"
+
+#: npc:684
+msgid "Shadowmaw Panther"
+msgstr "Shadowmaw Panther"
+
+#: npc:22265
 msgid "Shadowwing Owl"
 msgstr "Shadowwing Owl"
 
+#: npc:14266
+msgid "Shanda the Spinner"
+msgstr "Shanda the Spinner"
+
+#: npc:7444
+msgid "Shardtooth Bear"
+msgstr "Shardtooth Bear"
+
+#: npc:7443
+msgid "Shardtooth Mauler"
+msgstr "Shardtooth Mauler"
+
+#: npc:1216
+msgid "Shore Crawler"
+msgstr "Shore Crawler"
+
+#: npc:4861
+msgid "Shrike Bat"
+msgstr "Shrike Bat"
+
+#: npc:10737
+msgid "Shy-Rotam"
+msgstr "Shy-Rotam"
+
+#: npc:10741
+msgid "Sian-Rotam"
+msgstr "Sian-Rotam"
+
+#: npc:3250
+msgid "Silithid Creeper"
+msgstr "Silithid Creeper"
+
+#: npc:3503
+msgid "Silithid Protector"
+msgstr "Silithid Protector"
+
+#: npc:3252
+msgid "Silithid Swarmer"
+msgstr "Silithid Swarmer"
+
+#: npc:922
+msgid "Silt Crawler"
+msgstr "Silt Crawler"
+
+#: npc:1558
+msgid "Silverback Patriarch"
+msgstr "Silverback Patriarch"
+
+#: npc:2925
+msgid "Silvermane Howler"
+msgstr "Silvermane Howler"
+
+#: npc:2926
+msgid "Silvermane Stalker"
+msgstr "Silvermane Stalker"
+
+#: npc:2924
+msgid "Silvermane Wolf"
+msgstr "Silvermane Wolf"
+
+#: npc:27946
+msgid "Silvermoon Dragonhawk"
+msgstr "Silvermoon Dragonhawk"
+
+#: npc:729
 msgid "Sin'Dall"
 msgstr "Sin'Dall"
 
+#: npc:21804
+msgid "Skettis Kaliri"
+msgstr "Skettis Kaliri"
+
+#: npc:4821
+msgid "Skittering Crustacean"
+msgstr "Skittering Crustacean"
+
+#: npc:756
+msgid "Skullsplitter Panther"
+msgstr "Skullsplitter Panther"
+
+#: npc:758
+msgid "Skullsplitter Tiger"
+msgstr "Skullsplitter Tiger"
+
+#: npc:7376
+msgid "Sky Shadow"
+msgstr "Sky Shadow"
+
+#: npc:2521
+msgid "Skymane Gorilla"
+msgstr "Skymane Gorilla"
+
+#: npc:9694
+msgid "Slavering Ember Worg"
+msgstr "Slavering Ember Worg"
+
+#: npc:3862
+msgid "Slavering Worg"
+msgstr "Slavering Worg"
+
+#: npc:708
+msgid "Small Crag Boar"
+msgstr "Small Crag Boar"
+
+#: npc:2408
+msgid "Snapjaw"
+msgstr "Snapjaw"
+
+#: npc:1152
+msgid "Snapjaw Crocolisk"
+msgstr "Snapjaw Crocolisk"
+
+#: npc:4822
+msgid "Snapping Crustacean"
+msgstr "Snapping Crustacean"
+
+#: npc:5356
+msgid "Snarler"
+msgstr "Snarler"
+
+#: npc:5985
+msgid "Snickerfang Hyena"
+msgstr "Snickerfang Hyena"
+
+#: npc:5829
+msgid "Snort the Heckler"
+msgstr "Snort the Heckler"
+
+#: npc:1201
+msgid "Snow Leopard"
+msgstr "Snow Leopard"
+
+#: npc:1138
+msgid "Snow Tracker Wolf"
+msgstr "Snow Tracker Wolf"
+
+#: npc:11357
+msgid "Son of Hakkar"
+msgstr "Son of Hakkar"
+
+#: npc:858
+msgid "Sorrow Spinner"
+msgstr "Sorrow Spinner"
+
+#: npc:11359
+msgid "Soulflayer"
+msgstr "Soulflayer"
+
+#: npc:2544
+msgid "Southern Sand Crawler"
+msgstr "Southern Sand Crawler"
+
+#: npc:4144
+msgid "Sparkleshell Borer"
+msgstr "Sparkleshell Borer"
+
+#: npc:4143
+msgid "Sparkleshell Snapper"
+msgstr "Sparkleshell Snapper"
+
+#: npc:4142
+msgid "Sparkleshell Tortoise"
+msgstr "Sparkleshell Tortoise"
+
+#: npc:5708
+msgid "Spawn of Hakkar"
+msgstr "Spawn of Hakkar"
+
+#: npc:15041
+msgid "Spawn of Mar'li"
+msgstr "Spawn of Mar'li"
+
+#: npc:16351
+msgid "Spindleweb Lurker"
+msgstr "Spindleweb Lurker"
+
+#: npc:16350
+msgid "Spindleweb Spider"
+msgstr "Spindleweb Spider"
+
+#: npc:3814
+msgid "Spined Crawler"
+msgstr "Spined Crawler"
+
+#: npc:10375
+msgid "Spire Spiderling"
+msgstr "Spire Spiderling"
+
+#: npc:8299
+msgid "Spiteflayer"
+msgstr "Spiteflayer"
+
+#: npc:18128
+msgid "Sporebat"
+msgstr "Sporebat"
+
+#: npc:18280
+msgid "Sporewing"
+msgstr "Sporewing"
+
+#: npc:4950
+msgid "Spot"
+msgstr "Spot"
+
+#: npc:15366
+msgid "Springpaw Cub"
+msgstr "Springpaw Cub"
+
+#: npc:15372
+msgid "Springpaw Lynx"
+msgstr "Springpaw Lynx"
+
+#: npc:15653
+msgid "Springpaw Matriarch"
+msgstr "Springpaw Matriarch"
+
+#: npc:15651
+msgid "Springpaw Stalker"
+msgstr "Springpaw Stalker"
+
+#: npc:10359
 msgid "Sri'skulk"
 msgstr "Sri'skulk"
 
+#: npc:5425
+msgid "Starving Blisterpaw"
+msgstr "Starving Blisterpaw"
+
+#: npc:4689
+msgid "Starving Bonepaw"
+msgstr "Starving Bonepaw"
+
+#: npc:2829
+msgid "Starving Buzzard"
+msgstr "Starving Buzzard"
+
+#: npc:213
+msgid "Starving Dire Wolf"
+msgstr "Starving Dire Wolf"
+
+#: npc:16347
+msgid "Starving Ghostclaw"
+msgstr "Starving Ghostclaw"
+
+#: npc:2384
+msgid "Starving Mountain Lion"
+msgstr "Starving Mountain Lion"
+
+#: npc:5984
+msgid "Starving Snickerfang"
+msgstr "Starving Snickerfang"
+
+#: npc:1133
+msgid "Starving Winter Wolf"
+msgstr "Starving Winter Wolf"
+
+#: npc:14123
+msgid "Steeljaw Snapper"
+msgstr "Steeljaw Snapper"
+
+#: npc:4548
+msgid "Steelsnap"
+msgstr "Steelsnap"
+
+#: npc:13599
+msgid "Stolid Snapjaw"
+msgstr "Stolid Snapjaw"
+
+#: npc:11737
+msgid "Stonelash Flayer"
+msgstr "Stonelash Flayer"
+
+#: npc:11736
+msgid "Stonelash Pincer"
+msgstr "Stonelash Pincer"
+
+#: npc:11735
+msgid "Stonelash Scorpid"
+msgstr "Stonelash Scorpid"
+
+#: npc:113
+msgid "Stonetusk Boar"
+msgstr "Stonetusk Boar"
+
+#: npc:14283
+msgid "Stormpike Owl"
+msgstr "Stormpike Owl"
+
+#: npc:685
+msgid "Stranglethorn Raptor"
+msgstr "Stranglethorn Raptor"
+
+#: npc:682
+msgid "Stranglethorn Tiger"
+msgstr "Stranglethorn Tiger"
+
+#: npc:772
+msgid "Stranglethorn Tigress"
+msgstr "Stranglethorn Tigress"
+
+#: npc:2172
+msgid "Strider Clutchmother"
+msgstr "Strider Clutchmother"
+
+#: npc:1997
+msgid "Strigid Hunter"
+msgstr "Strigid Hunter"
+
+#: npc:1995
+msgid "Strigid Owl"
+msgstr "Strigid Owl"
+
+#: npc:1996
+msgid "Strigid Screecher"
+msgstr "Strigid Screecher"
+
+#: npc:3254
+msgid "Sunscale Lashtail"
+msgstr "Sunscale Lashtail"
+
+#: npc:3255
+msgid "Sunscale Screecher"
+msgstr "Sunscale Screecher"
+
+#: npc:3256
+msgid "Sunscale Scytheclaw"
+msgstr "Sunscale Scytheclaw"
+
+#: npc:3107
+msgid "Surf Crawler"
+msgstr "Surf Crawler"
+
+#: npc:5431
+msgid "Surf Glider"
+msgstr "Surf Glider"
+
+#: npc:767
+msgid "Swamp Jaguar"
+msgstr "Swamp Jaguar"
+
+#: npc:20673
 msgid "Swiftwing Shredder"
 msgstr "Swiftwing Shredder"
 
+#: npc:2970
+msgid "Swoop"
+msgstr "Swoop"
+
+#: npc:1979
+msgid "TEST WOLF (ALPHA FIRST)"
+msgstr "TEST WOLF (ALPHA FIRST)"
+
+#: npc:1980
+msgid "TEST WOLF (ALPHA SECOND)"
+msgstr "TEST WOLF (ALPHA SECOND)"
+
+#: npc:5842
+msgid "Takk the Leaper"
+msgstr "Takk the Leaper"
+
+#: npc:2971
+msgid "Taloned Swoop"
+msgstr "Taloned Swoop"
+
+#: npc:26017
+msgid "Tamable Bat"
+msgstr "Tamable Bat"
+
+#: npc:26020
+msgid "Tamable Boar"
+msgstr "Tamable Boar"
+
+#: npc:26019
+msgid "Tamable Carrion Bird"
+msgstr "Tamable Carrion Bird"
+
+#: npc:26021
+msgid "Tamable Cat"
+msgstr "Tamable Cat"
+
+#: npc:26024
+msgid "Tamable Dragonhawk"
+msgstr "Tamable Dragonhawk"
+
+#: npc:26027
+msgid "Tamable Nether Ray"
+msgstr "Tamable Nether Ray"
+
+#: npc:26028
+msgid "Tamable Owl"
+msgstr "Tamable Owl"
+
+#: npc:26029
+msgid "Tamable Raptor"
+msgstr "Tamable Raptor"
+
+#: npc:26030
+msgid "Tamable Ravager"
+msgstr "Tamable Ravager"
+
+#: npc:26031
+msgid "Tamable Scorpid"
+msgstr "Tamable Scorpid"
+
+#: npc:26032
+msgid "Tamable Serpent"
+msgstr "Tamable Serpent"
+
+#: npc:26033
+msgid "Tamable Spider"
+msgstr "Tamable Spider"
+
+#: npc:26037
+msgid "Tamable Warp Stalker"
+msgstr "Tamable Warp Stalker"
+
+#: npc:26038
+msgid "Tamable Wind Serpent"
+msgstr "Tamable Wind Serpent"
+
+#: npc:26016
+msgid "Tamable Wolf"
+msgstr "Tamable Wolf"
+
+#: npc:24138
+msgid "Tamed Amani Crocolisk"
+msgstr "Tamed Amani Crocolisk"
+
+#: npc:4535
+msgid "Tamed Battleboar"
+msgstr "Tamed Battleboar"
+
+#: npc:4534
+msgid "Tamed Hyena"
+msgstr "Tamed Hyena"
+
+#: npc:442
+msgid "Tarantula"
+msgstr "Tarantula"
+
+#: npc:17236
+msgid "Tcha'kaz"
+msgstr "Tcha'kaz"
+
+#: npc:22005
+msgid "Tem"
+msgstr "Tem"
+
+#: npc:20412
+msgid "Test Gem Tiger"
+msgstr "Test Gem Tiger"
+
+#: npc:17042
+msgid "Test Name 2"
+msgstr "Test Name 2"
+
+#: npc:730
+msgid "Tethis"
+msgstr "Tethis"
+
+#: npc:5807
+msgid "The Rake"
+msgstr "The Rake"
+
+#: npc:2163
+msgid "Thistle Bear"
+msgstr "Thistle Bear"
+
+#: npc:1985
+msgid "Thistle Boar"
+msgstr "Thistle Boar"
+
+#: npc:6789
+msgid "Thistle Cub"
+msgstr "Thistle Cub"
+
+#: npc:19349
 msgid "Thornfang Ravager"
 msgstr "Thornfang Ravager"
 
+#: npc:19350
 msgid "Thornfang Venomspitter"
 msgstr "Thornfang Venomspitter"
 
+#: npc:3424
+msgid "Thunderhawk Cloudscraper"
+msgstr "Thunderhawk Cloudscraper"
+
+#: npc:3247
+msgid "Thunderhawk Hatchling"
+msgstr "Thunderhawk Hatchling"
+
+#: npc:20748
+msgid "Thunderlord Dire Wolf"
+msgstr "Thunderlord Dire Wolf"
+
+#: npc:2232
+msgid "Tide Crawler"
+msgstr "Tide Crawler"
+
+#: npc:1132
+msgid "Timber"
+msgstr "Timber"
+
+#: npc:69
+msgid "Timber Wolf"
+msgstr "Timber Wolf"
+
+#: npc:18476
 msgid "Timber Worg"
 msgstr "Timber Worg"
 
+#: npc:18477
+msgid "Timber Worg Alpha"
+msgstr "Timber Worg Alpha"
+
+#: npc:17373
+msgid "Timberstrider"
+msgstr "Timberstrider"
+
+#: npc:17372
+msgid "Timberstrider Fledgling"
+msgstr "Timberstrider Fledgling"
+
+#: npc:8762
+msgid "Timberweb Recluse"
+msgstr "Timberweb Recluse"
+
+#: npc:17548
+msgid "Tito"
+msgstr "Tito"
+
+#: npc:21515
+msgid "Trachela"
+msgstr "Trachela"
+
+#: npc:6867
+msgid "Tracking Hound"
+msgstr "Tracking Hound"
+
+#: npc:5596
+msgid "Twain Test Prop"
+msgstr "Twain Test Prop"
+
+#: npc:22353
+msgid "Twilight Ridge Worg [PH]"
+msgstr "Twilight Ridge Worg [PH]"
+
+#: npc:4067
+msgid "Twilight Runner"
+msgstr "Twilight Runner"
+
+#: npc:9622
 msgid "U'cha"
 msgstr "U'cha"
 
+#: npc:6585
 msgid "Uhk'loc"
 msgstr "Uhk'loc"
 
+#: npc:6514
+msgid "Un'Goro Gorilla"
+msgstr "Un'Goro Gorilla"
+
+#: npc:6513
+msgid "Un'Goro Stomper"
+msgstr "Un'Goro Stomper"
+
+#: npc:6516
+msgid "Un'Goro Thunderer"
+msgstr "Un'Goro Thunderer"
+
+#: npc:17724
+msgid "Underbat"
+msgstr "Underbat"
+
+#: npc:17736
+msgid "Underbat Swarmer"
+msgstr "Underbat Swarmer"
+
+#: npc:18854
+msgid "Unstable Dragonhawk"
+msgstr "Unstable Dragonhawk"
+
+#: npc:10806
+msgid "Ursius"
+msgstr "Ursius"
+
+#: npc:12037
+msgid "Ursol'lok"
+msgstr "Ursol'lok"
+
+#: npc:5307
+msgid "Vale Screecher"
+msgstr "Vale Screecher"
+
+#: npc:1554
+msgid "Vampiric Duskbat"
+msgstr "Vampiric Duskbat"
+
+#: npc:16354
+msgid "Vampiric Mistbat"
+msgstr "Vampiric Mistbat"
+
+#: npc:17221
+msgid "Vampiric Tracker"
+msgstr "Vampiric Tracker"
+
+#: npc:1822
+msgid "Venom Mist Lurker"
+msgstr "Venom Mist Lurker"
+
+#: npc:217
+msgid "Venom Web Spider"
+msgstr "Venom Web Spider"
+
+#: npc:19785
+msgid "Venomcowl Cobra"
+msgstr "Venomcowl Cobra"
+
+#: npc:7022
 msgid "Venomlash Scorpid"
 msgstr "Venomlash Scorpid"
 
+#: npc:4118
+msgid "Venomous Cloud Serpent"
+msgstr "Venomous Cloud Serpent"
+
+#: npc:3127
+msgid "Venomtail Scorpid"
+msgstr "Venomtail Scorpid"
+
+#: npc:9691
 msgid "Venomtip Scorpid"
 msgstr "Venomtip Scorpid"
 
+#: npc:2354
+msgid "Vicious Gray Bear"
+msgstr "Vicious Gray Bear"
+
+#: npc:1555
+msgid "Vicious Night Web Spider"
+msgstr "Vicious Night Web Spider"
+
+#: npc:3866
+msgid "Vile Bat"
+msgstr "Vile Bat"
+
+#: npc:5937
 msgid "Vile Sting"
 msgstr "Vile Sting"
 
+#: npc:2681
+msgid "Vilebranch Raiding Wolf"
+msgstr "Vilebranch Raiding Wolf"
+
+#: npc:4482
+msgid "Vilebranch Wolf"
+msgstr "Vilebranch Wolf"
+
+#: npc:2680
+msgid "Vilebranch Wolf Pup"
+msgstr "Vilebranch Wolf Pup"
+
+#: npc:462
+msgid "Vultros"
+msgstr "Vultros"
+
+#: npc:18878
+msgid "Warp Beast"
+msgstr "Warp Beast"
+
+#: npc:18884
+msgid "Warp Chaser"
+msgstr "Warp Chaser"
+
+#: npc:18465
+msgid "Warp Hunter"
+msgstr "Warp Hunter"
+
+#: npc:18464
 msgid "Warp Stalker"
 msgstr "Warp Stalker"
 
+#: npc:3472
 msgid "Washte Pawne"
 msgstr "Washte Pawne"
 
+#: npc:6013
 msgid "Wayward Buzzard"
 msgstr "Wayward Buzzard"
 
+#: npc:1998
+msgid "Webwood Lurker"
+msgstr "Webwood Lurker"
+
+#: npc:2000
+msgid "Webwood Silkspinner"
+msgstr "Webwood Silkspinner"
+
+#: npc:1986
+msgid "Webwood Spider"
+msgstr "Webwood Spider"
+
+#: npc:1999
+msgid "Webwood Venomfang"
+msgstr "Webwood Venomfang"
+
+#: npc:1400
+msgid "Wetlands Crocolisk"
+msgstr "Wetlands Crocolisk"
+
+#: npc:3821
+msgid "Wildthorn Lurker"
+msgstr "Wildthorn Lurker"
+
+#: npc:3819
+msgid "Wildthorn Stalker"
+msgstr "Wildthorn Stalker"
+
+#: npc:3820
+msgid "Wildthorn Venomspitter"
+msgstr "Wildthorn Venomspitter"
+
+#: npc:17128
 msgid "Windroc"
 msgstr "Windroc"
 
+#: npc:18996
 msgid "Windroc Hunter"
 msgstr "Windroc Hunter"
 
+#: npc:18963
 msgid "Windroc Huntress"
 msgstr "Windroc Huntress"
 
+#: npc:19055
+msgid "Windroc Matriarch"
+msgstr "Windroc Matriarch"
+
+#: npc:1131
+msgid "Winter Wolf"
+msgstr "Winter Wolf"
+
+#: npc:7455
+msgid "Winterspring Owl"
+msgstr "Winterspring Owl"
+
+#: npc:7456
+msgid "Winterspring Screecher"
+msgstr "Winterspring Screecher"
+
+#: npc:2969
+msgid "Wiry Swoop"
+msgstr "Wiry Swoop"
+
+#: npc:2686
+msgid "Witherbark Broodguard"
+msgstr "Witherbark Broodguard"
+
+#: npc:1185
+msgid "Wood Lurker"
+msgstr "Wood Lurker"
+
+#: npc:1765
 msgid "Worg"
 msgstr "Worg"
 
+#: npc:10581
+msgid "Young Arikara"
+msgstr "Young Arikara"
+
+#: npc:1128
+msgid "Young Black Bear"
+msgstr "Young Black Bear"
+
+#: npc:923
+msgid "Young Black Ravager"
+msgstr "Young Black Ravager"
+
+#: npc:199
+msgid "Young Fleshripper"
+msgstr "Young Fleshripper"
+
+#: npc:822
+msgid "Young Forest Bear"
+msgstr "Young Forest Bear"
+
+#: npc:454
+msgid "Young Goretusk"
+msgstr "Young Goretusk"
+
+#: npc:854
+msgid "Young Jungle Stalker"
+msgstr "Young Jungle Stalker"
+
+#: npc:856
+msgid "Young Lashtail Raptor"
+msgstr "Young Lashtail Raptor"
+
+#: npc:2578
+msgid "Young Mesa Buzzard"
+msgstr "Young Mesa Buzzard"
+
+#: npc:1504
+msgid "Young Night Web Spider"
+msgstr "Young Night Web Spider"
+
+#: npc:2031
+msgid "Young Nightsaber"
+msgstr "Young Nightsaber"
+
+#: npc:683
+msgid "Young Panther"
+msgstr "Young Panther"
+
+#: npc:2234
+msgid "Young Reef Crawler"
+msgstr "Young Reef Crawler"
+
+#: npc:1084
+msgid "Young Sawtooth Crocolisk"
+msgstr "Young Sawtooth Crocolisk"
+
+#: npc:1508
+msgid "Young Scavenger"
+msgstr "Young Scavenger"
+
+#: npc:20387
+msgid "Young Sporebat"
+msgstr "Young Sporebat"
+
+#: npc:855
+msgid "Young Stranglethorn Raptor"
+msgstr "Young Stranglethorn Raptor"
+
+#: npc:681
+msgid "Young Stranglethorn Tiger"
+msgstr "Young Stranglethorn Tiger"
+
+#: npc:1984
+msgid "Young Thistle Boar"
+msgstr "Young Thistle Boar"
+
+#: npc:1417
+msgid "Young Wetlands Crocolisk"
+msgstr "Young Wetlands Crocolisk"
+
+#: npc:299
+msgid "Young Wolf"
+msgstr "Young Wolf"
+
+#: npc:17683
+msgid "Zarakh"
+msgstr "Zarakh"
+
+#: npc:2931
 msgid "Zaricotl"
 msgstr "Zaricotl"
+
+#: npc:15043
+msgid "Zulian Crocolisk"
+msgstr "Zulian Crocolisk"
+
+#: npc:11360
+msgid "Zulian Cub"
+msgstr "Zulian Cub"
+
+#: npc:11365
+msgid "Zulian Panther"
+msgstr "Zulian Panther"
+
+#: npc:15101
+msgid "Zulian Prowler"
+msgstr "Zulian Prowler"
+
+#: npc:15067
+msgid "Zulian Stalker"
+msgstr "Zulian Stalker"
+
+#: npc:166359 npc:166359
+msgid "Zulian Tiger"
+msgstr "Zulian Tiger"
