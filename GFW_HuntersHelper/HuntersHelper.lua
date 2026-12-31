@@ -13,11 +13,13 @@ local ldb = addon:GetModule("HuntersHelperLDB")
 local utils = _G.LibStub("BMUtils")
 ---@type BMUtilsText
 local text_utils = _G.LibStub("BMUtilsText")
-local LibPet = _G['LibPet']
-local PetSpells = _G['PetSpells']
+---@type LibHunterPetInfo
+local LibPet = _G.LibStub('LibHunterPetInfo')
+---@type LibHunterPetSpells
+local PetSpells = _G.LibStub('LibHunterPetSpells')
 local HHSpells = _G['HHSpells']
-
-local ZoneInfo = _G['ZoneInfo']
+---@type ZoneInfo
+local ZoneInfo = _G.LibStub('ZoneInfo')
 local HHZoneLocale = _G['HHZoneLocale']
 _G['HHVersion'] = 'HuntersHelper @project-version@ @game-type@ LibHunterPetInfo '..LibPet.version
 
@@ -516,7 +518,7 @@ function FHH_Find(spellIcon, rankNum) --TODO: Rewrite this
 	end
 	local familyCount = _G.GFWTable.Count(families)
 
-	if familyCount == _G.GFWTable.Count(LibPet.getFamilyNames()) then
+	if familyCount == _G.GFWTable.Count(LibPet.petFamilies()) then
 		families = FHH_ALL_FAMILIES
 	elseif familyCount == 1 then
 		families = families[1]
@@ -583,10 +585,10 @@ function FHH_CurrentZoneLearnableBeasts()
 	end
 	local zoneCritters = {};
 	for petId, petInfo in pairs(pets) do
-		local spells = LibPet.petSkills(petId)
+		local spells = PetSpells.getFamilySpells(petInfo['family'])
 		if spells then
-			for spellIcon, rank in pairs(spells) do
-				if not HHSpells:isSpellKnown(spellIcon, rank) then
+			for _, spell in ipairs(spells) do
+				if not HHSpells:isSpellKnown(spell['icon'], spell['rank']) then
 					table.insert(zoneCritters, petId, petInfo);
 				end
 			end

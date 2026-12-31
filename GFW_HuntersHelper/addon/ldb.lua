@@ -3,6 +3,12 @@ local addonName = ...
 local addon = _G.LibStub("AceAddon-3.0"):GetAddon(addonName)
 ---@type HuntersHelperConfig
 local options = addon:GetModule('HuntersHelperConfig')
+---@type LibHunterPetInfo
+local LibPet = _G.LibStub('LibHunterPetInfo')
+---@type LibHunterPetSpells
+local PetSpells = _G.LibStub('LibHunterPetSpells')
+---@type BMUtilsText
+local text_utils = _G.LibStub('BMUtilsText')
 
 ---@class HuntersHelperLDB
 local ldb = addon:NewModule("HuntersHelperLDB", "AceEvent-3.0")
@@ -75,9 +81,10 @@ function ldb:OnTooltipShow()
             local beastString = LibPet.petLevelString(petInfo)
 
             for spellIcon, rank in GFWTable.PairsByKeys(LibPet.petSkills(petId)) do
-                local spellId, spellName = PetSpells.getSpellFromIcon(spellIcon, rank)
+                local spellId = PetSpells.getSpellFromIcon(spellIcon, rank)
+                local spellName = C_Spell.GetSpellName(spellId)
                 if spellName == nil then
-                    utils:error(('Unable to get spell name for icon %s rank %d id %s'):format(spellIcon, rank, spellId or 'nil'))
+                    text_utils:error(('Unable to get spell name for icon %s rank %d id %s'):format(spellIcon, rank, spellId or 'nil'))
                     spellName = spellIcon
                 end
 

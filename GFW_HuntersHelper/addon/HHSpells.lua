@@ -1,7 +1,12 @@
 _G['HHSpells'] = {}
 local HHSpells = _G['HHSpells']
-local PetSpells = _G['PetSpells']
+---@type LibHunterPetSpells
+local PetSpells = _G.LibStub('LibHunterPetSpells')
 local CurrentPet = _G['CurrentPet']
+---@type LibHunterPetInfo
+local LibPet = _G.LibStub('LibHunterPetInfo')
+local UnitExists = _G.UnitExists
+local UnitLevel = _G.UnitLevel
 
 HHSpells.knownSpells = {}
 
@@ -76,10 +81,9 @@ function HHSpells:buildSpellList(passive)
     listItem.expanded = not FHH_UICollapsedHeaders[listItem.name];
     table.insert(FHH_UIListItems, listItem);
 
-    for spellName, spellId in GFWTable.PairsByKeys(_G['HH_SpellNamesToId']) do
-        local spell = _G['PetSpellProperties'][spellId]
+    for spellId, spell in pairs(PetSpells.getAllSpells(true)) do
         if (spell['passive'] == passive) then
-            listItem = FHH_GenerateListItem(spellName, spell['icon']);
+            listItem = FHH_GenerateListItem(spell['BaseSpellID'], spell['icon']);
             if (listItem) then
                 table.insert(FHH_UIListItems, listItem);
             end
