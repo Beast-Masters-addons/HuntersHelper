@@ -1,4 +1,4 @@
-# Anders Birkenes <datagutten@datagutten.net>, 2027.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
@@ -7,129 +7,286 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "all beast families"
-msgstr "all beast families"
-
-msgid "Show the Hunter"
-msgstr "Show the Hunter"
-
-msgid "Print this helplist."
-msgstr "Print this helplist."
-
+#: GFW_HuntersHelper\addon\options.lua:44
 msgid ""
-"Turn display of beast abilities in tooltips on or off, or make them only "
-"appear if you"
+"To show the Hunter's Helper panel, type /huntershelper (or /hh), cast Beast "
+"Training (from your spellbook, an action bar, a macro, etc), or enable the "
+"minimap button below."
 msgstr ""
-"Turn display of beast abilities in tooltips on or off, or make them only "
-"appear if you"
+"To show the Hunter's Helper panel, type /huntershelper (or /hh), cast Beast "
+"Training (from your spellbook, an action bar, a macro, etc), or enable the "
+"minimap button below."
 
-msgid "Toggle display of the minimap button."
-msgstr "Toggle display of the minimap button."
-
-msgid "Reset to default options and clear all saved data."
-msgstr "Reset to default options and clear all saved data."
-
-msgid "Check current settings."
-msgstr "Check current settings."
-
-msgid "List where beasts with a given ability (e.g. Bite 6) can be found."
-msgstr "List where beasts with a given ability (e.g. Bite 6) can be found."
-
-msgid "Hunter"
-msgstr "Hunter"
-
-msgid "%s is not a known beast ability."
-msgstr "%s is not a known beast ability."
-
-msgid "No info available for %s."
-msgstr "No info available for %s."
-
-msgid "%s is not known to have a rank %s."
-msgstr "%s is not known to have a rank %s."
-
-msgid "%s requires pet level %s."
-msgstr "%s requires pet level %s."
-
-msgid ""
-"%s requires at least pet level %s. (Assumed because it was found on a beast "
-"of this level that you tamed. Open your Beast Training window and Hunter"
-msgstr ""
-"%s requires at least pet level %s. (Assumed because it was found on a beast "
-"of this level that you tamed. Open your Beast Training window and Hunter"
-
-msgid "Type "
-msgstr "Type "
-
-msgid "%s is learnable by %s."
-msgstr "%s is learnable by %s."
-
-msgid "You should already know %s if you"
-msgstr "You should already know %s if you"
-
-msgid ""
-"%s is learned from Pet Trainers (found in most major cities and some towns)"
-msgstr ""
-"%s is learned from Pet Trainers (found in most major cities and some towns)"
-
-msgid "%s can be learned from:"
-msgstr "%s can be learned from:"
-
-msgid "%d beasts with learnable abilities in this zone"
-msgstr "%d beasts with learnable abilities in this zone"
-
-msgid "Rare"
-msgstr "Rare"
-
-msgid "Rare Elite"
-msgstr "Rare Elite"
-
-msgid "Show tamed abilities in beast tooltips"
-msgstr "Show tamed abilities in beast tooltips"
-
-msgid "Minimap button position"
-msgstr "Minimap button position"
-
-msgid "In Hunter"
-msgstr "In Hunter"
-
-msgid "Button position"
-msgstr "Button position"
-
+#: GFW_HuntersHelper\addon\options.lua:49
 msgid "Beast tooltip"
 msgstr "Beast tooltip"
 
-msgid "Pet training dialog"
-msgstr "Pet training dialog"
-
-msgid "Show tooltips detailing ability/rank availability"
-msgstr "Show tooltips detailing ability/rank availability"
-
-msgid "Show minimap button"
-msgstr "Show minimap button"
-
-msgid "Minimap button"
-msgstr "Minimap button"
-
-msgid "Only when playing a hunter"
-msgstr "Only when playing a hunter"
-
-msgid "Only show information in beast tooltips when playing a hunter"
-msgstr "Only show information in beast tooltips when playing a hunter"
-
-msgid "Always show beast list for abilities you already know"
-msgstr "Always show beast list for abilities you already know"
-
+#: GFW_HuntersHelper\addon\options.lua:54
 msgid "Show abilities"
 msgstr "Show abilities"
 
+#: GFW_HuntersHelper\addon\options.lua:55
 msgid "Show learnable and learned abilities in beast tooltips"
 msgstr "Show learnable and learned abilities in beast tooltips"
 
+#: GFW_HuntersHelper\addon\options.lua:61
+msgid "Only when playing a hunter"
+msgstr "Only when playing a hunter"
+
+#: GFW_HuntersHelper\addon\options.lua:65
+msgid "Only show information in beast tooltips when playing a hunter"
+msgstr "Only show information in beast tooltips when playing a hunter"
+
+#: GFW_HuntersHelper\addon\options.lua:76
+msgid "Minimap button"
+msgstr "Minimap button"
+
+#: GFW_HuntersHelper\addon\options.lua:81
+msgid "Show minimap button"
+msgstr "Show minimap button"
+
+#: GFW_HuntersHelper\addon\options.lua:96
+msgid "Button position"
+msgstr "Button position"
+
+#: GFW_HuntersHelper\addon\options.lua:108
+msgid "Pet training dialog"
+msgstr "Pet training dialog"
+
+#: GFW_HuntersHelper\addon\options.lua:114
+msgid "Always show beast list for abilities you already know"
+msgstr "Always show beast list for abilities you already know"
+
+#: GFW_HuntersHelper\addon\options.lua:122
+msgid "Show tooltips detailing ability/rank availability"
+msgstr "Show tooltips detailing ability/rank availability"
+
+#: GFW_HuntersHelper\HuntersHelper.lua:493
+msgid "Hunter's Helper %s error:"
+msgstr "Hunter's Helper %s error:"
+
+#: GFW_HuntersHelper\HuntersHelper.lua:494
+msgid " missing level info for %s. Please open an issue on GitHub"
+msgstr " missing level info for %s. Please open an issue on GitHub"
+
+#: GFW_HuntersHelper\HuntersHelper.lua:516
+msgid "Type %s and a number to get info about that rank."
+msgstr "Type %s and a number to get info about that rank."
+
+#: GFW_HuntersHelper\localization_temp.lua:3
+msgid "all beast families"
+msgstr "all beast families"
+
+#: GFW_HuntersHelper\localization_temp.lua:6
+msgid "Show the Hunter's Helper window."
+msgstr "Show the Hunter's Helper window."
+
+#: GFW_HuntersHelper\localization_temp.lua:7
+msgid "Print this helplist."
+msgstr "Print this helplist."
+
+#: GFW_HuntersHelper\localization_temp.lua:8
 msgid ""
-"To show the Hunter's Helper panel, type /huntershelper (or /hh), cast Beast "
-"Training (from your spellbook, an action bar, a macro, etc), or enable the "
-"minimap button below."
+"Turn display of beast abilities in tooltips on or off, or make them only "
+"appear if you're playing a hunter."
 msgstr ""
-"To show the Hunter's Helper panel, type /huntershelper (or /hh), cast Beast "
-"Training (from your spellbook, an action bar, a macro, etc), or enable the "
-"minimap button below."
+"Turn display of beast abilities in tooltips on or off, or make them only "
+"appear if you're playing a hunter."
+
+#: GFW_HuntersHelper\localization_temp.lua:9
+msgid "Toggle display of the minimap button."
+msgstr "Toggle display of the minimap button."
+
+#: GFW_HuntersHelper\localization_temp.lua:10
+msgid "Reset to default options and clear all saved data."
+msgstr "Reset to default options and clear all saved data."
+
+#: GFW_HuntersHelper\localization_temp.lua:11
+msgid "Check current settings."
+msgstr "Check current settings."
+
+#: GFW_HuntersHelper\localization_temp.lua:12
+msgid "List where beasts with a given ability (e.g. Bite 6) can be found."
+msgstr "List where beasts with a given ability (e.g. Bite 6) can be found."
+
+#: GFW_HuntersHelper\localization_temp.lua:14
+msgid ""
+"Hunter's Helper additions to beast tooltips are enabled, but only when "
+"playing a hunter character."
+msgstr ""
+"Hunter's Helper additions to beast tooltips are enabled, but only when "
+"playing a hunter character."
+
+#: GFW_HuntersHelper\localization_temp.lua:15
+msgid "Hunter's Helper additions to beast tooltips are enabled."
+msgstr "Hunter's Helper additions to beast tooltips are enabled."
+
+#: GFW_HuntersHelper\localization_temp.lua:16
+msgid "Hunter's Helper additions to beast tooltips are disabled."
+msgstr "Hunter's Helper additions to beast tooltips are disabled."
+
+#: GFW_HuntersHelper\localization_temp.lua:17
+msgid ""
+"Hunter's Helper has been reset to default options and all stored data "
+"cleared."
+msgstr ""
+"Hunter's Helper has been reset to default options and all stored data "
+"cleared."
+
+#: GFW_HuntersHelper\localization_temp.lua:19
+msgid "%s is not a known beast ability."
+msgstr "%s is not a known beast ability."
+
+#: GFW_HuntersHelper\localization_temp.lua:20
+msgid "No info available for %s."
+msgstr "No info available for %s."
+
+#: GFW_HuntersHelper\localization_temp.lua:21
+msgid "%s is not known to have a rank %s."
+msgstr "%s is not known to have a rank %s."
+
+#: GFW_HuntersHelper\localization_temp.lua:22
+msgid "%s requires pet level %s."
+msgstr "%s requires pet level %s."
+
+#: GFW_HuntersHelper\localization_temp.lua:23
+msgid ""
+"%s requires at least pet level %s. (Assumed because it was found on a beast "
+"of this level that you tamed. Open your Beast Training window and Hunter's "
+"Helper can collect more accurate information.)"
+msgstr ""
+"%s requires at least pet level %s. (Assumed because it was found on a beast "
+"of this level that you tamed. Open your Beast Training window and Hunter's "
+"Helper can collect more accurate information.)"
+
+#: GFW_HuntersHelper\localization_temp.lua:24
+msgid "Hunter's Helper has info on the following ranks of %s:"
+msgstr "Hunter's Helper has info on the following ranks of %s:"
+
+#: GFW_HuntersHelper\localization_temp.lua:25
+msgid "%s is learnable by %s."
+msgstr "%s is learnable by %s."
+
+#: GFW_HuntersHelper\localization_temp.lua:26
+msgid "You should already know %s if you've learned Beast Training."
+msgstr "You should already know %s if you've learned Beast Training."
+
+#: GFW_HuntersHelper\localization_temp.lua:27
+msgid ""
+"%s is learned from Pet Trainers (found in most major cities and some towns)"
+msgstr ""
+"%s is learned from Pet Trainers (found in most major cities and some towns)"
+
+#: GFW_HuntersHelper\localization_temp.lua:28
+msgid "%s can be learned from:"
+msgstr "%s can be learned from:"
+
+#: GFW_HuntersHelper\localization_temp.lua:30
+msgid "Hunter's Helper %s: can't find any creatures with %s."
+msgstr "Hunter's Helper %s: can't find any creatures with %s."
+
+#: GFW_HuntersHelper\localization_temp.lua:33
+msgid "%d beasts with learnable abilities in this zone"
+msgstr "%d beasts with learnable abilities in this zone"
+
+#: GFW_HuntersHelper\localization_temp.lua:34
+msgid ""
+"Hunter's Helper needs to collect info about what pet abilities you already "
+"know. Please type /hh or open your Beast Training window. (Info on future "
+"abilities will be collected as they are learned.)"
+msgstr ""
+"Hunter's Helper needs to collect info about what pet abilities you already "
+"know. Please type /hh or open your Beast Training window. (Info on future "
+"abilities will be collected as they are learned.)"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:78
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1210
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1216
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1234
+msgid "All Families"
+msgstr "All Families"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:89
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1073
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1074
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1087
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1088
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1095
+msgid "View by Zone"
+msgstr "View by Zone"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:89
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1073
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1074
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1081
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1082
+msgid "View by Ability"
+msgstr "View by Ability"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:687
+msgid "Automatically known upon learning Beast Training."
+msgstr "Automatically known upon learning Beast Training."
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:690
+msgid ""
+"You can't teach this spell to your pet until you learn it yourself by "
+"visiting a Pet Trainer [found in most major cities and some towns]."
+msgstr ""
+"You can't teach this spell to your pet until you learn it yourself by "
+"visiting a Pet Trainer [found in most major cities and some towns]."
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:693
+msgid ""
+"You can't teach this spell to your pet until you learn it yourself by taming"
+" one of the following beasts:"
+msgstr ""
+"You can't teach this spell to your pet until you learn it yourself by taming"
+" one of the following beasts:"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:731
+msgid "Not found on any known beasts"
+msgstr "Not found on any known beasts"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:734
+msgid "Already known; also found on the following beasts:"
+msgstr "Already known; also found on the following beasts:"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:952
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1002
+msgid "Available from Pet Trainer"
+msgstr "Available from Pet Trainer"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:954
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1004
+msgid "Available from Taming"
+msgstr "Available from Taming"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:957
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1007
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1124
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1125
+msgid "Learning from %s"
+msgstr "Learning from %s"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:963
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1013
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1152
+msgid "Can Train %s"
+msgstr "Can Train %s"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:965
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1015
+msgid "%s Can't Learn"
+msgstr "%s Can't Learn"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:967
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1017
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1160
+msgid "%s Can't Learn Yet"
+msgstr "%s Can't Learn Yet"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:969
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1019
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1167
+msgid "%s Already Knows"
+msgstr "%s Already Knows"

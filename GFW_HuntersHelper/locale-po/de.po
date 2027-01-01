@@ -2,31 +2,23 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-05-30 21:47+0200\n"
-"PO-Revision-Date: 2021-05-31 20:44+0200\n"
-"Last-Translator: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2027-01-01 10:24+0100\n"
+"Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
 "Language-Team: \n"
 "Language: de_DE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.4.3\n"
-"X-Poedit-Basepath: ../..\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-Basepath: ../..\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: L;gettext:ngettext\n"
 "X-Poedit-SearchPath-0: GFW_HuntersHelper\n"
 "X-Poedit-SearchPath-1: GFW_HuntersHelperUI\n"
 
-#: GFW_HuntersHelper/HuntersHelper.lua:364
-#, lua-format
-msgid "%d beast with learnable abilities in this zone"
-msgid_plural "%d beasts with learnable abilities in this zone"
-msgstr[0] "%d bestie mit lernfähigen Fähigkeiten in dieser Zone"
-msgstr[1] "%d bestien mit lernfähigen Fähigkeiten in dieser Zone"
-
-#. TRANSLATORS: Informational text on the top of the settings panel
-#: GFW_HuntersHelper/addon/options.lua:41
+#: GFW_HuntersHelper\addon\options.lua:44
 #, fuzzy
 msgid ""
 "To show the Hunter's Helper panel, type /huntershelper (or /hh), cast Beast "
@@ -37,38 +29,35 @@ msgstr ""
 "ein, werfen Sie Beast Training (aus Ihrem Zauberbuch, einer Aktionsleiste, "
 "einem Makro usw.) oder aktivieren Sie die Minimap-Schaltfläche unten."
 
-#. TRANSLATORS: Header label for beast tooltip settings
-#: GFW_HuntersHelper/addon/options.lua:47
+#: GFW_HuntersHelper\addon\options.lua:49
 msgid "Beast tooltip"
 msgstr ""
 
-#: GFW_HuntersHelper/addon/options.lua:52
+#: GFW_HuntersHelper\addon\options.lua:54
 msgid "Show abilities"
 msgstr ""
 
-#: GFW_HuntersHelper/addon/options.lua:53
+#: GFW_HuntersHelper\addon\options.lua:55
 msgid "Show learnable and learned abilities in beast tooltips"
 msgstr ""
 
-#: GFW_HuntersHelper/addon/options.lua:59
+#: GFW_HuntersHelper\addon\options.lua:61
 msgid "Only when playing a hunter"
 msgstr ""
 
-#: GFW_HuntersHelper/addon/options.lua:60
+#: GFW_HuntersHelper\addon\options.lua:65
 msgid "Only show information in beast tooltips when playing a hunter"
 msgstr ""
 
-#. TRANSLATORS: Header label for minimap button options
-#: GFW_HuntersHelper/addon/options.lua:75
+#: GFW_HuntersHelper\addon\options.lua:76
 msgid "Minimap button"
 msgstr ""
 
-#: GFW_HuntersHelper/addon/options.lua:80
+#: GFW_HuntersHelper\addon\options.lua:81
 msgid "Show minimap button"
 msgstr ""
 
-#. TRANSLATORS: Minimap button position
-#: GFW_HuntersHelper/addon/options.lua:88
+#: GFW_HuntersHelper\addon\options.lua:96
 msgid "Button position"
 msgstr ""
 
@@ -81,75 +70,188 @@ msgstr ""
 msgid "Always show beast list for abilities you already know"
 msgstr ""
 
-#: GFW_HuntersHelper/addon/options.lua:112
+#: GFW_HuntersHelper\addon\options.lua:122
 msgid "Show tooltips detailing ability/rank availability"
 msgstr ""
 
-#: GFW_HuntersHelperUI/HuntersHelperUI.lua:65
-#: GFW_HuntersHelperUI/Localization.lua:13
+#: GFW_HuntersHelper\HuntersHelper.lua:493
+msgid "Hunter's Helper %s error:"
+msgstr ""
+
+#: GFW_HuntersHelper\HuntersHelper.lua:494
+msgid " missing level info for %s. Please open an issue on GitHub"
+msgstr ""
+
+#: GFW_HuntersHelper\HuntersHelper.lua:516
+msgid "Type %s and a number to get info about that rank."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:3
+#, fuzzy
+msgid "all beast families"
+msgstr "Alle Familien"
+
+#: GFW_HuntersHelper\localization_temp.lua:6
+msgid "Show the Hunter's Helper window."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:7
+msgid "Print this helplist."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:8
+msgid ""
+"Turn display of beast abilities in tooltips on or off, or make them only "
+"appear if you're playing a hunter."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:9
+msgid "Toggle display of the minimap button."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:10
+msgid "Reset to default options and clear all saved data."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:11
+msgid "Check current settings."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:12
+msgid "List where beasts with a given ability (e.g. Bite 6) can be found."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:14
+msgid ""
+"Hunter's Helper additions to beast tooltips are enabled, but only when "
+"playing a hunter character."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:15
+msgid "Hunter's Helper additions to beast tooltips are enabled."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:16
+msgid "Hunter's Helper additions to beast tooltips are disabled."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:17
+msgid ""
+"Hunter's Helper has been reset to default options and all stored data "
+"cleared."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:19
+msgid "%s is not a known beast ability."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:20
+msgid "No info available for %s."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:21
+msgid "%s is not known to have a rank %s."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:22
+msgid "%s requires pet level %s."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:23
+msgid ""
+"%s requires at least pet level %s. (Assumed because it was found on a beast "
+"of this level that you tamed. Open your Beast Training window and Hunter's "
+"Helper can collect more accurate information.)"
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:24
+msgid "Hunter's Helper has info on the following ranks of %s:"
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:25
+msgid "%s is learnable by %s."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:26
+#, fuzzy
+msgid "You should already know %s if you've learned Beast Training."
+msgstr "Automatisch bekannt beim Erlernen von Beast Training."
+
+#: GFW_HuntersHelper\localization_temp.lua:27
+#, fuzzy
+msgid ""
+"%s is learned from Pet Trainers (found in most major cities and some towns)"
+msgstr ""
+"Du kannst deinem Haustier diesen Zauber nicht beibringen, bis du ihn selbst "
+"erfährst, indem du einen Haustiertrainer besucht (in den meisten größeren "
+"Städten und einigen Städten)."
+
+#: GFW_HuntersHelper\localization_temp.lua:28
+#, fuzzy
+msgid "%s can be learned from:"
+msgstr "Kann erlernt werden durch: "
+
+#: GFW_HuntersHelper\localization_temp.lua:30
+msgid "Hunter's Helper %s: can't find any creatures with %s."
+msgstr ""
+
+#: GFW_HuntersHelper\localization_temp.lua:33
+#, fuzzy
+#| msgid "%d beast with learnable abilities in this zone"
+#| msgid_plural "%d beasts with learnable abilities in this zone"
+msgid "%d beasts with learnable abilities in this zone"
+msgstr "%d bestie mit lernfähigen Fähigkeiten in dieser Zone"
+
+#: GFW_HuntersHelper\localization_temp.lua:34
+msgid ""
+"Hunter's Helper needs to collect info about what pet abilities you already "
+"know. Please type /hh or open your Beast Training window. (Info on future "
+"abilities will be collected as they are learned.)"
+msgstr ""
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:78
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1210
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1216
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1234
 #, fuzzy
 msgid "All Families"
 msgstr "Alle Familien"
 
-#: GFW_HuntersHelperUI/HuntersHelperUI.lua:76
-#: GFW_HuntersHelperUI/HuntersHelperUI.lua:1057
-#: GFW_HuntersHelperUI/Localization.lua:10
-#, fuzzy
-msgid "View by Ability"
-msgstr "Ansicht nach Fähigkeit"
-
-#: GFW_HuntersHelperUI/HuntersHelperUI.lua:718
-#, fuzzy
-msgid "Not found on any known beasts"
-msgstr "Nicht auf bekannten Tieren gefunden"
-
-#: GFW_HuntersHelperUI/HuntersHelperUI.lua:721
-#: GFW_HuntersHelperUI/Localization.lua:30
-#, fuzzy
-msgid "Already known; also found on the following beasts:"
-msgstr "Bereits bekannt; auch auf den folgenden Tieren gefunden:"
-
-#: GFW_HuntersHelperUI/Localization.lua:11
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:89
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1073
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1074
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1087
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1088
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1095
 #, fuzzy
 msgid "View by Zone"
 msgstr "Ansicht nach Zone"
 
-#: GFW_HuntersHelperUI/Localization.lua:18
-#, fuzzy, lua-format
-msgid "Learning from %s"
-msgstr "Von %s lernen"
-
-#: GFW_HuntersHelperUI/Localization.lua:19
-#, fuzzy, lua-format
-msgid "%s Can't Learn Yet"
-msgstr "%s kann noch nicht lernen"
-
-#: GFW_HuntersHelperUI/Localization.lua:20
-#, fuzzy, lua-format
-msgid "%s Can't Learn"
-msgstr "%s kann nicht lernen"
-
-#: GFW_HuntersHelperUI/Localization.lua:21
-#, fuzzy, lua-format
-msgid "Can Train %s"
-msgstr "Kann %s trainieren"
-
-#: GFW_HuntersHelperUI/Localization.lua:22
-#, fuzzy, lua-format
-msgid "%s Already Knows"
-msgstr "%s weiß schon"
-
-#: GFW_HuntersHelperUI/Localization.lua:24
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:89
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1073
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1074
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1081
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1082
 #, fuzzy
-msgid "Available from Pet Trainer"
-msgstr "Erhältlich bei Pet Trainer"
+msgid "View by Ability"
+msgstr "Ansicht nach Fähigkeit"
 
-#: GFW_HuntersHelperUI/Localization.lua:25
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:687
 #, fuzzy
-msgid "Available from Taming"
-msgstr "Erhältlich bei Taming"
+msgid "Automatically known upon learning Beast Training."
+msgstr "Automatisch bekannt beim Erlernen von Beast Training."
 
-#: GFW_HuntersHelperUI/Localization.lua:26
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:690
+#, fuzzy
+msgid ""
+"You can't teach this spell to your pet until you learn it yourself by "
+"visiting a Pet Trainer [found in most major cities and some towns]."
+msgstr ""
+"Du kannst deinem Haustier diesen Zauber nicht beibringen, bis du ihn selbst "
+"erfährst, indem du einen Haustiertrainer besucht (in den meisten größeren "
+"Städten und einigen Städten)."
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:693
 #, fuzzy
 msgid ""
 "You can't teach this spell to your pet until you learn it yourself by taming "
@@ -158,37 +260,71 @@ msgstr ""
 "Du kannst deinem Haustier diesen Zauber nicht beibringen, bis du ihn selbst "
 "erfährst, indem du eines der folgenden Tiere zähst:"
 
-#: GFW_HuntersHelperUI/Localization.lua:27
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:731
 #, fuzzy
-msgid ""
-"You can't teach this spell to your pet until you learn it yourself by "
-"visiting a Pet Trainer (found in most major cities and some towns)."
-msgstr ""
-"Du kannst deinem Haustier diesen Zauber nicht beibringen, bis du ihn selbst "
-"erfährst, indem du einen Haustiertrainer besucht (in den meisten größeren "
-"Städten und einigen Städten)."
+msgid "Not found on any known beasts"
+msgstr "Nicht auf bekannten Tieren gefunden"
 
-#: GFW_HuntersHelperUI/Localization.lua:28
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:734
 #, fuzzy
-msgid "Automatically known upon learning Beast Training."
-msgstr "Automatisch bekannt beim Erlernen von Beast Training."
+msgid "Already known; also found on the following beasts:"
+msgstr "Bereits bekannt; auch auf den folgenden Tieren gefunden:"
 
-#: GFW_HuntersHelperUI/Localization.lua:29
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:952
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1002
 #, fuzzy
-msgid "Not found on any known beasts."
-msgstr "Nicht auf irgendwelchen bekannten Bestien gefunden."
+msgid "Available from Pet Trainer"
+msgstr "Erhältlich bei Pet Trainer"
 
-#: GFW_HuntersHelperUI/Localization.lua:32
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:954
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1004
 #, fuzzy
-msgid "Options..."
-msgstr "Optionen..."
+msgid "Available from Taming"
+msgstr "Erhältlich bei Taming"
 
-#: GFW_HuntersHelperUI/Localization.lua:34
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:957
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1007
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1124
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1125
 #, fuzzy
-msgid "Can be learned by: "
-msgstr "Kann erlernt werden durch: "
+msgid "Learning from %s"
+msgstr "Von %s lernen"
 
-#: GFW_HuntersHelperUI/Localization.lua:35
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:963
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1013
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1152
 #, fuzzy
-msgid "Can be learned by all beast families."
-msgstr "Kann von allen Tierfamilien gelernt werden."
+msgid "Can Train %s"
+msgstr "Kann %s trainieren"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:965
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1015
+#, fuzzy
+msgid "%s Can't Learn"
+msgstr "%s kann nicht lernen"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:967
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1017
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1160
+#, fuzzy
+msgid "%s Can't Learn Yet"
+msgstr "%s kann noch nicht lernen"
+
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:969
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1019
+#: GFW_HuntersHelperUI\HuntersHelperUI.lua:1167
+#, fuzzy
+msgid "%s Already Knows"
+msgstr "%s weiß schon"
+
+#, fuzzy
+#~ msgid "Not found on any known beasts."
+#~ msgstr "Nicht auf irgendwelchen bekannten Bestien gefunden."
+
+#, fuzzy
+#~ msgid "Options..."
+#~ msgstr "Optionen..."
+
+#, fuzzy
+#~ msgid "Can be learned by all beast families."
+#~ msgstr "Kann von allen Tierfamilien gelernt werden."
