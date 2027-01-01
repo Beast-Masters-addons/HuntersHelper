@@ -1,11 +1,12 @@
 # LibreTranslate <noreply-mt-libretranslate@weblate.org>, 2027.
+# Anders Birkenes <datagutten@datagutten.net>, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: 2027-01-01 15:48+0000\n"
-"Last-Translator: LibreTranslate <noreply-mt-libretranslate@weblate.org>\n"
+"Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
 "Language-Team: German <https://weblate.quadduo.net/projects/fizzwidget-"
 "hunters-helper/fizzwidget-hunters-helper-main/de/>\n"
 "Language: de\n"
@@ -33,7 +34,7 @@ msgstr ""
 
 #: GFW_HuntersHelper\addon\options.lua:49
 msgid "Beast tooltip"
-msgstr ""
+msgstr "Wildtier-Tooltip"
 
 #: GFW_HuntersHelper\addon\options.lua:54
 msgid "Show abilities"
@@ -53,36 +54,40 @@ msgstr ""
 
 #: GFW_HuntersHelper\addon\options.lua:76
 msgid "Minimap button"
-msgstr ""
+msgstr "Minimap-Button"
 
 #: GFW_HuntersHelper\addon\options.lua:81
 msgid "Show minimap button"
-msgstr ""
+msgstr "Minimap-Button anzeigen"
 
 #: GFW_HuntersHelper\addon\options.lua:96
+#, fuzzy
 msgid "Button position"
-msgstr ""
+msgstr "Schaltflächenposition"
 
 #. TRANSLATORS: Header label for GUI options
 #: GFW_HuntersHelper/addon/options.lua:98
 msgid "Pet training dialog"
-msgstr ""
+msgstr "Wildtierausbildung Dialog"
 
 #: GFW_HuntersHelper/addon/options.lua:104
+#, fuzzy
 msgid "Always show beast list for abilities you already know"
-msgstr ""
+msgstr "Zeigen Sie immer Bestienliste für Fähigkeiten, die Sie bereits kennen"
 
 #: GFW_HuntersHelper\addon\options.lua:122
+#, fuzzy
 msgid "Show tooltips detailing ability/rank availability"
-msgstr ""
+msgstr "Zeigen Sie Tooltips, die die Fähigkeit / Rangverfügbarkeit angeben"
 
 #: GFW_HuntersHelper\HuntersHelper.lua:493
 msgid "Hunter's Helper %s error:"
-msgstr ""
+msgstr "Hunter's Helper %s Fehler:"
 
 #: GFW_HuntersHelper\HuntersHelper.lua:494
+#, fuzzy
 msgid " missing level info for %s. Please open an issue on GitHub"
-msgstr ""
+msgstr " Fehlende Level-Informationen für %s. Bitte eröffne ein GitHub-Issue."
 
 #: GFW_HuntersHelper\HuntersHelper.lua:516
 msgid "Type %s and a number to get info about that rank."
@@ -134,14 +139,18 @@ msgid "Hunter's Helper additions to beast tooltips are enabled."
 msgstr ""
 
 #: GFW_HuntersHelper\localization_temp.lua:16
+#, fuzzy
 msgid "Hunter's Helper additions to beast tooltips are disabled."
-msgstr ""
+msgstr "Hunter's Helper-Ergänzungen zu Tier-Tooltips sind deaktiviert."
 
 #: GFW_HuntersHelper\localization_temp.lua:17
+#, fuzzy
 msgid ""
 "Hunter's Helper has been reset to default options and all stored data "
 "cleared."
 msgstr ""
+"Hunter's Helper wurde auf Standardoptionen zurückgesetzt und alle "
+"gespeicherten Daten gelöscht."
 
 #: GFW_HuntersHelper\localization_temp.lua:19
 msgid "%s is not a known beast ability."
