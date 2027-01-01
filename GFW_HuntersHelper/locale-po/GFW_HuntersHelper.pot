@@ -1,4 +1,4 @@
-#
+# Anders Birkenes <datagutten@datagutten.net>, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
@@ -89,23 +89,11 @@ msgstr "To show the Hunter"
 msgid "Show tamed abilities in beast tooltips"
 msgstr "Show tamed abilities in beast tooltips"
 
-msgid "Only when playing a hunter"
-msgstr "Only when playing a hunter"
-
-msgid "Show minimap button"
-msgstr "Show minimap button"
-
 msgid "Minimap button position"
 msgstr "Minimap button position"
 
 msgid "In Hunter"
 msgstr "In Hunter"
-
-msgid "Always show beast list for abilities you already know"
-msgstr "Always show beast list for abilities you already know"
-
-msgid "Show tooltips detailing ability/rank availability"
-msgstr "Show tooltips detailing ability/rank availability"
 
 msgid "Button position"
 msgstr "Button position"
