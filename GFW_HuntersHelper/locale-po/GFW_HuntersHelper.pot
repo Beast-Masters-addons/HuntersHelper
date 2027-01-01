@@ -83,9 +83,6 @@ msgstr "Rare"
 msgid "Rare Elite"
 msgstr "Rare Elite"
 
-msgid "To show the Hunter"
-msgstr "To show the Hunter"
-
 msgid "Show tamed abilities in beast tooltips"
 msgstr "Show tamed abilities in beast tooltips"
 
