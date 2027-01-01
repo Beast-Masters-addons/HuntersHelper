@@ -1,10 +1,11 @@
 # admin <weblate@quadduo.net>, 2026.
+# Anders Birkenes <datagutten@datagutten.net>, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-31 13:02+0000\n"
-"Last-Translator: admin <weblate@quadduo.net>\n"
+"PO-Revision-Date: 2027-01-01 15:48+0000\n"
+"Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
 "Language-Team: German <https://weblate.quadduo.net/projects/fizzwidget-"
 "hunters-helper/beastnames/de/>\n"
 "Language: de\n"
@@ -861,7 +862,7 @@ msgid "Panther"
 msgstr "Panther"
 
 msgid "Bhag'Thera"
-msgstr ""
+msgstr "Bhag'Thera"
 
 msgid "Verheeren"
 msgstr ""
