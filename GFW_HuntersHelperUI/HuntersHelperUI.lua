@@ -3,14 +3,17 @@
 -- $Id: HuntersHelperUI.lua @project-revision@ @project-date-iso@
 ------------------------------------------------------
 
-local PetSpells = _G['PetSpells']
+---@type HuntersHelper
+local addon = _G.LibStub("AceAddon-3.0"):GetAddon("GFW_HuntersHelper")
+local ui = addon:NewModule("UI")
+---@type HHUtils
+local utils = addon:GetModule("Utils")
+
 local HHSpells = _G['HHSpells']
 ---@type LibHunterPetSpells
 local PetSpells = _G.LibStub('LibHunterPetSpells')
 ---@type LibHunterPetCurrentPet
 local CurrentPet = _G.LibStub('LibHunterPetCurrentPet')
----@type BMUtils
-local utils = _G.LibStub('BM-utils-1', 5)
 ---@type LibHunterPetInfo
 local LibPet = _G.LibStub('LibHunterPetInfo')
 ---@type HHZoneLocale
@@ -836,7 +839,7 @@ function FHH_UIShowPetSpells(listItem)
 
 			local buttonName = detailItem:GetName();
 			local nameText = getglobal(buttonName.."Name");
-			nameText:SetText(FHH_SpellDescription(spellName, rank, true));
+			nameText:SetText(utils:spellDescription(spellId, true));
 			if (HHSpells:isSpellKnown(spellIcon, rank)) then
 				nameText:SetTextColor(GRAY_FONT_COLOR.r, GRAY_FONT_COLOR.g, GRAY_FONT_COLOR.b);
 			else
