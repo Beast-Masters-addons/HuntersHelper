@@ -1,5 +1,8 @@
-_G['HHZoneLocale'] = {}
-local HHZoneLocale = _G['HHZoneLocale']
+local addonName = ...
+---@type HuntersHelper
+local addon = _G.LibStub("AceAddon-3.0"):GetAddon(addonName)
+---@class HHZoneLocale
+local HHZoneLocale = addon:NewModule("HHZoneLocale", "AceConsole-3.0")
 
 local SubZone = _G.LibStub("LibBabble-SubZone-3.0")
 HHZoneLocale.babble_table = SubZone:GetLookupTable()

@@ -20,7 +20,8 @@ local PetSpells = _G.LibStub('LibHunterPetSpells')
 local HHSpells = _G['HHSpells']
 ---@type ZoneInfo
 local ZoneInfo = _G.LibStub('ZoneInfo')
-local HHZoneLocale = _G['HHZoneLocale']
+---@type HHZoneLocale
+local HHZoneLocale = addon:GetModule('HHZoneLocale')
 _G['HHVersion'] = 'HuntersHelper @project-version@ @game-type@ LibHunterPetInfo '..LibPet.version
 
 -- Saved configuration & info
