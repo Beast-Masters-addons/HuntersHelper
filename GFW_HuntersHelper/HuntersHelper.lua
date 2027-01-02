@@ -9,8 +9,10 @@ local addon = _G.LibStub("AceAddon-3.0"):GetAddon(addonName)
 local config = addon:GetModule("HuntersHelperConfig")
 ---@type HuntersHelperLDB
 local ldb = addon:GetModule("HuntersHelperLDB")
+---@type HHUtils
+local utils = addon:GetModule("Utils")
 ---@type BMUtils
-local utils = _G.LibStub("BMUtils")
+local bm_utils = _G.LibStub("BMUtils")
 ---@type BMUtilsText
 local text_utils = _G.LibStub("BMUtilsText")
 ---@type LibHunterPetInfo
@@ -283,7 +285,7 @@ function FHH_ShowUI()
 		if (loadable and realClass == "HUNTER" and UnitLevel("player") >= 10) then
 			-- find Beast Training and cast it if we can
 			-- this shows our UI and lets it get info from Craft APIs / substitute for the Training window
-			utils.CastSpellById(5149)
+			bm_utils.CastSpellById(5149)
 			return true
 		end
 	end
@@ -309,42 +311,8 @@ end
 
 function FHH_MinimapButtonTooltip()
 	GameTooltip:SetText(addon.name .. " " .. addon.version);
-	
-	local zoneCritters = FHH_CurrentZoneLearnableBeasts();
-	local zoneCrittersCount = GFWTable.Count(zoneCritters)
-	local color;
-	if (zoneCrittersCount > 0) then
-		color = HIGHLIGHT_FONT_COLOR;
-		--GameTooltip:AddLine(format(FHH_NUM_BEASTS_IN_ZONE, zoneCrittersCount), color.r, color.g, color.b);
-		GameTooltip:AddLine(FHH_NUM_BEASTS_IN_ZONE:format(zoneCrittersCount), color.r, color.g, color.b);
-
-		for petId, petInfo in pairs(zoneCritters) do
-			local beastString = LibPet.petLevelString(petInfo)
-
-			for spellIcon, rank in GFWTable.PairsByKeys(LibPet.petSkills(petId)) do
-				local spellId, spellName = PetSpells.getSpellFromIcon(spellIcon, rank)
-				if spellName == nil then
-					text_utils.error(('Unable to get spell name for icon %s rank %d id %s'):format(spellIcon, rank, spellId or 'nil'))
-					spellName = spellIcon
-				end
-
-				local spellColor;
-				if HHSpells:isSpellKnown(spellIcon, rank) then
-					spellColor = GRAY_FONT_COLOR;
-				else
-					spellColor = GREEN_FONT_COLOR;
-				end
-				GameTooltip:AddDoubleLine(beastString, FHH_SpellDescription(spellName, rank, true),
-					color.r, color.g, color.b, spellColor.r, spellColor.g, spellColor.b);
-				beastString = " ";
-			end
-		end
-	else
-		color = GRAY_FONT_COLOR;
-		GameTooltip:AddLine(format(FHH_NUM_BEASTS_IN_ZONE, 0), color.r, color.g, color.b);
-	end
+	utils:beastsTooltip(GameTooltip)
 	GameTooltip:Show();
-	
 end
 
 local function tooltipIsBeastLore()

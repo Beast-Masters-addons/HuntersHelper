@@ -9,6 +9,8 @@ local LibPet = _G.LibStub('LibHunterPetInfo')
 local PetSpells = _G.LibStub('LibHunterPetSpells')
 ---@type BMUtilsText
 local text_utils = _G.LibStub('BMUtilsText')
+---@type HHUtils
+local utils = addon:GetModule("Utils")
 
 ---@class HuntersHelperLDB
 local ldb = addon:NewModule("HuntersHelperLDB", "AceEvent-3.0")
@@ -69,40 +71,9 @@ function ldb:OnEnable()
     self.icon:Show(addon.name)
 end
 
-function ldb:OnTooltipShow()
-    self:AddLine(addon.name .. " " .. addon.version)
-    local zoneCritters = FHH_CurrentZoneLearnableBeasts();
-    local zoneCrittersCount = GFWTable.Count(zoneCritters)
-    local color;
-    if (zoneCrittersCount > 0) then
-        color = HIGHLIGHT_FONT_COLOR;
-        self:AddLine(FHH_NUM_BEASTS_IN_ZONE:format(zoneCrittersCount), color.r, color.g, color.b);
-        for petId, petInfo in pairs(zoneCritters) do
-            local beastString = LibPet.petLevelString(petInfo)
-
-            for spellIcon, rank in GFWTable.PairsByKeys(LibPet.petSkills(petId)) do
-                local spellId = PetSpells.getSpellFromIcon(spellIcon, rank)
-                local spellName = C_Spell.GetSpellName(spellId)
-                if spellName == nil then
-                    text_utils:error(('Unable to get spell name for icon %s rank %d id %s'):format(spellIcon, rank, spellId or 'nil'))
-                    spellName = spellIcon
-                end
-
-                local spellColor;
-                if HHSpells:isSpellKnown(spellIcon, rank) then
-                    spellColor = GRAY_FONT_COLOR;
-                else
-                    spellColor = GREEN_FONT_COLOR;
-                end
-                self:AddDoubleLine(beastString, FHH_SpellDescription(spellName, rank, true),
-                        color.r, color.g, color.b, spellColor.r, spellColor.g, spellColor.b);
-                beastString = " ";
-            end
-        end
-    else
-        color = GRAY_FONT_COLOR;
-        self:AddLine(format(FHH_NUM_BEASTS_IN_ZONE, 0), color.r, color.g, color.b);
-    end
+function ldb.OnTooltipShow(tooltip)
+    tooltip:AddLine(addon.name .. " " .. addon.version)
+    utils:beastsTooltip(tooltip)
 end
 
 function ldb:OnClick(button)
