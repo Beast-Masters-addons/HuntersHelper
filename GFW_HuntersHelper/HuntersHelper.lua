@@ -19,6 +19,8 @@ local text_utils = _G.LibStub("BMUtilsText")
 local LibPet = _G.LibStub('LibHunterPetInfo')
 ---@type LibHunterPetSpells
 local PetSpells = _G.LibStub('LibHunterPetSpells')
+---@type LibHunterPetTraining
+local training = _G.LibStub("LibHunterPetTraining")
 ---@type HHSpells
 local HHSpells = addon:GetModule("HHSpells")
 ---@type ZoneInfo
@@ -81,11 +83,6 @@ function FHH_OnEvent(self, event, ...)
 		if (realClass == "HUNTER") then
 			-- only do stuff related to taming and checking hunter spells if you're a hunter.
 			self:RegisterEvent("UNIT_NAME_UPDATE");
-			if _G.WOW_PROJECT_ID ~= _G.WOW_PROJECT_CAMELOT then
-				self:RegisterEvent("CRAFT_SHOW");
-				self:RegisterEvent("CRAFT_UPDATE");
-				self:RegisterEvent("CRAFT_CLOSE");
-			end
 			self:RegisterEvent("CHAT_MSG_SYSTEM");
 		end
 		self:UnregisterEvent("ADDON_LOADED");
@@ -124,36 +121,6 @@ function FHH_OnEvent(self, event, ...)
 			--GFWUtils.Print(event..": checking newly tamed pet");
 			FHH_State.TamingCritter = nil;
 			FHH_State.TamingType = nil;
-		end
-
-	elseif ( event == "CRAFT_SHOW" and not BT_Version) then
-
-		local _, _, _, _, loadable, _, _ = C_AddOns.GetAddOnInfo("GFW_HuntersHelperUI");
-		if (loadable and CraftIsPetTraining()) then
-			if (not C_AddOns.IsAddOnLoaded("GFW_HuntersHelperUI")) then
-				UIParentLoadAddOn("GFW_HuntersHelperUI");
-			end
-			FHH_HideCraftFrame(self);
-			FHH_ScanCraftFrame();
-			HHSpells:scanCraftFrame()
-			ShowUIPanel(FHH_UI); --TODO: Do not call this in combat
-			FHH_ReplacingCraftFrame = true;
-		else
-			FHH_RestoreCraftFrame();
-			FHH_ReplacingCraftFrame = nil;
-		end
-
-	elseif ( event == "CRAFT_UPDATE" ) then
-
-		if (CraftIsPetTraining()) then
-			FHH_ScanCraftFrame();
-			HHSpells:scanCraftFrame()
-		end
-
-	elseif ( event == "CRAFT_CLOSE" and FHH_ReplacingCraftFrame) then
-
-		if (C_AddOns.IsAddOnLoaded("GFW_HuntersHelperUI")) then
-			HideUIPanel(FHH_UI);
 		end
 
 	elseif ( event == "CHAT_MSG_SYSTEM" ) then
@@ -239,8 +206,7 @@ function FHH_ChatCommandHandler(msg)
 		_G.HunterPetHelper.db:ResetProfile();
 		GFWUtils.Print(FHH_STATUS_RESET);
 
-		if (CraftIsPetTraining()) then
-			FHH_ScanCraftFrame();
+		if (training:isPetTraining()) then
 			HHSpells:scanCraftFrame()
 		else
 			GFWUtils.Print(FHH_NEED_SPELL_INFO);
