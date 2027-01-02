@@ -6,6 +6,7 @@ ignore:
   - tests
   - "*.po"
   - "*.mo"
+  - "*.pot"
 
 externals:
   libs/BM-utils:
