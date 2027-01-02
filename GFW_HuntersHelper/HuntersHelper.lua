@@ -309,23 +309,24 @@ function FHH_ModifyTooltip(unit)
 	end
 
 	-- look up the list of abilities we think this critter has
-	local abilitiesList = LibPet.petSkills(creepId)
+	local abilitiesList = LibPet.petSpells(creepId)
 
 	if (abilitiesList and _G.GFWTable.Count(abilitiesList) > 0) then
 		-- build textual description from that list (with color coding if you're a hunter)
 		local coloredList = {};
 		local _, myClass = UnitClass("player");
-		for spellIcon, rankNum in pairs(abilitiesList) do
-			local spellId, spellName = PetSpells.getSpellFromIcon(spellIcon, rankNum)
+		for _, spellId in ipairs(abilitiesList) do
+			--local spellId, spellName = PetSpells.getSpellFromIcon(spellIcon, rankNum)
+			local spell = PetSpells.getSpellInfo(spellId)
 
 			if (myClass == "HUNTER") then
-				if (HHSpells:isSpellKnown(spellIcon, rankNum) ~= nil) then
-					table.insert(coloredList, GRAY_FONT_COLOR_CODE..FHH_SpellDescription(spellName, rankNum)..FONT_COLOR_CODE_CLOSE);
+				if (HHSpells:isSpellKnown(spell['icon'], spell['rank']) ~= nil) then
+					table.insert(coloredList,GRAY_FONT_COLOR:WrapTextInColorCode(utils:spellDescription(spellId)))
 				else
-					table.insert(coloredList, GREEN_FONT_COLOR_CODE..FHH_SpellDescription(spellName, rankNum)..FONT_COLOR_CODE_CLOSE);
+					table.insert(coloredList,GREEN_FONT_COLOR:WrapTextInColorCode(utils:spellDescription(spellId)))
 				end
 			else
-				table.insert(coloredList, FHH_SpellDescription(spellName, rankNum));
+				table.insert(coloredList, utils:spellDescription(spellId))
 			end
 		end
 		local abilitiesText = table.concat(coloredList, ", ");
