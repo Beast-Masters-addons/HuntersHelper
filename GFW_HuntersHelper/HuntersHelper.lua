@@ -440,9 +440,10 @@ end
 
 function FHH_Find(spellIcon, rankNum) --TODO: Rewrite this
 	rankNum = tonumber(rankNum);
-	local spellInfo = PetSpells.getSpellPropertiesByIcon(spellIcon, rankNum or 1)
+	local spellId = PetSpells.getSpellFromIcon(spellIcon, rankNum or 1)
+	local spellInfo = PetSpells.getSpellInfo(spellId)
 	local niceSpellName = _G.GetSpellInfo(spellInfo['id'])
-	local isTrainer = PetSpells.getSkillSource(spellIcon) == 'trainer'
+	local isTrainer = PetSpells.getSpellSource(spellIcon) == 'trainer'
 
 	if (rankNum) then
 		if (not spellInfo) then
@@ -691,7 +692,7 @@ function FHH_SpellDescriptions(spellList)
 end
 
 function FHH_SpellHasLearnableBeasts(spellIcon, spellRank)
-	local source = PetSpells.getSkillSource(spellIcon, spellRank)
+	local source = PetSpells.getSpellSources(spellIcon, spellRank)
 	if (source == 'trainer') then
 		return false
 	elseif type(source) == 'table' then
@@ -706,9 +707,9 @@ function FHH_SpellHasLearnableBeasts(spellIcon, spellRank)
 end
 
 function FHH_GetSpellBeastCount(spellIcon, spellRank)
-	local source = PetSpells.getSkillSource(spellIcon, spellRank)
-	if type(source) == 'table' then
-		return #PetSpells.getSkillSource(spellIcon, spellRank)
+	local sources = PetSpells.getSpellSources(spellIcon, spellRank)
+	if type(sources) == 'table' then
+		return #sources
 	else
 		return 0
 	end

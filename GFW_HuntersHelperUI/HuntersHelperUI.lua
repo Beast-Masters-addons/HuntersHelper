@@ -167,21 +167,22 @@ function FHH_UIUpdateList()
 
 				if zonePets ~= nil then
 					for petId, petInfo in pairs(zonePets) do
+						---@class ListItem
 						local listItem = {};
 						listItem.name = petInfo['name'];
 						listItem.petInfo = petInfo
-						listItem.petSpells = LibPet.petSkills(petId)
+						listItem.petSpells = LibPet.petSpells(petId)
 
 						-- start by assuming every critter has known spells, then check each spell...
 						-- Check pet spells to determine if the pet has available spells
 						listItem.status = "used";
 						if listItem.petSpells ~= nil then
-							for spellIcon, rank in pairs(listItem.petSpells) do
-								if (not HHSpells:isSpellKnown(spellIcon, rank)) then
+							for _, spellId in ipairs(listItem.petSpells) do
+								local spell = PetSpells.getSpellInfo(spellId)
+								if (not HHSpells:isSpellKnown(spell['icon'], spell['rank'])) then
 									-- and mark it available if we have that rank
 									listItem.status = "available";
 								else
-									local spell = PetSpells.getSpellPropertiesByIcon(spellIcon, rank)
 									-- or unavailable if we're too low level for that rank
 									if (spell['level'] > _G.UnitLevel("player")) then
 										listItem.status = "unavailable";
@@ -510,7 +511,7 @@ function FHH_UISetSelection(id, rank)
 					if (isHunterPet) then
 						-- select highest trainable rank
 						for i, spellId in ipairs(ranks) do
-							local spellInfo = PetSpells.getSpellProperties(spellId)
+							local spellInfo = PetSpells.getSpellInfo(spellId)
 							if (spellInfo['level'] <= UnitLevel("pet")) then
 								if HHSpells:isSpellKnown(listItem.id, i) then
 									rank = i;
@@ -522,7 +523,7 @@ function FHH_UISetSelection(id, rank)
 					else
 						-- select highest available rank
 						for i, spellId in ipairs(ranks) do
-							local spellInfo = PetSpells.getSpellProperties(spellId)
+							local spellInfo = PetSpells.getSpellInfo(spellId)
 							if (spellInfo['level'] <= UnitLevel("player")) then
 								if HHSpells:isSpellKnown(listItem.id, i) then
 									rank = i;
@@ -546,7 +547,7 @@ function FHH_UISetSelection(id, rank)
 				FHH_UIHideRanksBar();
 			end
 			FHH_UIShowSpellDetail(listItem.baseSpellId, rank);
-			FHH_UIShowSpellPets(listItem.id, rank);
+			FHH_UIShowSpellPets(listItem.baseSpellId, rank);
 		end
 	else
 		FHH_UIDetail:Hide();
@@ -608,6 +609,7 @@ end
 function FHH_UIShowSpellDetail(baseSpellId, rank)
 	local spell = PetSpells.getSpellRank(baseSpellId, rank)
 	local spellCraftInfo = HHSpells:isSpellKnown(spell['icon'], rank)
+	local spellIcon = spell['icon']
 	FHH_UIDetailScrollFrame:SetVerticalScroll(0);
 
 	FHH_UIDetailIcon.spell = spell['SpellID']
@@ -677,7 +679,7 @@ function FHH_UIShowSpellDetail(baseSpellId, rank)
 	elseif (spellIcon == "ability_physical_taunt" and (rank == 1 or rank == 2)) then
 		FHH_UIDetailDescription:SetText(FHH_UI_GROWL_INNATE);
 		FHH_UIDetailDescription:SetTextColor(NORMAL_FONT_COLOR.r, NORMAL_FONT_COLOR.g, NORMAL_FONT_COLOR.b);
-	elseif (spell['source']=='trainer') then
+	elseif (PetSpells.getSpellSources(spell['SpellID']) == 'trainer') then
 		FHH_UIDetailDescription:SetText(FHH_UI_GO_LEARN_TRAINER);
 		FHH_UIDetailDescription:SetTextColor(NORMAL_FONT_COLOR.r, NORMAL_FONT_COLOR.g, NORMAL_FONT_COLOR.b);
 	else
@@ -686,9 +688,9 @@ function FHH_UIShowSpellDetail(baseSpellId, rank)
 	end
 end
 
-function FHH_UIShowSpellPets(spellIcon, rank)
+function FHH_UIShowSpellPets(baseSpellId, rank)
 	--@debug@
-	print(('Show pets for %s rank %s'):format(spellIcon, rank))
+	print(('Show pets for %s rank %s'):format(baseSpellId, rank))
 	--@end-debug@
 	local detailNum = 0;
 	local lastLeftDetail;
@@ -706,18 +708,18 @@ function FHH_UIShowSpellPets(spellIcon, rank)
 
 	FHH_UIDetailNoDetailsText:Hide();
 	local reportZones = {};
-	--local craftIndex = FHH_UICraftIndexForSpell(spellIcon, rank);
-	local spellInfo = PetSpells.getSpellPropertiesByIcon(spellIcon, rank)
-	local craftInfo = HHSpells:isSpellKnown(spellIcon, rank)
+	local spellInfo = PetSpells.getSpellRank(baseSpellId, rank)
+	local sources = PetSpells.getSpellSources(spellInfo["SpellID"])
+	local craftInfo = HHSpells:isSpellKnown(spellInfo["icon"], rank)
 	local craftIndex
 	local isSpellKnown = craftInfo ~= nil
 	if craftInfo ~= nil then
 		craftIndex = craftInfo['craftIndex']
 	end
 
-	if spellInfo['source'] ~= 'trainer' then
+	if sources ~= 'trainer' then
 		if not isSpellKnown or (isSpellKnown and _G['HuntersHelperDB'].show_known) then
-			reportZones = FHH_GenerateFindReport(spellInfo['id'], 1000);
+			reportZones = FHH_GenerateFindReport(spellInfo["SpellID"], 1000);
 			if (#reportZones == 0) then
 				FHH_UIDetailNoDetailsText:SetText(FHH_UI_UNKNOWN_RANK);
 				FHH_UIDetailNoDetailsText:Show();
@@ -800,9 +802,11 @@ function FHH_UIShowPetDetail(listItem)
 	end
 
 	local diet = LibPet.getDietStrings(familyInfo['id'])
-	FHH_UIDetailDescription:SetText(string.format(PET_DIET_TEMPLATE, table.concat(diet, ", ")));
+	FHH_UIDetailDescription:SetText(string.format(_G.PET_DIET_TEMPLATE, table.concat(diet, ", ")));
 end
 
+---FHH_UIShowPetSpells
+---@param listItem ListItem
 function FHH_UIShowPetSpells(listItem)
 	local petInfo = listItem.petInfo
 	local detailNum = 0;
@@ -819,8 +823,7 @@ function FHH_UIShowPetSpells(listItem)
 		button:ClearAllPoints();
 	end
 
-	for spellIcon, rank in pairs(listItem.petSpells) do
-		local spellId = PetSpells.getSpellFromIcon(spellIcon, rank)
+	for _, spellId in ipairs(listItem.petSpells) do
 		local spellInfo = PetSpells.getSpellInfo(spellId)
 		local spellName = C_Spell.GetSpellName(spellId)
 
@@ -841,11 +844,11 @@ function FHH_UIShowPetSpells(listItem)
 			local buttonName = detailItem:GetName();
 			local nameText = getglobal(buttonName.."Name");
 			nameText:SetText(utils:spellDescription(spellId, true));
-			if (HHSpells:isSpellKnown(spellIcon, rank)) then
+			if (HHSpells:isSpellKnown(spellInfo['icon'], spellInfo['rank'])) then
 				nameText:SetTextColor(GRAY_FONT_COLOR.r, GRAY_FONT_COLOR.g, GRAY_FONT_COLOR.b);
 			else
 				local requiredLevel = spellInfo['level']
-				if (type(requiredLevel) == "table" and requiredLevel[rank] > UnitLevel("player")) then
+				if (type(requiredLevel) == "table" and requiredLevel[spellInfo['rank']] > UnitLevel("player")) then
 					nameText:SetTextColor(0.9, 0, 0);
 				elseif (type(requiredLevel) == "number" and requiredLevel > UnitLevel("player")) then
 					nameText:SetTextColor(0.9, 0, 0);
@@ -859,7 +862,7 @@ function FHH_UIShowPetSpells(listItem)
 			local levelText = getglobal(buttonName.."Count");
 			levelText:SetText("");
 
-			detailItem.spellIcon = spellIcon
+			detailItem.spellIcon = spellInfo['icon']
 			detailItem.spellInfo = spellInfo
 			detailItem.rank = rank;
 			detailItem:Show();
@@ -938,7 +941,7 @@ function FHH_UIListButton_OnEnter(self)
 			HIGHLIGHT_FONT_COLOR.r, HIGHLIGHT_FONT_COLOR.g, HIGHLIGHT_FONT_COLOR.b);
 
 		if (self.status == "available") then
-			local spellSource = PetSpells.getSkillSource(self.id)
+			local spellSource = PetSpells.getSpellSources(self.id)
 			if (spellSource == 'trainer') then
 				GameTooltip:AddLine(FHH_UI_AVAILABLE_TRAINER);
 			else
@@ -989,7 +992,7 @@ function FHH_UIRankButton_OnEnter(self)
 			GRAY_FONT_COLOR.r, GRAY_FONT_COLOR.g, GRAY_FONT_COLOR.b);
 
 		if (self.status == "available") then
-			if (PetSpells.getSkillSource(self.spell) == 'trainer') then
+			if (PetSpells.getSpellSources(self.spell) == 'trainer') then
 				GameTooltip:AddLine(FHH_UI_AVAILABLE_TRAINER);
 			else
 				GameTooltip:AddLine(FHH_UI_AVAILABLE_TAME);
