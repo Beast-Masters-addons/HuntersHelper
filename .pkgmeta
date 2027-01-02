@@ -4,6 +4,7 @@ ignore:
   - scripts
   - FrameXML
   - tests
+  - locale-po
   - "*.po"
   - "*.mo"
   - "*.pot"
