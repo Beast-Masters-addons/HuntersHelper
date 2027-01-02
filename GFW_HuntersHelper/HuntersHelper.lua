@@ -381,18 +381,6 @@ function FHH_ModifyTooltip(unit)
 
 end
 
-function FHH_ScanCraftFrame()
-	if (not CraftFrame or not CraftFrame:IsVisible()) then return; end
-
-	ldb:updateCount()
-	if (FHH_UI and FHH_UI:IsVisible()) then
-		FHH_UIUpdateList();
-		FHH_UIUpdateDisplayList();
-		FHH_UISetSelection(FHH_UIListSelectionIndex, FHH_UISelectedRank);
-		FHH_UIUpdate();
-	end
-end
-
 ------------------------------------------------------
 -- CraftFrame replacement
 

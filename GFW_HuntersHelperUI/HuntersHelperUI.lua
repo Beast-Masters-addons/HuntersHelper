@@ -17,6 +17,8 @@ local PetSpells = _G.LibStub('LibHunterPetSpells')
 local CurrentPet = _G.LibStub('LibHunterPetCurrentPet')
 ---@type LibHunterPetInfo
 local LibPet = _G.LibStub('LibHunterPetInfo')
+---@type LibHunterPetTraining
+local training = _G.LibStub("LibHunterPetTraining")
 ---@type HHZoneLocale
 local HHZoneLocale = addon:GetModule('HHZoneLocale')
 ---@type ZoneInfo
@@ -1309,7 +1311,7 @@ end
 
 function FHH_UIUpdateTrainingPoints()
 	local totalPoints, spent = GetPetTrainingPoints();
-	if ( CraftIsPetTraining() ) then
+	if training:isPetTraining() then
 		FHH_UITrainingPointsLabel:Show();
 		FHH_UITrainingPointsText:Show();
 		FHH_UITrainingPointsText:SetText(totalPoints - spent);
@@ -1326,7 +1328,9 @@ end
 ---@param spellIcon string
 ---@param rank number
 function FHH_UICraftIndexForSpell(spellIcon, rank)
-	if (not _G.CraftIsPetTraining()) then return nil; end
+	if training.use_trainer_api or not training:isPetTraining() then
+		return nil;
+	end
 
 	local index = FHH_UISpellCraftIndices[spellIcon];
 	if (type(index) == "table") then

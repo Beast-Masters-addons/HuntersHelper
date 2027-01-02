@@ -6,6 +6,11 @@ local HHSpells = addon:NewModule("HHSpells", "AceConsole-3.0")
 
 ---@type LibHunterPetSpells
 local PetSpells = _G.LibStub('LibHunterPetSpells')
+---@type LibHunterPetTraining
+local training = _G.LibStub("LibHunterPetTraining")
+---@type HuntersHelperLDB
+local ldb --Loaded in OnEnable
+
 local CurrentPet = _G['CurrentPet']
 ---@type LibHunterPetInfo
 local LibPet = _G.LibStub('LibHunterPetInfo')
@@ -14,9 +19,22 @@ local UnitLevel = _G.UnitLevel
 
 HHSpells.knownSpells = {}
 
---/run HHSpells:scanCraftFrame()
+function HHSpells:OnEnable()
+    ldb = addon:GetModule("HuntersHelperLDB")
+end
+
 function HHSpells:scanCraftFrame()
-    self.knownSpells = PetSpells.getKnownSpells()
+    if not training:isPetTraining() then
+        return
+    end
+    self.knownSpells = training:getKnownSpells()
+    ldb:updateCount()
+    if (FHH_UI and FHH_UI:IsVisible()) then
+        FHH_UIUpdateList();
+        FHH_UIUpdateDisplayList();
+        FHH_UISetSelection(FHH_UIListSelectionIndex, FHH_UISelectedRank);
+        FHH_UIUpdate();
+    end
 end
 
 function HHSpells:saveKnownSpell(icon, rankNum, spellId)

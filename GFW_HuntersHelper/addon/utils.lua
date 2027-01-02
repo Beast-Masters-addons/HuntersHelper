@@ -14,6 +14,7 @@ local HHSpells = addon:GetModule("HHSpells")
 local C_Spell = _G.C_Spell
 local RANK = _G.RANK --Localized global string
 
+---Replaces FHH_SpellDescription
 function lib:spellDescription(spellId, pretty)
     local spellInfo = PetSpells.getSpellInfo(spellId)
     local spellName = C_Spell.GetSpellName(spellId)
