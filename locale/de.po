@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2027-01-02 15:41+0000\n"
+"PO-Revision-Date: 2027-01-02 16:29+0000\n"
 "Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
 "Language-Team: German <https://weblate.quadduo.net/projects/fizzwidget-"
 "hunters-helper/fizzwidget-hunters-helper-addon/de/>\n"
@@ -189,7 +189,7 @@ msgstr ""
 #: GFW_HuntersHelper\HuntersHelper.lua:498
 #, fuzzy
 msgid "%s can be learned from:"
-msgstr "Kann erlernt werden durch: "
+msgstr "%s können gelernt werden aus:"
 
 #: GFW_HuntersHelper\HuntersHelper.lua:508
 msgid "Hunter's Helper %s: can't find any creatures with %s."
