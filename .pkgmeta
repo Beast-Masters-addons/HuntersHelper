@@ -4,6 +4,8 @@ ignore:
   - scripts
   - FrameXML
   - tests
+  - "*.po"
+  - "*.mo"
 
 externals:
   libs/BM-utils:

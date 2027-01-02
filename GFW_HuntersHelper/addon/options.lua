@@ -11,7 +11,7 @@ local AceConfigDialog = _G.LibStub("AceConfigDialog-3.0")
 local ldb
 
 
-local L = _G.LibStub("AceLocale-3.0"):GetLocale(addonName)
+local L = _G.LibStub("AceLocale-3.0"):GetLocale("GFW_HuntersHelper")
 
 local titleText = addon.name .. " " .. addon.version;
 
@@ -41,28 +41,28 @@ local options = {
     args = {
         top_description = {
             type = "description",
-            name = L['options_top_description'],
+            name = L["To show the Hunter's Helper panel, type /huntershelper (or /hh), cast Beast Training (from your spellbook, an action bar, a macro, etc), or enable the minimap button below."],
             order = 1,
         },
         general_header = {
             type = "header",
-            name = L['options_beast_tooltip'],
+            name = L["Beast tooltip"],
             order = 2,
             width = "full",
         },
         beastTooltip = {
-            name = L['options_show_tooltip'],
-            desc = L['options_show_tooltip_desc'],
+            name = L["Show abilities"],
+            desc = L["Show learnable and learned abilities in beast tooltips"],
             type = "toggle",
             width = "double",
             order = 3
         },
         onlyHunter = {
-            name = L['options_only_hunter'],
+            name = L["Only when playing a hunter"],
             type = "toggle",
             width = "double",
             order = 4,
-            desc = L['options_only_hunter_desc'],
+            desc = L["Only show information in beast tooltips when playing a hunter"],
             disabled = function()
                 if config:get("beastTooltip") == false then
                     return true
@@ -73,20 +73,18 @@ local options = {
         },
         minimapButtonHeader = {
             type = "header",
-            name = L['options_minimap_header'],
+            name = L["Minimap button"],
             order = 10,
             width = "full",
         },
         showMinimapButton = {
-            name = L['options_minimap_button'],
+            name = L["Show minimap button"],
             type = "toggle",
             width = "double",
             order = 11,
             set = function(arg, state)
-                print('Set button', arg, state)
                 _G['HuntersHelperDB'].showMinimapButton = state
                 if config:get("showMinimapButton") then
-                    print('Toggle show button on')
                     ldb.icon:Show(addon.name)
                 else
                     ldb.icon:Hide(addon.name)
@@ -95,7 +93,7 @@ local options = {
         },
         minimapPos = {
             type = "range",
-            name = L['minimap_button_position'],
+            name = L["Button position"],
             min = 0,
             max = 360,
             step = 1,
@@ -107,13 +105,13 @@ local options = {
         },
         gui_header = {
             type = "header",
-            name = L['options_gui_header'],
+            name = L["Pet training dialog"],
             order = 20,
             width = "full",
         },
         show_known = {
             type = "toggle",
-            name = L['options_show_already_known'],
+            name = L["Always show beast list for abilities you already know"],
             order = 21,
             width = "full"
         },
@@ -121,7 +119,7 @@ local options = {
             type = "toggle",
             width = "full",
             order = 22,
-            name = L['options_gui_show_tooltip'],
+            name = L["Show tooltips detailing ability/rank availability"],
         }
     }
 }

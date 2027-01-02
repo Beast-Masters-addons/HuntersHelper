@@ -12,6 +12,7 @@
 ## LoadManagers: AddonLoader
 ## LoadOnDemand: 1
 ## IconTexture: Interface\Icons\ability_hunter_beastcall02
+## Dependencies: GFW_HuntersHelper
 
 ## Category: Combat
 ## Category-deDE: Kampf
@@ -28,6 +29,5 @@
 
 FHH_UITemplates.xml
 # addon\common.lua
-Localization.lua
 HuntersHelperUI.lua
 HuntersHelperUI.xml

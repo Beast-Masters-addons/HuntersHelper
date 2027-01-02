@@ -24,6 +24,9 @@ local HHZoneLocale = addon:GetModule('HHZoneLocale')
 ---@type ZoneInfo
 local ZoneInfo = _G.LibStub('ZoneInfo')
 
+local L = _G.LibStub("AceLocale-3.0"):GetLocale("GFW_HuntersHelper")
+_G.FHH_UI_OPTIONS = L['Options'] -- Used in XML
+
 FHH_UI_MAX_LIST_DISPLAYED = 7;
 FHH_UI_LIST_HEIGHT = 16;
 FHH_UI_NUM_RANK_BUTTONS = 13;
@@ -33,16 +36,17 @@ FHH_UICollapsedHeaders = {};
 
 local C_CreatureInfo = _G.C_CreatureInfo
 local C_Spell = _G.C_Spell
+local CreateColor = _G.CreateColor
 
-FHH_UIColors = {
-	available	= { r = 0.0, g = 1.0, b = 0.0},
-	unavailable	= { r = 0.9, g = 0.0, b = 0.0},
+local FHH_UIColors = {
+	available   = CreateColor(0,1,0),
+	unavailable = CreateColor(0.9, 0, 0),
 	used		= GRAY_FONT_COLOR,
 	trained		= GRAY_FONT_COLOR,
 	trainable	= ITEM_QUALITY_COLORS[3],
-	untrainable	= QuestDifficultyColors["verydifficult"],
-	nevertrain	= QuestDifficultyColors["verydifficult"],
-	learning	= QuestDifficultyColors["difficult"],
+	untrainable	= CreateColor(QuestDifficultyColors["verydifficult"]),
+	nevertrain	= CreateColor(QuestDifficultyColors["verydifficult"]),
+	learning	= CreateColor(QuestDifficultyColors["difficult"]),
 };
 
 
@@ -70,7 +74,7 @@ function FHH_UIOnShow()
 	FHH_UIFilterFamily = petFamilyInfo['id']
 
 	UIDropDownMenu_Initialize(FHH_UIFamilyDropDown, FHH_UIFamilyDropDown_Initialize);
-	UIDropDownMenu_SetSelectedValue(FHH_UIFamilyDropDown, FHH_UIFilterFamily or FHH_UI_ALL_FAMILIES);
+	UIDropDownMenu_SetSelectedValue(FHH_UIFamilyDropDown, FHH_UIFilterFamily or L["All Families"]);
 	HHSpells:scanCraftFrame()
 	FHH_UIUpdateList();
 	FHH_UIUpdateDisplayList();
@@ -81,7 +85,7 @@ end
 function FHH_UIOnEvent(self, event, ...)
     local arg1 = ...
 	if (event == "ADDON_LOADED" and arg1 == "GFW_HuntersHelperUI") then
-		local viewBy = FHH_UIViewByZone and FHH_UI_VIEW_BY_ZONE or FHH_UI_VIEW_BY_ABILITY;
+		local viewBy = FHH_UIViewByZone and L["View by Zone"] or L["View by Ability"];
 		UIDropDownMenu_SetSelectedValue(FHH_UIViewByDropDown, viewBy, 1);
 		UIDropDownMenu_SetText(FHH_UIViewByDropDown, viewBy);
 
@@ -89,7 +93,9 @@ function FHH_UIOnEvent(self, event, ...)
 
 		self:RegisterEvent("UNIT_PET_TRAINING_POINTS");
 		self:RegisterEvent("UNIT_PET");
+		if _G.WOW_PROJECT_ID ~= _G.WOW_PROJECT_CAMELOT then
 		self:RegisterEvent("CRAFT_UPDATE");
+		end
 
 		if ( UnitExists("pet") and FHH_ReplacingCraftFrame) then
 			SetPortraitTexture(FHH_UIPortrait, "pet");
@@ -171,7 +177,7 @@ function FHH_UIUpdateList()
 					for petId, petInfo in pairs(zonePets) do
 						---@class ListItem
 						local listItem = {};
-						listItem.name = petInfo['name'];
+						listItem.name = FHH_Localized[petInfo['name']] or petInfo['name']
 						listItem.petInfo = petInfo
 						listItem.petSpells = LibPet.petSpells(petId)
 
@@ -679,13 +685,13 @@ function FHH_UIShowSpellDetail(baseSpellId, rank)
 		FHH_UIDetailDescription:SetText(GetCraftDescription(spellCraftInfo['craftIndex']));
 		FHH_UIDetailDescription:SetTextColor(HIGHLIGHT_FONT_COLOR.r, HIGHLIGHT_FONT_COLOR.g, HIGHLIGHT_FONT_COLOR.b);
 	elseif (spellIcon == "ability_physical_taunt" and (rank == 1 or rank == 2)) then
-		FHH_UIDetailDescription:SetText(FHH_UI_GROWL_INNATE);
+		FHH_UIDetailDescription:SetText(L["Automatically known upon learning Beast Training."]);
 		FHH_UIDetailDescription:SetTextColor(NORMAL_FONT_COLOR.r, NORMAL_FONT_COLOR.g, NORMAL_FONT_COLOR.b);
 	elseif (PetSpells.getSpellSources(spell['SpellID']) == 'trainer') then
-		FHH_UIDetailDescription:SetText(FHH_UI_GO_LEARN_TRAINER);
+		FHH_UIDetailDescription:SetText(L["You can't teach this spell to your pet until you learn it yourself by visiting a Pet Trainer [found in most major cities and some towns]."]);
 		FHH_UIDetailDescription:SetTextColor(NORMAL_FONT_COLOR.r, NORMAL_FONT_COLOR.g, NORMAL_FONT_COLOR.b);
 	else
-		FHH_UIDetailDescription:SetText(FHH_UI_GO_LEARN_BEAST);
+		FHH_UIDetailDescription:SetText(L["You can't teach this spell to your pet until you learn it yourself by taming one of the following beasts:"]);
 		FHH_UIDetailDescription:SetTextColor(NORMAL_FONT_COLOR.r, NORMAL_FONT_COLOR.g, NORMAL_FONT_COLOR.b);
 	end
 end
@@ -723,10 +729,10 @@ function FHH_UIShowSpellPets(baseSpellId, rank)
 		if not isSpellKnown or (isSpellKnown and _G['HuntersHelperDB'].show_known) then
 			reportZones = FHH_GenerateFindReport(spellInfo["SpellID"], 1000);
 			if (#reportZones == 0) then
-				FHH_UIDetailNoDetailsText:SetText(FHH_UI_UNKNOWN_RANK);
+				FHH_UIDetailNoDetailsText:SetText(L["Not found on any known beasts"]);
 				FHH_UIDetailNoDetailsText:Show();
 			elseif (isSpellKnown) then
-				FHH_UIDetailNoDetailsText:SetText(FHH_UI_ALSO_FOUND_ON);
+				FHH_UIDetailNoDetailsText:SetText(L["Already known; also found on the following beasts:"]);
 				FHH_UIDetailNoDetailsText:Show();
 			end
 		end
@@ -945,24 +951,24 @@ function FHH_UIListButton_OnEnter(self)
 		if (self.status == "available") then
 			local spellSource = PetSpells.getSpellSources(self.id)
 			if (spellSource == 'trainer') then
-				GameTooltip:AddLine(FHH_UI_AVAILABLE_TRAINER);
+				GameTooltip:AddLine(L["Available from Pet Trainer"]);
 			else
-				GameTooltip:AddLine(FHH_UI_AVAILABLE_TAME);
+				GameTooltip:AddLine(L["Available from Taming"]);
 			end
 		elseif (self.status == "learning") then
-			GameTooltip:AddLine(format(FHH_UI_LEARN_FROM_PET_FMT, UnitName("pet")));
+			GameTooltip:AddLine(L["Learning from %s"]:format(UnitName("pet")));
 		elseif (self.status == "unavailable") then
-			GameTooltip:AddLine(UNAVAILABLE);
+			GameTooltip:AddLine(_G.UNAVAILABLE);
 		elseif (self.status == "used") then
-			GameTooltip:AddLine(USED);
+			GameTooltip:AddLine(_G.USED);
 		elseif (self.status == "trainable") then
-			GameTooltip:AddLine(format(FHH_UI_PET_CAN_TRAIN_FMT, UnitName("pet")));
+			GameTooltip:AddLine(L["Can Train %s"]:format(UnitName("pet")));
 		elseif (self.status == "nevertrain") then
-			GameTooltip:AddLine(format(FHH_UI_PET_NEVER_LEARN_FMT, UnitName("pet")));
+			GameTooltip:AddLine(L["%s Can't Learn"]:format(UnitName("pet")));
 		elseif (self.status == "untrainable") then
-			GameTooltip:AddLine(format(FHH_UI_PET_CANT_LEARN_FMT, UnitName("pet")));
+			GameTooltip:AddLine(L["%s Can't Learn Yet"]:format(UnitName("pet")));
 		elseif (self.status == "trained") then
-			GameTooltip:AddLine(format(FHH_UI_PET_TRAINED_FMT, UnitName("pet")));
+			GameTooltip:AddLine(L["%s Already Knows"]:format(UnitName("pet")));
 		end
 		GameTooltip:Show();
 	end
@@ -995,24 +1001,24 @@ function FHH_UIRankButton_OnEnter(self)
 
 		if (self.status == "available") then
 			if (PetSpells.getSpellSources(self.spell) == 'trainer') then
-				GameTooltip:AddLine(FHH_UI_AVAILABLE_TRAINER);
+				GameTooltip:AddLine(L["Available from Pet Trainer"]);
 			else
-				GameTooltip:AddLine(FHH_UI_AVAILABLE_TAME);
+				GameTooltip:AddLine(L["Available from Taming"]);
 			end
 		elseif (self.status == "learning") then
-			GameTooltip:AddLine(format(FHH_UI_LEARN_FROM_PET_FMT, UnitName("pet")));
+			GameTooltip:AddLine(L["Learning from %s"]:format(UnitName("pet")));
 		elseif (self.status == "unavailable") then
-			GameTooltip:AddLine(UNAVAILABLE);
+			GameTooltip:AddLine(_G.UNAVAILABLE);
 		elseif (self.status == "used") then
-			GameTooltip:AddLine(USED);
+			GameTooltip:AddLine(_G.USED);
 		elseif (self.status == "trainable") then
-			GameTooltip:AddLine(format(FHH_UI_PET_CAN_TRAIN_FMT, UnitName("pet")));
+			GameTooltip:AddLine(L["Can Train %s"]:format(UnitName("pet")));
 		elseif (self.status == "nevertrain") then
-			GameTooltip:AddLine(format(FHH_UI_PET_NEVER_LEARN_FMT, UnitName("pet")));
+			GameTooltip:AddLine(L["%s Can't Learn"]:format(UnitName("pet")));
 		elseif (self.status == "untrainable") then
-			GameTooltip:AddLine(format(FHH_UI_PET_CANT_LEARN_FMT, UnitName("pet")));
+			GameTooltip:AddLine(L["%s Can't Learn Yet"]:format(UnitName("pet")));
 		elseif (self.status == "trained") then
-			GameTooltip:AddLine(format(FHH_UI_PET_TRAINED_FMT, UnitName("pet")));
+			GameTooltip:AddLine(L["%s Already Knows"]:format(UnitName("pet")));
 		end
 		GameTooltip:Show();
 	end
@@ -1066,29 +1072,29 @@ end
 function FHH_UIViewByDropDown_OnLoad(self)
 	UIDropDownMenu_Initialize(self, FHH_UIViewByDropDown_Initialize);
 	UIDropDownMenu_SetWidth(FHH_UIViewByDropDown, 120);
-	UIDropDownMenu_SetSelectedValue(FHH_UIViewByDropDown, FHH_UIViewByZone and FHH_UI_VIEW_BY_ZONE or FHH_UI_VIEW_BY_ABILITY);
-	UIDropDownMenu_SetText(FHH_UIViewByDropDown, FHH_UIViewByZone and FHH_UI_VIEW_BY_ZONE or FHH_UI_VIEW_BY_ABILITY);
+	UIDropDownMenu_SetSelectedValue(FHH_UIViewByDropDown, FHH_UIViewByZone and L["View by Zone"] or L["View by Ability"]);
+	UIDropDownMenu_SetText(FHH_UIViewByDropDown, FHH_UIViewByZone and L["View by Zone"] or L["View by Ability"]);
 end
 
 function FHH_UIViewByDropDown_Initialize()
 	local info = UIDropDownMenu_CreateInfo();
 
 	info.func = FHH_UIViewByDropDown_OnClick;
-	info.text = FHH_UI_VIEW_BY_ABILITY;
-	info.value = FHH_UI_VIEW_BY_ABILITY;
+	info.text = L["View by Ability"];
+	info.value = L["View by Ability"];
 	info.checked = not FHH_UIViewByZone;
 	UIDropDownMenu_AddButton(info);
 
 	info.func = FHH_UIViewByDropDown_OnClick;
-	info.text = FHH_UI_VIEW_BY_ZONE;
-	info.value = FHH_UI_VIEW_BY_ZONE;
+	info.text = L["View by Zone"];
+	info.value = L["View by Zone"];
 	info.checked = FHH_UIViewByZone;
 	UIDropDownMenu_AddButton(info);
 end
 
 function FHH_UIViewByDropDown_OnClick(self)
 	UIDropDownMenu_SetSelectedValue(FHH_UIViewByDropDown, self.value);
-	FHH_UIViewByZone = (self.value == FHH_UI_VIEW_BY_ZONE) and 1 or nil;
+	FHH_UIViewByZone = (self.value == L["View by Zone"]) and 1 or nil;
 	FHH_UICollapsedHeaders = {};
 	FHH_UIUpdateList();
 	FHH_UIUpdateDisplayList();
@@ -1117,7 +1123,7 @@ function FHH_UIKnownDropDown_Initialize()
 		info.keepShownOnClick = 1;
 		UIDropDownMenu_AddButton(info);
 
-		info.text = GFWUtils.ColorToCode(FHH_UIColors.learning)..format(FHH_UI_LEARN_FROM_PET_FMT, pet)..FONT_COLOR_CODE_CLOSE;
+		info.text = FHH_UIColors.learning:WrapTextInColorCode(L["Learning from %s"]:format(pet))
 		info.value = "learning";
 		info.func = FHH_UIKnownDropDown_OnClick;
 		info.checked = not FHH_UIFilterKnownSkills.learning;
@@ -1130,7 +1136,7 @@ function FHH_UIKnownDropDown_Initialize()
 		UIDropDownMenu_AddButton(info);
 		info.disabled = nil;
 
-		info.text = RED_FONT_COLOR_CODE..UNAVAILABLE..FONT_COLOR_CODE_CLOSE;
+		info.text = RED_FONT_COLOR:WrapTextInColorCode(_G.UNAVAILABLE)
 		info.value = "unavailable";
 		info.func = FHH_UIKnownDropDown_OnClick;
 		info.checked = not FHH_UIFilterKnownSkills.unavailable;
@@ -1143,42 +1149,44 @@ function FHH_UIKnownDropDown_Initialize()
 		UIDropDownMenu_AddButton(info);
 		info.disabled = nil;
 
-		info.text = GFWUtils.ColorToCode(FHH_UIColors.trainable)..format(FHH_UI_PET_CAN_TRAIN_FMT, pet)..FONT_COLOR_CODE_CLOSE;
+		--info.text = GFWUtils.ColorToCode(FHH_UIColors.trainable)..format(FHH_UI_PET_CAN_TRAIN_FMT, pet)..FONT_COLOR_CODE_CLOSE;
+		info.text = FHH_UIColors.trainable:WrapTextInColorCode(L["Can Train %s"]:format(pet))
 		info.value = "trainable";
 		info.func = FHH_UIKnownDropDown_OnClick;
 		info.checked = not FHH_UIFilterKnownSkills.trainable;
 		info.keepShownOnClick = 1;
 		UIDropDownMenu_AddButton(info);
 
-		info.text = GFWUtils.ColorToCode(FHH_UIColors.untrainable)..format(FHH_UI_PET_CANT_LEARN_FMT, pet)..FONT_COLOR_CODE_CLOSE;
+		--info.text = GFWUtils.ColorToCode(FHH_UIColors.untrainable)..format(FHH_UI_PET_CANT_LEARN_FMT, pet)..FONT_COLOR_CODE_CLOSE; --TODO: Wrap text in color
+		info.text = FHH_UIColors.trainable:WrapTextInColorCode(L["%s Can't Learn Yet"]:format(pet))
 		info.value = "untrainable";
 		info.func = FHH_UIKnownDropDown_OnClick;
 		info.checked = not FHH_UIFilterKnownSkills.untrainable;
 		info.keepShownOnClick = 1;
 		UIDropDownMenu_AddButton(info);
 
-		info.text = GRAY_FONT_COLOR_CODE..format(FHH_UI_PET_TRAINED_FMT, pet)..FONT_COLOR_CODE_CLOSE;
+		info.text = GRAY_FONT_COLOR:WrapTextInColorCode(L["%s Already Knows"]:format(pet))
 		info.value = "trained";
 		info.func = FHH_UIKnownDropDown_OnClick;
 		info.checked = not FHH_UIFilterKnownSkills.trained;
 		info.keepShownOnClick = 1;
 		UIDropDownMenu_AddButton(info);
 	else
-		info.text = GREEN_FONT_COLOR_CODE..AVAILABLE..FONT_COLOR_CODE_CLOSE;
+		info.text = GREEN_FONT_COLOR:WrapTextInColorCode(_G.AVAILABLE)
 		info.value = "available";
 		info.func = FHH_UIKnownDropDown_OnClick;
 		info.checked = not FHH_UIFilterKnownSkills.available;
 		info.keepShownOnClick = 1;
 		UIDropDownMenu_AddButton(info);
 
-		info.text = RED_FONT_COLOR_CODE..UNAVAILABLE..FONT_COLOR_CODE_CLOSE;
+		info.text = RED_FONT_COLOR:WrapTextInColorCode(_G.UNAVAILABLE)
 		info.value = "unavailable";
 		info.func = FHH_UIKnownDropDown_OnClick;
 		info.checked = not FHH_UIFilterKnownSkills.unavailable;
 		info.keepShownOnClick = 1;
 		UIDropDownMenu_AddButton(info);
 
-		info.text = GRAY_FONT_COLOR_CODE..USED..FONT_COLOR_CODE_CLOSE;
+		info.text = GRAY_FONT_COLOR:WrapTextInColorCode(_G.USED)
 		info.value = "used";
 		info.func = FHH_UIKnownDropDown_OnClick;
 		info.checked = not FHH_UIFilterKnownSkills.used;
@@ -1200,13 +1208,13 @@ end
 function FHH_UIFamilyDropDown_OnLoad(self)
 	UIDropDownMenu_Initialize(self, FHH_UIFamilyDropDown_Initialize);
 	UIDropDownMenu_SetWidth(FHH_UIFamilyDropDown, 120);
-	UIDropDownMenu_SetSelectedValue(FHH_UIFamilyDropDown, FHH_UIFilterFamily or FHH_UI_ALL_FAMILIES);
+	UIDropDownMenu_SetSelectedValue(FHH_UIFamilyDropDown, FHH_UIFilterFamily or L["All Families"]);
 end
 
 function FHH_UIFamilyDropDown_Initialize()
 	local info = UIDropDownMenu_CreateInfo();
 
-	info.text = FHH_UI_ALL_FAMILIES;
+	info.text = L["All Families"];
 	info.value = nil;
 	info.func = FHH_UIFamilyDropDown_OnClick;
 	info.checked = (FHH_UIFilterFamily == nil);
@@ -1224,7 +1232,7 @@ end
 
 function FHH_UIFamilyDropDown_OnClick(self)
 	UIDropDownMenu_SetSelectedID(FHH_UIFamilyDropDown, self:GetID());
-	if (self.value == FHH_UI_ALL_FAMILIES) then
+	if (self.value == L["All Families"]) then
 		FHH_UIFilterFamily = nil;
 	else
 		FHH_UIFilterFamily = self.value;

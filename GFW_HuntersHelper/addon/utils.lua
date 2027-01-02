@@ -10,6 +10,7 @@ local LibPet = _G.LibStub("LibHunterPetInfo")
 local PetSpells = _G.LibStub("LibHunterPetSpells")
 ---@type HHSpells
 local HHSpells = addon:GetModule("HHSpells")
+local L = _G.LibStub("AceLocale-3.0"):GetLocale("GFW_HuntersHelper")
 
 local C_Spell = _G.C_Spell
 local RANK = _G.RANK --Localized global string
@@ -41,7 +42,7 @@ function lib:beastsTooltip(tooltip)
     local color;
     if (zoneCrittersCount > 0) then
         color = HIGHLIGHT_FONT_COLOR;
-        tooltip:AddLine(_G.FHH_NUM_BEASTS_IN_ZONE:format(zoneCrittersCount), color.r, color.g, color.b);
+        tooltip:AddLine(L["%d beasts with learnable abilities in this zone"]:format(zoneCrittersCount), color.r, color.g, color.b);
         for petId, petInfo in pairs(zoneCritters) do
             local beastString = LibPet.petLevelString(petInfo)
 
@@ -66,6 +67,6 @@ function lib:beastsTooltip(tooltip)
         end
     else
         color = GRAY_FONT_COLOR;
-        tooltip:AddLine(format(_G.FHH_NUM_BEASTS_IN_ZONE, 0), color.r, color.g, color.b);
+        tooltip:AddLine(L["%d beasts with learnable abilities in this zone"]:format(0), color.r, color.g, color.b);
     end
 end

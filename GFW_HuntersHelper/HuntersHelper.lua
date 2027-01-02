@@ -28,6 +28,7 @@ local ZoneInfo = _G.LibStub('ZoneInfo')
 ---@type HHZoneLocale
 local HHZoneLocale = addon:GetModule('HHZoneLocale')
 _G['HHVersion'] = 'HuntersHelper @project-version@ @game-type@ LibHunterPetInfo '..LibPet.version
+local L = _G.LibStub("AceLocale-3.0"):GetLocale("GFW_HuntersHelper")
 
 -- Saved configuration & info
 local spellNamesToIcons = PetSpells.generateNamesToIcons()
@@ -170,18 +171,18 @@ function FHH_ChatCommandHandler(msg)
 	if (msg == "onlyhunter") then
 		_G['HuntersHelperDB'].beastTooltip = true
 		_G['HuntersHelperDB'].onlyHunter = true
-		GFWUtils.Print(FHH_STATUS_ONLYHUNTER);
+		GFWUtils.Print(L["Hunter's Helper additions to beast tooltips are enabled, but only when playing a hunter character."]);
 		return;
 	end
 	if (msg == "on") then
 		_G['HuntersHelperDB'].beastTooltip = true
 		_G['HuntersHelperDB'].onlyHunter = false
-		GFWUtils.Print(FHH_STATUS_ON);
+		GFWUtils.Print(L["Hunter's Helper additions to beast tooltips are enabled."]);
 		return;
 	end
 	if (msg == "off") then
 		_G['HuntersHelperDB'].beastTooltip = false
-		GFWUtils.Print(FHH_STATUS_OFF);
+		GFWUtils.Print(L["Hunter's Helper additions to beast tooltips are disabled."]);
 		return;
 	end
 
@@ -193,23 +194,23 @@ function FHH_ChatCommandHandler(msg)
 
 	if ( msg == "status" ) then
 		if _G['HuntersHelperDB'].beastTooltip and _G['HuntersHelperDB'].onlyHunter then
-			GFWUtils.Print(FHH_STATUS_ONLYHUNTER);
+			GFWUtils.Print(L["Hunter's Helper additions to beast tooltips are enabled, but only when playing a hunter character."]);
 		elseif not _G['HuntersHelperDB'].beastTooltip then
-			GFWUtils.Print(FHH_STATUS_OFF);
+			GFWUtils.Print(L["Hunter's Helper additions to beast tooltips are disabled."]);
 		else
-			GFWUtils.Print(FHH_STATUS_ON);
+			GFWUtils.Print(L["Hunter's Helper additions to beast tooltips are enabled."]);
 		end
 		return;
 	end
 	
 	if (msg == "reset") then
 		_G.HunterPetHelper.db:ResetProfile();
-		GFWUtils.Print(FHH_STATUS_RESET);
+		GFWUtils.Print(L["Hunter's Helper has been reset to default options and all stored data cleared."]);
 
 		if (training:isPetTraining()) then
 			HHSpells:scanCraftFrame()
 		else
-			GFWUtils.Print(FHH_NEED_SPELL_INFO);
+			GFWUtils.Print(L["Hunter's Helper needs to collect info about what pet abilities you already know. Please type /hh or open your Beast Training window. (Info on future abilities will be collected as they are learned.)"]);
 		end
 		
 		return;
@@ -234,7 +235,7 @@ function FHH_ChatCommandHandler(msg)
 				return
 			end
 		end
-		GFWUtils.Print(format(FHH_FIND_SPELL_UNKNOWN, GFWUtils.Hilite(spellQuery)));
+		GFWUtils.Print(L["%s is not a known beast ability."]:format(GFWUtils.Hilite(spellQuery)))
 	end
 	
 	-- if we got all the way to here, we got invalid input.
@@ -402,7 +403,8 @@ function FHH_Find(spellIcon, rankNum) --TODO: Rewrite this
 
 	if (rankNum) then
 		if (not spellInfo) then
-			GFWUtils.Print(format(FHH_FIND_RANK_UNKNOWN, GFWUtils.Hilite(niceSpellName), GFWUtils.Hilite(rankNum)));
+			GFWUtils.Print(L["%s is not known to have a rank %s."]:format(
+					GFWUtils.Hilite(niceSpellName), GFWUtils.Hilite(rankNum)));
 			return;
 		end
 
@@ -414,14 +416,23 @@ function FHH_Find(spellIcon, rankNum) --TODO: Rewrite this
 		end
 
 		if (minLevel == nil) then
-			GFWUtils.Print(format(FHH_ERROR_MISSING_LVL, addon.version, GFWUtils.Hilite(niceSpellName.." "..rankNum)));
+			local msg = RED_FONT_COLOR:WrapTextInColorCode(L["Hunter's Helper %s error:"])
+			msg = msg .. L[" missing level info for %s. Please open an issue on GitHub"]
+			local spell = GFWUtils.Hilite(niceSpellName.." "..rankNum)
+			GFWUtils.Print(msg:format(addon.version, spell));
 		else
 			if (type(minLevel) == "string") then
-				GFWUtils.Print(format(FHH_FIND_REQUIRES_LVL_ASSUMED, GFWUtils.Hilite(niceSpellName.." "..rankNum), GFWUtils.Hilite(minLevel)));
+				GFWUtils.Print(
+						L["%s requires at least pet level %s. (Assumed because it was found on a beast of this level that you tamed. Open your Beast Training window and Hunter's Helper can collect more accurate information.)"]
+								:format(
+								GFWUtils.Hilite(niceSpellName .. " " .. rankNum),
+								GFWUtils.Hilite(minLevel)))
 			elseif (petLevel >= minLevel) then
-				GFWUtils.Print(format(FHH_FIND_REQUIRES_LVL, GFWUtils.Hilite(niceSpellName.." "..rankNum), GFWUtils.Hilite(minLevel)));
+				GFWUtils.Print(L["%s requires pet level %s."]:format(
+						GFWUtils.Hilite(niceSpellName.." "..rankNum), GFWUtils.Hilite(minLevel)))
 			else
-				GFWUtils.Print(format(FHH_FIND_REQUIRES_LVL, GFWUtils.Hilite(niceSpellName.." "..rankNum), GFWUtils.Red(minLevel)));
+				GFWUtils.Print(L["%s requires pet level %s."]:format(
+						GFWUtils.Hilite(niceSpellName.." "..rankNum), GFWUtils.Red(minLevel)))
 			end
 		end
 	else
@@ -430,10 +441,13 @@ function FHH_Find(spellIcon, rankNum) --TODO: Rewrite this
 			table.insert(knownRanks, rankTableNum);
 		end
 
-		GFWUtils.Print(format(FHH_FIND_RANKS_LISTED, GFWUtils.Hilite(niceSpellName))..table.concat(knownRanks, " "));
+		GFWUtils.Print(L["Hunter's Helper has info on the following ranks of %s:"]:format(
+				GFWUtils.Hilite(niceSpellName)) .. table.concat(knownRanks, " "))
 
 		if isTrainer then
-			GFWUtils.Print(format(FHH_FIND_NEED_RANK, spellToken));
+			local cmd = HIGHLIGHT_FONT_COLOR:WrapTextInColorCode("/hh find %s"):format(spellToken or "") --TODO: Find value for spellToken
+			local msg = L["Type %s and a number to get info about that rank."]
+			GFWUtils.Print(msg:format(cmd));
 		end
 	end
 
@@ -445,18 +459,19 @@ function FHH_Find(spellIcon, rankNum) --TODO: Rewrite this
 	local familyCount = _G.GFWTable.Count(families)
 
 	if familyCount == _G.GFWTable.Count(LibPet.petFamilies()) then
-		families = FHH_ALL_FAMILIES
+		families = L["all beast families"]
 	elseif familyCount == 1 then
 		families = families[1]
 	else
 		families = table.concat(families, ", ");
 	end
-	GFWUtils.Print(format(FHH_FIND_LEARNABLE_BY, GFWUtils.Hilite(niceSpellName), GFWUtils.Hilite(families)))
+	GFWUtils.Print(L["%s is learnable by %s."]:format(GFWUtils.Hilite(niceSpellName), GFWUtils.Hilite(families)))
 
 	-- case 1: first levels of Growl are innate
 	if (spellIcon == "ability_physical_taunt" and rankNum and rankNum <= 2) then
-		GFWUtils.Print(format(FHH_FIND_GROWL_INNATE, GFWUtils.Hilite(niceSpellName.." "..rankNum)));
-		return;
+		GFWUtils.Print(L["You should already know %s if you've learned Beast Training."]:format(
+				GFWUtils.Hilite(niceSpellName .. " " .. rankNum)));
+		return ;
 	end
 
 	-- case 2: spells taught by trainers, for which rank doesn't matter
@@ -465,11 +480,12 @@ function FHH_Find(spellIcon, rankNum) --TODO: Rewrite this
 		if (rankNum) then
 			spellSummary = spellSummary.." "..rankNum;
 		end
-		GFWUtils.Print(format(FHH_FIND_PET_TRAINER, GFWUtils.Hilite(spellSummary)));
+		GFWUtils.Print(L["%s is learned from Pet Trainers (found in most major cities and some towns)"]:format(
+				GFWUtils.Hilite(spellSummary)));
 		return;
 	end
 
-	if (rankNum == nil and type(rankTable) == "table") then return; end
+	if (rankNum == nil and type(rankTable) == "table") then return; end --TODO: rankTable is not defined
 
 	--case 3: lookup by spell and rank, report by zone (sanity check first)
 	local maxZones = MAX_REPORTED_ZONES;
@@ -477,9 +493,9 @@ function FHH_Find(spellIcon, rankNum) --TODO: Rewrite this
 		maxZones = 1000; -- arbitrarily high so we find everything.
 	end
 	if (rankNum) then
-		GFWUtils.Print(format(FHH_FIND_LEARNED_FROM, GFWUtils.Hilite(niceSpellName.." "..rankNum)));
+		GFWUtils.Print(format(L["%s can be learned from:"], GFWUtils.Hilite(niceSpellName.." "..rankNum)));
 	else
-		GFWUtils.Print(format(FHH_FIND_LEARNED_FROM, GFWUtils.Hilite(niceSpellName)));
+		GFWUtils.Print(format(L["%s can be learned from:"], GFWUtils.Hilite(niceSpellName)));
 	end
 
 	local reportLines = FHH_GenerateFindReport(spellInfo['id'], maxZones);
@@ -489,7 +505,8 @@ function FHH_Find(spellIcon, rankNum) --TODO: Rewrite this
 			GFWUtils.Print(reportLine.zone.." "..GFWUtils.Hilite(FHH_CreatureListString(reportLine.critters)));
 		end
 	else
-		GFWUtils.Print(format(FHH_ERROR_NO_BEASTS, addon.version, GFWUtils.Hilite(niceSpellName.." "..rankNum)));
+		GFWUtils.Print(L["Hunter's Helper %s: can't find any creatures with %s."]:format(
+				addon.version, GFWUtils.Hilite(niceSpellName .. " " .. rankNum)));
 	end
 end
 
