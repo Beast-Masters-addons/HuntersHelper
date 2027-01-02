@@ -634,8 +634,6 @@ function FHH_GenerateFindReport(spellId, maxZones)
 				zoneId = HHZoneLocale.zoneIdFromName(zoneName)
 				if zoneId then
 					petList = PetSpells.getPetsWithSpell(spellId, zoneId)
-					--critterList = FHH_FindCreatures(spellToken, rankNum, zoneName);
-					petList = PetSpells.getPetsWithSpell(spellId, zoneId)
 					if (_G.GFWTable.Count(petList) > 0) then
 						table.insert(reportLines, {zone=HHZoneLocale.localize(zoneName), critters=petList});
 						if (#reportLines >= maxZones) then
