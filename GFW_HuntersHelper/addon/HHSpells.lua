@@ -39,9 +39,6 @@ function HHSpells:getKnownSpell(icon, rank)
         end
     end
     if not self.knownSpells[icon] then
-        --@debug@
-        print('Unknown spell: '..icon)
-        --@end-debug@
         return
     end
 
