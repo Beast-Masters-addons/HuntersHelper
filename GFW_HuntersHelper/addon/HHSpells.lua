@@ -11,11 +11,8 @@ local training = _G.LibStub("LibHunterPetTraining")
 ---@type HuntersHelperLDB
 local ldb --Loaded in OnEnable
 
-local CurrentPet = _G['CurrentPet']
----@type LibHunterPetInfo
-local LibPet = _G.LibStub('LibHunterPetInfo')
-local UnitExists = _G.UnitExists
-local UnitLevel = _G.UnitLevel
+---@type LibHunterPetCurrentPet
+local CurrentPet = _G.LibStub("LibHunterPetCurrentPet")
 
 HHSpells.knownSpells = {}
 
