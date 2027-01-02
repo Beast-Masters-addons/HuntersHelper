@@ -19,7 +19,8 @@ local text_utils = _G.LibStub("BMUtilsText")
 local LibPet = _G.LibStub('LibHunterPetInfo')
 ---@type LibHunterPetSpells
 local PetSpells = _G.LibStub('LibHunterPetSpells')
-local HHSpells = _G['HHSpells']
+---@type HHSpells
+local HHSpells = addon:GetModule("HHSpells")
 ---@type ZoneInfo
 local ZoneInfo = _G.LibStub('ZoneInfo')
 ---@type HHZoneLocale

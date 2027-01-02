@@ -9,7 +9,7 @@ local LibPet = _G.LibStub("LibHunterPetInfo")
 ---@type LibHunterPetSpells
 local PetSpells = _G.LibStub("LibHunterPetSpells")
 ---@type HHSpells
-local HHSpells = _G.HHSpells
+local HHSpells = addon:GetModule("HHSpells")
 
 local C_Spell = _G.C_Spell
 local RANK = _G.RANK --Localized global string

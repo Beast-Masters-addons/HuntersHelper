@@ -9,7 +9,8 @@ local ui = addon:NewModule("UI")
 ---@type HHUtils
 local utils = addon:GetModule("Utils")
 
-local HHSpells = _G['HHSpells']
+---@type HHSpells
+local HHSpells = addon:GetModule("HHSpells")
 ---@type LibHunterPetSpells
 local PetSpells = _G.LibStub('LibHunterPetSpells')
 ---@type LibHunterPetCurrentPet

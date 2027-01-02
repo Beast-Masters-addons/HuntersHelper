@@ -1,5 +1,9 @@
-_G['HHSpells'] = {}
-local HHSpells = _G['HHSpells']
+local addonName = ...
+---@type HuntersHelper
+local addon = _G.LibStub("AceAddon-3.0"):GetAddon(addonName)
+---@class HHSpells
+local HHSpells = addon:NewModule("HHSpells", "AceConsole-3.0")
+
 ---@type LibHunterPetSpells
 local PetSpells = _G.LibStub('LibHunterPetSpells')
 local CurrentPet = _G['CurrentPet']
